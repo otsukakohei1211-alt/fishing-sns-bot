@@ -23,10 +23,10 @@ export const fishIndex = [
     "typical_size_max": 40,
     "size_unit": "cm",
     "bakuchou_index": 100,
-    "this_month_avg": 768.4,
+    "this_month_avg": 756.3,
     "appearance_pct": 100,
-    "recent_avg": 368.3,
-    "prev_avg": 324.6
+    "recent_avg": 338.2,
+    "prev_avg": 350.7
   },
   {
     "id": 15,
@@ -49,11 +49,11 @@ export const fishIndex = [
     "typical_size_min": 15,
     "typical_size_max": 25,
     "size_unit": "cm",
-    "bakuchou_index": 13,
-    "this_month_avg": 653.8,
+    "bakuchou_index": 14,
+    "this_month_avg": 705.4,
     "appearance_pct": 100,
-    "recent_avg": 1489.2,
-    "prev_avg": 387.6
+    "recent_avg": 1654.3,
+    "prev_avg": 376
   },
   {
     "id": 46,
@@ -79,8 +79,8 @@ export const fishIndex = [
     "bakuchou_index": 4,
     "this_month_avg": 44.1,
     "appearance_pct": 100,
-    "recent_avg": 7.6,
-    "prev_avg": 4.3
+    "recent_avg": 5.5,
+    "prev_avg": 7.1
   },
   {
     "id": 96,
@@ -158,10 +158,10 @@ export const fishIndex = [
     "typical_size_max": 40,
     "size_unit": "cm",
     "bakuchou_index": 88,
-    "this_month_avg": 28.7,
+    "this_month_avg": 28.5,
     "appearance_pct": 100,
-    "recent_avg": 27.7,
-    "prev_avg": 19.4
+    "recent_avg": 28.2,
+    "prev_avg": 19.2
   },
   {
     "id": 27,
@@ -185,10 +185,10 @@ export const fishIndex = [
     "typical_size_max": 35,
     "size_unit": "cm",
     "bakuchou_index": 52,
-    "this_month_avg": 27.9,
+    "this_month_avg": 27.5,
     "appearance_pct": 100,
-    "recent_avg": 13.9,
-    "prev_avg": 25.6
+    "recent_avg": 13.3,
+    "prev_avg": 25.2
   },
   {
     "id": 60,
@@ -211,10 +211,10 @@ export const fishIndex = [
     "typical_size_max": 30,
     "size_unit": "cm",
     "bakuchou_index": 11,
-    "this_month_avg": 21,
+    "this_month_avg": 20.8,
     "appearance_pct": 100,
-    "recent_avg": 10.3,
-    "prev_avg": 6.5
+    "recent_avg": 10.2,
+    "prev_avg": 7
   },
   {
     "id": 42,
@@ -242,8 +242,8 @@ export const fishIndex = [
     "bakuchou_index": 67,
     "this_month_avg": 13.1,
     "appearance_pct": 100,
-    "recent_avg": 11.1,
-    "prev_avg": 13.8
+    "recent_avg": 11.4,
+    "prev_avg": 13.3
   },
   {
     "id": 52,
@@ -294,10 +294,10 @@ export const fishIndex = [
     "typical_size_max": 60,
     "size_unit": "cm",
     "bakuchou_index": 65,
-    "this_month_avg": 10.5,
+    "this_month_avg": 10.4,
     "appearance_pct": 100,
-    "recent_avg": 8.4,
-    "prev_avg": 6.2
+    "recent_avg": 8.5,
+    "prev_avg": 5.8
   },
   {
     "id": 18,
@@ -324,7 +324,7 @@ export const fishIndex = [
     "this_month_avg": 10.2,
     "appearance_pct": 100,
     "recent_avg": 5.8,
-    "prev_avg": 2.9
+    "prev_avg": 3
   },
   {
     "id": 33,
@@ -377,8 +377,8 @@ export const fishIndex = [
     "bakuchou_index": 100,
     "this_month_avg": 7.9,
     "appearance_pct": 100,
-    "recent_avg": 11,
-    "prev_avg": 10.5
+    "recent_avg": 11.9,
+    "prev_avg": 9.5
   },
   {
     "id": 6,
@@ -400,11 +400,11 @@ export const fishIndex = [
     "typical_size_min": 40,
     "typical_size_max": 80,
     "size_unit": "cm",
-    "bakuchou_index": 100,
+    "bakuchou_index": 99,
     "this_month_avg": 7.7,
     "appearance_pct": 100,
-    "recent_avg": 8.9,
-    "prev_avg": 13.5
+    "recent_avg": 9.4,
+    "prev_avg": 12.3
   },
   {
     "id": 67,
@@ -430,8 +430,8 @@ export const fishIndex = [
     "bakuchou_index": 52,
     "this_month_avg": 7,
     "appearance_pct": 100,
-    "recent_avg": 2,
-    "prev_avg": 3.5
+    "recent_avg": 2.2,
+    "prev_avg": 3.2
   },
   {
     "id": 51,
@@ -456,10 +456,10 @@ export const fishIndex = [
     "typical_size_max": 20,
     "size_unit": "cm",
     "bakuchou_index": 1,
-    "this_month_avg": 5.3,
+    "this_month_avg": 6.6,
     "appearance_pct": 100,
-    "recent_avg": 6.1,
-    "prev_avg": 4.2
+    "recent_avg": 8.1,
+    "prev_avg": 4.8
   },
   {
     "id": 77,
@@ -513,7 +513,7 @@ export const fishIndex = [
     "this_month_avg": 4.4,
     "appearance_pct": 100,
     "recent_avg": 5.9,
-    "prev_avg": 4.9
+    "prev_avg": 5.1
   },
   {
     "id": 32,
@@ -540,8 +540,8 @@ export const fishIndex = [
     "bakuchou_index": 67,
     "this_month_avg": 3.8,
     "appearance_pct": 100,
-    "recent_avg": 4.4,
-    "prev_avg": 3.8
+    "recent_avg": 4.7,
+    "prev_avg": 3.6
   },
   {
     "id": 64,
@@ -568,8 +568,8 @@ export const fishIndex = [
     "bakuchou_index": 77,
     "this_month_avg": 3.3,
     "appearance_pct": 100,
-    "recent_avg": 3.4,
-    "prev_avg": 2.4
+    "recent_avg": 3.3,
+    "prev_avg": 2.5
   },
   {
     "id": 87,
@@ -595,8 +595,8 @@ export const fishIndex = [
     "bakuchou_index": 56,
     "this_month_avg": 3.2,
     "appearance_pct": 100,
-    "recent_avg": 2.2,
-    "prev_avg": 1.6
+    "recent_avg": 2.3,
+    "prev_avg": 1.7
   },
   {
     "id": 99,
@@ -619,11 +619,11 @@ export const fishIndex = [
     "typical_size_min": 15,
     "typical_size_max": 30,
     "size_unit": "cm",
-    "bakuchou_index": 35,
-    "this_month_avg": 2.1,
+    "bakuchou_index": 34,
+    "this_month_avg": 2,
     "appearance_pct": 100,
-    "recent_avg": 2,
-    "prev_avg": 2.6
+    "recent_avg": 1.9,
+    "prev_avg": 2.9
   },
   {
     "id": 30,
@@ -703,8 +703,8 @@ export const fishIndex = [
     "bakuchou_index": 103,
     "this_month_avg": 1.8,
     "appearance_pct": 100,
-    "recent_avg": 2.2,
-    "prev_avg": 1
+    "recent_avg": 1.5,
+    "prev_avg": 2
   },
   {
     "id": 61,
@@ -730,8 +730,8 @@ export const fishIndex = [
     "bakuchou_index": 76,
     "this_month_avg": 1.7,
     "appearance_pct": 100,
-    "recent_avg": 2,
-    "prev_avg": 1
+    "recent_avg": 1.6,
+    "prev_avg": 2.3
   },
   {
     "id": 85,
@@ -756,8 +756,8 @@ export const fishIndex = [
     "bakuchou_index": 100,
     "this_month_avg": 1.7,
     "appearance_pct": 100,
-    "recent_avg": 1.9,
-    "prev_avg": 1.4
+    "recent_avg": 1.8,
+    "prev_avg": 1.8
   },
   {
     "id": 8,
@@ -813,8 +813,8 @@ export const fishIndex = [
     "bakuchou_index": 77,
     "this_month_avg": 1.5,
     "appearance_pct": 100,
-    "recent_avg": 1.8,
-    "prev_avg": 1.2
+    "recent_avg": 1.7,
+    "prev_avg": 1.3
   },
   {
     "id": 20,
@@ -841,7 +841,7 @@ export const fishIndex = [
     "this_month_avg": 1.4,
     "appearance_pct": 100,
     "recent_avg": 1.3,
-    "prev_avg": 1.8
+    "prev_avg": 1.6
   },
   {
     "id": 98,
@@ -868,7 +868,7 @@ export const fishIndex = [
     "this_month_avg": 1.3,
     "appearance_pct": 100,
     "recent_avg": 1,
-    "prev_avg": 1.4
+    "prev_avg": 1.3
   },
   {
     "id": 17,
@@ -1219,8 +1219,8 @@ export const fishIndex = [
     "bakuchou_index": 40,
     "this_month_avg": 1,
     "appearance_pct": 100,
-    "recent_avg": 1,
-    "prev_avg": null
+    "recent_avg": null,
+    "prev_avg": 1
   },
   {
     "id": 69,
@@ -1329,7 +1329,7 @@ export const fishIndex = [
     "this_month_avg": 1,
     "appearance_pct": 100,
     "recent_avg": 1,
-    "prev_avg": null
+    "prev_avg": 1
   },
   {
     "id": 92,
@@ -1506,12 +1506,6 @@ export const fishDetails: Record<number, {
     ],
     "recent": [
       {
-        "date": "2026/11/01",
-        "count": 0,
-        "water_temp": 20,
-        "avg_size": null
-      },
-      {
         "date": "2026/11/02",
         "count": 0,
         "water_temp": 20,
@@ -1672,6 +1666,12 @@ export const fishDetails: Record<number, {
         "count": 0,
         "water_temp": 16,
         "avg_size": null
+      },
+      {
+        "date": "2026/11/30",
+        "count": 0,
+        "water_temp": 16,
+        "avg_size": null
       }
     ],
     "tactics": []
@@ -1764,12 +1764,6 @@ export const fishDetails: Record<number, {
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/01",
-        "count": 0,
-        "water_temp": 20,
-        "avg_size": null
-      },
       {
         "date": "2026/11/02",
         "count": 0,
@@ -1931,6 +1925,12 @@ export const fishDetails: Record<number, {
         "count": 0,
         "water_temp": 16,
         "avg_size": null
+      },
+      {
+        "date": "2026/11/30",
+        "count": 0,
+        "water_temp": 16,
+        "avg_size": null
       }
     ],
     "tactics": [
@@ -2017,8 +2017,8 @@ export const fishDetails: Record<number, {
       },
       {
         "month": 11,
-        "avg_catch": 768.4,
-        "avg_per_person": 1.5,
+        "avg_catch": 756.3,
+        "avg_per_person": 1.48,
         "avg_max_size": 26.3,
         "appearance_pct": 100
       },
@@ -2031,12 +2031,6 @@ export const fishDetails: Record<number, {
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/01",
-        "count": 177,
-        "water_temp": 20,
-        "avg_size": 20.5
-      },
       {
         "date": "2026/11/02",
         "count": 201,
@@ -2198,6 +2192,12 @@ export const fishDetails: Record<number, {
         "count": 137,
         "water_temp": 16,
         "avg_size": 21
+      },
+      {
+        "date": "2026/11/30",
+        "count": 65,
+        "water_temp": 16,
+        "avg_size": 21
       }
     ],
     "tactics": [
@@ -2348,8 +2348,8 @@ export const fishDetails: Record<number, {
       {
         "month": 11,
         "avg_catch": 7.7,
-        "avg_per_person": 0.01,
-        "avg_max_size": 56.5,
+        "avg_per_person": 0.02,
+        "avg_max_size": 56.7,
         "appearance_pct": 95
       },
       {
@@ -2361,12 +2361,6 @@ export const fishDetails: Record<number, {
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/01",
-        "count": 21,
-        "water_temp": 20,
-        "avg_size": 43.5
-      },
       {
         "date": "2026/11/02",
         "count": 7,
@@ -2528,6 +2522,12 @@ export const fishDetails: Record<number, {
         "count": 11,
         "water_temp": 16,
         "avg_size": 56.5
+      },
+      {
+        "date": "2026/11/30",
+        "count": 12,
+        "water_temp": 16,
+        "avg_size": 50
       }
     ],
     "tactics": [
@@ -2617,7 +2617,7 @@ export const fishDetails: Record<number, {
         "avg_catch": 1.5,
         "avg_per_person": 0,
         "avg_max_size": 0.5,
-        "appearance_pct": 11
+        "appearance_pct": 10
       },
       {
         "month": 12,
@@ -2628,12 +2628,6 @@ export const fishDetails: Record<number, {
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/01",
-        "count": 0,
-        "water_temp": 20,
-        "avg_size": null
-      },
       {
         "date": "2026/11/02",
         "count": 0,
@@ -2795,6 +2789,12 @@ export const fishDetails: Record<number, {
         "count": 0,
         "water_temp": 16,
         "avg_size": null
+      },
+      {
+        "date": "2026/11/30",
+        "count": 0,
+        "water_temp": 16,
+        "avg_size": null
       }
     ],
     "tactics": []
@@ -2873,7 +2873,7 @@ export const fishDetails: Record<number, {
       },
       {
         "month": 11,
-        "avg_catch": 28.7,
+        "avg_catch": 28.5,
         "avg_per_person": 0.06,
         "avg_max_size": 29.3,
         "appearance_pct": 100
@@ -2887,12 +2887,6 @@ export const fishDetails: Record<number, {
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/01",
-        "count": 15,
-        "water_temp": 20,
-        "avg_size": 29.25
-      },
       {
         "date": "2026/11/02",
         "count": 9,
@@ -3054,6 +3048,12 @@ export const fishDetails: Record<number, {
         "count": 52,
         "water_temp": 16,
         "avg_size": 27.5
+      },
+      {
+        "date": "2026/11/30",
+        "count": 19,
+        "water_temp": 16,
+        "avg_size": 28
       }
     ],
     "tactics": [
@@ -3143,7 +3143,7 @@ export const fishDetails: Record<number, {
         "avg_catch": 1,
         "avg_per_person": 0,
         "avg_max_size": 47,
-        "appearance_pct": 4
+        "appearance_pct": 3
       },
       {
         "month": 12,
@@ -3154,12 +3154,6 @@ export const fishDetails: Record<number, {
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/01",
-        "count": 0,
-        "water_temp": 20,
-        "avg_size": null
-      },
       {
         "date": "2026/11/02",
         "count": 0,
@@ -3321,6 +3315,12 @@ export const fishDetails: Record<number, {
         "count": 0,
         "water_temp": 16,
         "avg_size": null
+      },
+      {
+        "date": "2026/11/30",
+        "count": 0,
+        "water_temp": 16,
+        "avg_size": null
       }
     ],
     "tactics": []
@@ -3399,10 +3399,10 @@ export const fishDetails: Record<number, {
       },
       {
         "month": 11,
-        "avg_catch": 653.8,
-        "avg_per_person": 1.28,
+        "avg_catch": 705.4,
+        "avg_per_person": 1.38,
         "avg_max_size": 10.6,
-        "appearance_pct": 75
+        "appearance_pct": 76
       },
       {
         "month": 12,
@@ -3413,12 +3413,6 @@ export const fishDetails: Record<number, {
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/01",
-        "count": 589,
-        "water_temp": 20,
-        "avg_size": 6.5
-      },
       {
         "date": "2026/11/02",
         "count": 59,
@@ -3580,6 +3574,12 @@ export const fishDetails: Record<number, {
         "count": 12181,
         "water_temp": 16,
         "avg_size": 8
+      },
+      {
+        "date": "2026/11/30",
+        "count": 2926,
+        "water_temp": 16,
+        "avg_size": 7.5
       }
     ],
     "tactics": [
@@ -3687,12 +3687,6 @@ export const fishDetails: Record<number, {
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/01",
-        "count": 0,
-        "water_temp": 20,
-        "avg_size": null
-      },
       {
         "date": "2026/11/02",
         "count": 0,
@@ -3854,6 +3848,12 @@ export const fishDetails: Record<number, {
         "count": 0,
         "water_temp": 16,
         "avg_size": null
+      },
+      {
+        "date": "2026/11/30",
+        "count": 0,
+        "water_temp": 16,
+        "avg_size": null
       }
     ],
     "tactics": []
@@ -3934,7 +3934,7 @@ export const fishDetails: Record<number, {
         "month": 11,
         "avg_catch": 10.2,
         "avg_per_person": 0.02,
-        "avg_max_size": 19.1,
+        "avg_max_size": 19.2,
         "appearance_pct": 88
       },
       {
@@ -3946,12 +3946,6 @@ export const fishDetails: Record<number, {
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/01",
-        "count": 2,
-        "water_temp": 20,
-        "avg_size": 13.5
-      },
       {
         "date": "2026/11/02",
         "count": 4,
@@ -4113,6 +4107,12 @@ export const fishDetails: Record<number, {
         "count": 18,
         "water_temp": 16,
         "avg_size": 21.5
+      },
+      {
+        "date": "2026/11/30",
+        "count": 6,
+        "water_temp": 16,
+        "avg_size": 19
       }
     ],
     "tactics": [
@@ -4258,7 +4258,7 @@ export const fishDetails: Record<number, {
         "avg_catch": 1.4,
         "avg_per_person": 0,
         "avg_max_size": 43,
-        "appearance_pct": 25
+        "appearance_pct": 24
       },
       {
         "month": 12,
@@ -4269,12 +4269,6 @@ export const fishDetails: Record<number, {
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/01",
-        "count": 0,
-        "water_temp": 20,
-        "avg_size": null
-      },
       {
         "date": "2026/11/02",
         "count": 0,
@@ -4436,6 +4430,12 @@ export const fishDetails: Record<number, {
         "count": 0,
         "water_temp": 16,
         "avg_size": null
+      },
+      {
+        "date": "2026/11/30",
+        "count": 0,
+        "water_temp": 16,
+        "avg_size": null
       }
     ],
     "tactics": []
@@ -4528,12 +4528,6 @@ export const fishDetails: Record<number, {
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/01",
-        "count": 0,
-        "water_temp": 20,
-        "avg_size": null
-      },
       {
         "date": "2026/11/02",
         "count": 0,
@@ -4695,6 +4689,12 @@ export const fishDetails: Record<number, {
         "count": 0,
         "water_temp": 16,
         "avg_size": null
+      },
+      {
+        "date": "2026/11/30",
+        "count": 0,
+        "water_temp": 16,
+        "avg_size": null
       }
     ],
     "tactics": []
@@ -4773,7 +4773,7 @@ export const fishDetails: Record<number, {
       },
       {
         "month": 11,
-        "avg_catch": 27.9,
+        "avg_catch": 27.5,
         "avg_per_person": 0.05,
         "avg_max_size": 20.7,
         "appearance_pct": 95
@@ -4787,12 +4787,6 @@ export const fishDetails: Record<number, {
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/01",
-        "count": 21,
-        "water_temp": 20,
-        "avg_size": 17.5
-      },
       {
         "date": "2026/11/02",
         "count": 0,
@@ -4954,6 +4948,12 @@ export const fishDetails: Record<number, {
         "count": 20,
         "water_temp": 16,
         "avg_size": 17.5
+      },
+      {
+        "date": "2026/11/30",
+        "count": 6,
+        "water_temp": 16,
+        "avg_size": 18
       }
     ],
     "tactics": [
@@ -5110,12 +5110,6 @@ export const fishDetails: Record<number, {
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/01",
-        "count": 0,
-        "water_temp": 20,
-        "avg_size": null
-      },
       {
         "date": "2026/11/02",
         "count": 0,
@@ -5277,6 +5271,12 @@ export const fishDetails: Record<number, {
         "count": 0,
         "water_temp": 16,
         "avg_size": null
+      },
+      {
+        "date": "2026/11/30",
+        "count": 0,
+        "water_temp": 16,
+        "avg_size": null
       }
     ],
     "tactics": []
@@ -5357,8 +5357,8 @@ export const fishDetails: Record<number, {
         "month": 11,
         "avg_catch": 1.8,
         "avg_per_person": 0,
-        "avg_max_size": 37.5,
-        "appearance_pct": 28
+        "avg_max_size": 37.4,
+        "appearance_pct": 29
       },
       {
         "month": 12,
@@ -5369,12 +5369,6 @@ export const fishDetails: Record<number, {
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/01",
-        "count": 0,
-        "water_temp": 20,
-        "avg_size": null
-      },
       {
         "date": "2026/11/02",
         "count": 0,
@@ -5536,6 +5530,12 @@ export const fishDetails: Record<number, {
         "count": 5,
         "water_temp": 16,
         "avg_size": 38.5
+      },
+      {
+        "date": "2026/11/30",
+        "count": 1,
+        "water_temp": 16,
+        "avg_size": 36
       }
     ],
     "tactics": []
@@ -5616,7 +5616,7 @@ export const fishDetails: Record<number, {
         "month": 11,
         "avg_catch": 3.8,
         "avg_per_person": 0.01,
-        "avg_max_size": 31.8,
+        "avg_max_size": 31.7,
         "appearance_pct": 84
       },
       {
@@ -5628,12 +5628,6 @@ export const fishDetails: Record<number, {
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/01",
-        "count": 3,
-        "water_temp": 20,
-        "avg_size": 23.5
-      },
       {
         "date": "2026/11/02",
         "count": 1,
@@ -5795,6 +5789,12 @@ export const fishDetails: Record<number, {
         "count": 3,
         "water_temp": 16,
         "avg_size": 28
+      },
+      {
+        "date": "2026/11/30",
+        "count": 5,
+        "water_temp": 16,
+        "avg_size": 24
       }
     ],
     "tactics": [
@@ -5905,7 +5905,7 @@ export const fishDetails: Record<number, {
         "avg_catch": 10.1,
         "avg_per_person": 0.02,
         "avg_max_size": 18.5,
-        "appearance_pct": 61
+        "appearance_pct": 60
       },
       {
         "month": 12,
@@ -5916,12 +5916,6 @@ export const fishDetails: Record<number, {
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/01",
-        "count": 0,
-        "water_temp": 20,
-        "avg_size": null
-      },
       {
         "date": "2026/11/02",
         "count": 0,
@@ -6083,6 +6077,12 @@ export const fishDetails: Record<number, {
         "count": 0,
         "water_temp": 16,
         "avg_size": null
+      },
+      {
+        "date": "2026/11/30",
+        "count": 0,
+        "water_temp": 16,
+        "avg_size": null
       }
     ],
     "tactics": []
@@ -6164,7 +6164,7 @@ export const fishDetails: Record<number, {
         "avg_catch": 1,
         "avg_per_person": 0,
         "avg_max_size": 35,
-        "appearance_pct": 4
+        "appearance_pct": 3
       },
       {
         "month": 12,
@@ -6175,12 +6175,6 @@ export const fishDetails: Record<number, {
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/01",
-        "count": 0,
-        "water_temp": 20,
-        "avg_size": null
-      },
       {
         "date": "2026/11/02",
         "count": 0,
@@ -6342,6 +6336,12 @@ export const fishDetails: Record<number, {
         "count": 0,
         "water_temp": 16,
         "avg_size": null
+      },
+      {
+        "date": "2026/11/30",
+        "count": 0,
+        "water_temp": 16,
+        "avg_size": null
       }
     ],
     "tactics": [
@@ -6449,12 +6449,6 @@ export const fishDetails: Record<number, {
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/01",
-        "count": 0,
-        "water_temp": 20,
-        "avg_size": null
-      },
       {
         "date": "2026/11/02",
         "count": 0,
@@ -6616,6 +6610,12 @@ export const fishDetails: Record<number, {
         "count": 0,
         "water_temp": 16,
         "avg_size": null
+      },
+      {
+        "date": "2026/11/30",
+        "count": 0,
+        "water_temp": 16,
+        "avg_size": null
       }
     ],
     "tactics": []
@@ -6708,12 +6708,6 @@ export const fishDetails: Record<number, {
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/01",
-        "count": 10,
-        "water_temp": 20,
-        "avg_size": 38.25
-      },
       {
         "date": "2026/11/02",
         "count": 23,
@@ -6875,6 +6869,12 @@ export const fishDetails: Record<number, {
         "count": 5,
         "water_temp": 16,
         "avg_size": 40.75
+      },
+      {
+        "date": "2026/11/30",
+        "count": 9,
+        "water_temp": 16,
+        "avg_size": 42.5
       }
     ],
     "tactics": [
@@ -7039,12 +7039,6 @@ export const fishDetails: Record<number, {
     ],
     "recent": [
       {
-        "date": "2026/11/01",
-        "count": 1,
-        "water_temp": 20,
-        "avg_size": 50
-      },
-      {
         "date": "2026/11/02",
         "count": 1,
         "water_temp": 20,
@@ -7205,6 +7199,12 @@ export const fishDetails: Record<number, {
         "count": 0,
         "water_temp": 16,
         "avg_size": null
+      },
+      {
+        "date": "2026/11/30",
+        "count": 0,
+        "water_temp": 16,
+        "avg_size": null
       }
     ],
     "tactics": []
@@ -7286,7 +7286,7 @@ export const fishDetails: Record<number, {
         "avg_catch": 44.1,
         "avg_per_person": 0.09,
         "avg_max_size": 27.5,
-        "appearance_pct": 77
+        "appearance_pct": 76
       },
       {
         "month": 12,
@@ -7297,12 +7297,6 @@ export const fishDetails: Record<number, {
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/01",
-        "count": 0,
-        "water_temp": 20,
-        "avg_size": null
-      },
       {
         "date": "2026/11/02",
         "count": 1,
@@ -7461,6 +7455,12 @@ export const fishDetails: Record<number, {
       },
       {
         "date": "2026/11/29",
+        "count": 0,
+        "water_temp": 16,
+        "avg_size": null
+      },
+      {
+        "date": "2026/11/30",
         "count": 0,
         "water_temp": 16,
         "avg_size": null
@@ -7628,12 +7628,6 @@ export const fishDetails: Record<number, {
     ],
     "recent": [
       {
-        "date": "2026/11/01",
-        "count": 0,
-        "water_temp": 20,
-        "avg_size": null
-      },
-      {
         "date": "2026/11/02",
         "count": 0,
         "water_temp": 20,
@@ -7794,6 +7788,12 @@ export const fishDetails: Record<number, {
         "count": 0,
         "water_temp": 16,
         "avg_size": null
+      },
+      {
+        "date": "2026/11/30",
+        "count": 0,
+        "water_temp": 16,
+        "avg_size": null
       }
     ],
     "tactics": []
@@ -7872,10 +7872,10 @@ export const fishDetails: Record<number, {
       },
       {
         "month": 11,
-        "avg_catch": 5.3,
+        "avg_catch": 6.6,
         "avg_per_person": 0.01,
         "avg_max_size": 12.8,
-        "appearance_pct": 21
+        "appearance_pct": 22
       },
       {
         "month": 12,
@@ -7886,12 +7886,6 @@ export const fishDetails: Record<number, {
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/01",
-        "count": 0,
-        "water_temp": 20,
-        "avg_size": null
-      },
       {
         "date": "2026/11/02",
         "count": 2,
@@ -8053,6 +8047,12 @@ export const fishDetails: Record<number, {
         "count": 6,
         "water_temp": 16,
         "avg_size": 11.5
+      },
+      {
+        "date": "2026/11/30",
+        "count": 22,
+        "water_temp": 16,
+        "avg_size": 11.5
       }
     ],
     "tactics": []
@@ -8134,7 +8134,7 @@ export const fishDetails: Record<number, {
         "avg_catch": 11.2,
         "avg_per_person": 0.02,
         "avg_max_size": 29.5,
-        "appearance_pct": 54
+        "appearance_pct": 53
       },
       {
         "month": 12,
@@ -8145,12 +8145,6 @@ export const fishDetails: Record<number, {
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/01",
-        "count": 0,
-        "water_temp": 20,
-        "avg_size": null
-      },
       {
         "date": "2026/11/02",
         "count": 0,
@@ -8312,6 +8306,12 @@ export const fishDetails: Record<number, {
         "count": 0,
         "water_temp": 16,
         "avg_size": null
+      },
+      {
+        "date": "2026/11/30",
+        "count": 0,
+        "water_temp": 16,
+        "avg_size": null
       }
     ],
     "tactics": [
@@ -8412,12 +8412,6 @@ export const fishDetails: Record<number, {
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/01",
-        "count": 0,
-        "water_temp": 20,
-        "avg_size": null
-      },
       {
         "date": "2026/11/02",
         "count": 0,
@@ -8579,6 +8573,12 @@ export const fishDetails: Record<number, {
         "count": 0,
         "water_temp": 16,
         "avg_size": null
+      },
+      {
+        "date": "2026/11/30",
+        "count": 0,
+        "water_temp": 16,
+        "avg_size": null
       }
     ],
     "tactics": []
@@ -8660,7 +8660,7 @@ export const fishDetails: Record<number, {
         "avg_catch": 1,
         "avg_per_person": 0,
         "avg_max_size": 20.7,
-        "appearance_pct": 11
+        "appearance_pct": 10
       },
       {
         "month": 12,
@@ -8671,12 +8671,6 @@ export const fishDetails: Record<number, {
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/01",
-        "count": 1,
-        "water_temp": 20,
-        "avg_size": 18
-      },
       {
         "date": "2026/11/02",
         "count": 0,
@@ -8838,6 +8832,12 @@ export const fishDetails: Record<number, {
         "count": 0,
         "water_temp": 16,
         "avg_size": null
+      },
+      {
+        "date": "2026/11/30",
+        "count": 0,
+        "water_temp": 16,
+        "avg_size": null
       }
     ],
     "tactics": []
@@ -8930,12 +8930,6 @@ export const fishDetails: Record<number, {
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/01",
-        "count": 0,
-        "water_temp": 20,
-        "avg_size": null
-      },
       {
         "date": "2026/11/02",
         "count": 0,
@@ -9097,6 +9091,12 @@ export const fishDetails: Record<number, {
         "count": 0,
         "water_temp": 16,
         "avg_size": null
+      },
+      {
+        "date": "2026/11/30",
+        "count": 0,
+        "water_temp": 16,
+        "avg_size": null
       }
     ],
     "tactics": []
@@ -9175,7 +9175,7 @@ export const fishDetails: Record<number, {
       },
       {
         "month": 11,
-        "avg_catch": 21,
+        "avg_catch": 20.8,
         "avg_per_person": 0.04,
         "avg_max_size": 18.7,
         "appearance_pct": 100
@@ -9189,12 +9189,6 @@ export const fishDetails: Record<number, {
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/01",
-        "count": 5,
-        "water_temp": 20,
-        "avg_size": 16.5
-      },
       {
         "date": "2026/11/02",
         "count": 11,
@@ -9356,6 +9350,12 @@ export const fishDetails: Record<number, {
         "count": 7,
         "water_temp": 16,
         "avg_size": 19.75
+      },
+      {
+        "date": "2026/11/30",
+        "count": 10,
+        "water_temp": 16,
+        "avg_size": 18
       }
     ],
     "tactics": [
@@ -9458,8 +9458,8 @@ export const fishDetails: Record<number, {
         "month": 11,
         "avg_catch": 1.7,
         "avg_per_person": 0,
-        "avg_max_size": 74.4,
-        "appearance_pct": 39
+        "avg_max_size": 73.8,
+        "appearance_pct": 40
       },
       {
         "month": 12,
@@ -9470,12 +9470,6 @@ export const fishDetails: Record<number, {
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/01",
-        "count": 0,
-        "water_temp": 20,
-        "avg_size": null
-      },
       {
         "date": "2026/11/02",
         "count": 0,
@@ -9637,6 +9631,12 @@ export const fishDetails: Record<number, {
         "count": 0,
         "water_temp": 16,
         "avg_size": null
+      },
+      {
+        "date": "2026/11/30",
+        "count": 1,
+        "water_temp": 16,
+        "avg_size": 61
       }
     ],
     "tactics": [
@@ -9788,7 +9788,7 @@ export const fishDetails: Record<number, {
         "month": 11,
         "avg_catch": 3.3,
         "avg_per_person": 0.01,
-        "avg_max_size": 28.8,
+        "avg_max_size": 29,
         "appearance_pct": 81
       },
       {
@@ -9800,12 +9800,6 @@ export const fishDetails: Record<number, {
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/01",
-        "count": 1,
-        "water_temp": 20,
-        "avg_size": 33
-      },
       {
         "date": "2026/11/02",
         "count": 2,
@@ -9967,6 +9961,12 @@ export const fishDetails: Record<number, {
         "count": 1,
         "water_temp": 16,
         "avg_size": 39
+      },
+      {
+        "date": "2026/11/30",
+        "count": 3,
+        "water_temp": 16,
+        "avg_size": 33
       }
     ],
     "tactics": []
@@ -10048,7 +10048,7 @@ export const fishDetails: Record<number, {
         "avg_catch": 7,
         "avg_per_person": 0.01,
         "avg_max_size": 0.8,
-        "appearance_pct": 81
+        "appearance_pct": 79
       },
       {
         "month": 12,
@@ -10059,12 +10059,6 @@ export const fishDetails: Record<number, {
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/01",
-        "count": 4,
-        "water_temp": 20,
-        "avg_size": 0.575
-      },
       {
         "date": "2026/11/02",
         "count": 1,
@@ -10226,6 +10220,12 @@ export const fishDetails: Record<number, {
         "count": 0,
         "water_temp": 16,
         "avg_size": null
+      },
+      {
+        "date": "2026/11/30",
+        "count": 0,
+        "water_temp": 16,
+        "avg_size": null
       }
     ],
     "tactics": [
@@ -10336,7 +10336,7 @@ export const fishDetails: Record<number, {
         "avg_catch": 4.4,
         "avg_per_person": 0.01,
         "avg_max_size": 100.8,
-        "appearance_pct": 74
+        "appearance_pct": 72
       },
       {
         "month": 12,
@@ -10347,12 +10347,6 @@ export const fishDetails: Record<number, {
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/01",
-        "count": 3,
-        "water_temp": 20,
-        "avg_size": 85
-      },
       {
         "date": "2026/11/02",
         "count": 4,
@@ -10514,6 +10508,12 @@ export const fishDetails: Record<number, {
         "count": 2,
         "water_temp": 16,
         "avg_size": 118
+      },
+      {
+        "date": "2026/11/30",
+        "count": 0,
+        "water_temp": 16,
+        "avg_size": null
       }
     ],
     "tactics": []
@@ -10606,12 +10606,6 @@ export const fishDetails: Record<number, {
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/01",
-        "count": 0,
-        "water_temp": 20,
-        "avg_size": null
-      },
       {
         "date": "2026/11/02",
         "count": 0,
@@ -10773,6 +10767,12 @@ export const fishDetails: Record<number, {
         "count": 0,
         "water_temp": 16,
         "avg_size": null
+      },
+      {
+        "date": "2026/11/30",
+        "count": 0,
+        "water_temp": 16,
+        "avg_size": null
       }
     ],
     "tactics": []
@@ -10865,12 +10865,6 @@ export const fishDetails: Record<number, {
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/01",
-        "count": 0,
-        "water_temp": 20,
-        "avg_size": null
-      },
       {
         "date": "2026/11/02",
         "count": 0,
@@ -11032,6 +11026,12 @@ export const fishDetails: Record<number, {
         "count": 0,
         "water_temp": 16,
         "avg_size": null
+      },
+      {
+        "date": "2026/11/30",
+        "count": 0,
+        "water_temp": 16,
+        "avg_size": null
       }
     ],
     "tactics": []
@@ -11113,7 +11113,7 @@ export const fishDetails: Record<number, {
         "avg_catch": 4.8,
         "avg_per_person": 0.01,
         "avg_max_size": 13.2,
-        "appearance_pct": 44
+        "appearance_pct": 43
       },
       {
         "month": 12,
@@ -11124,12 +11124,6 @@ export const fishDetails: Record<number, {
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/01",
-        "count": 0,
-        "water_temp": 20,
-        "avg_size": null
-      },
       {
         "date": "2026/11/02",
         "count": 0,
@@ -11291,6 +11285,12 @@ export const fishDetails: Record<number, {
         "count": 1,
         "water_temp": 16,
         "avg_size": 11
+      },
+      {
+        "date": "2026/11/30",
+        "count": 0,
+        "water_temp": 16,
+        "avg_size": null
       }
     ],
     "tactics": []
@@ -11383,12 +11383,6 @@ export const fishDetails: Record<number, {
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/01",
-        "count": 0,
-        "water_temp": 20,
-        "avg_size": null
-      },
       {
         "date": "2026/11/02",
         "count": 0,
@@ -11550,6 +11544,12 @@ export const fishDetails: Record<number, {
         "count": 0,
         "water_temp": 16,
         "avg_size": null
+      },
+      {
+        "date": "2026/11/30",
+        "count": 0,
+        "water_temp": 16,
+        "avg_size": null
       }
     ],
     "tactics": []
@@ -11642,12 +11642,6 @@ export const fishDetails: Record<number, {
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/01",
-        "count": 0,
-        "water_temp": 20,
-        "avg_size": null
-      },
       {
         "date": "2026/11/02",
         "count": 0,
@@ -11809,6 +11803,12 @@ export const fishDetails: Record<number, {
         "count": 0,
         "water_temp": 16,
         "avg_size": null
+      },
+      {
+        "date": "2026/11/30",
+        "count": 0,
+        "water_temp": 16,
+        "avg_size": null
       }
     ],
     "tactics": []
@@ -11887,10 +11887,10 @@ export const fishDetails: Record<number, {
       },
       {
         "month": 11,
-        "avg_catch": 10.5,
+        "avg_catch": 10.4,
         "avg_per_person": 0.02,
         "avg_max_size": 25.8,
-        "appearance_pct": 96
+        "appearance_pct": 97
       },
       {
         "month": 12,
@@ -11901,12 +11901,6 @@ export const fishDetails: Record<number, {
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/01",
-        "count": 9,
-        "water_temp": 20,
-        "avg_size": 17.5
-      },
       {
         "date": "2026/11/02",
         "count": 6,
@@ -12068,6 +12062,12 @@ export const fishDetails: Record<number, {
         "count": 4,
         "water_temp": 16,
         "avg_size": 22.5
+      },
+      {
+        "date": "2026/11/30",
+        "count": 4,
+        "water_temp": 16,
+        "avg_size": 20.5
       }
     ],
     "tactics": [
@@ -12156,8 +12156,8 @@ export const fishDetails: Record<number, {
         "month": 11,
         "avg_catch": 1.5,
         "avg_per_person": 0,
-        "avg_max_size": 44.8,
-        "appearance_pct": 40
+        "avg_max_size": 45.4,
+        "appearance_pct": 41
       },
       {
         "month": 12,
@@ -12168,12 +12168,6 @@ export const fishDetails: Record<number, {
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/01",
-        "count": 0,
-        "water_temp": 20,
-        "avg_size": null
-      },
       {
         "date": "2026/11/02",
         "count": 0,
@@ -12335,6 +12329,12 @@ export const fishDetails: Record<number, {
         "count": 2,
         "water_temp": 16,
         "avg_size": 40
+      },
+      {
+        "date": "2026/11/30",
+        "count": 1,
+        "water_temp": 16,
+        "avg_size": 59
       }
     ],
     "tactics": [
@@ -12431,7 +12431,7 @@ export const fishDetails: Record<number, {
         "avg_catch": 1.7,
         "avg_per_person": 0,
         "avg_max_size": 86,
-        "appearance_pct": 30
+        "appearance_pct": 29
       },
       {
         "month": 12,
@@ -12442,12 +12442,6 @@ export const fishDetails: Record<number, {
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/01",
-        "count": 1,
-        "water_temp": 20,
-        "avg_size": 80
-      },
       {
         "date": "2026/11/02",
         "count": 0,
@@ -12609,6 +12603,12 @@ export const fishDetails: Record<number, {
         "count": 1,
         "water_temp": 16,
         "avg_size": 80
+      },
+      {
+        "date": "2026/11/30",
+        "count": 0,
+        "water_temp": 16,
+        "avg_size": null
       }
     ],
     "tactics": []
@@ -12690,7 +12690,7 @@ export const fishDetails: Record<number, {
         "avg_catch": 3.2,
         "avg_per_person": 0.01,
         "avg_max_size": 19.5,
-        "appearance_pct": 54
+        "appearance_pct": 53
       },
       {
         "month": 12,
@@ -12701,12 +12701,6 @@ export const fishDetails: Record<number, {
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/01",
-        "count": 1,
-        "water_temp": 20,
-        "avg_size": 20
-      },
       {
         "date": "2026/11/02",
         "count": 2,
@@ -12868,6 +12862,12 @@ export const fishDetails: Record<number, {
         "count": 0,
         "water_temp": 16,
         "avg_size": null
+      },
+      {
+        "date": "2026/11/30",
+        "count": 0,
+        "water_temp": 16,
+        "avg_size": null
       }
     ],
     "tactics": []
@@ -12949,7 +12949,7 @@ export const fishDetails: Record<number, {
         "avg_catch": 1.8,
         "avg_per_person": 0,
         "avg_max_size": 24.2,
-        "appearance_pct": 23
+        "appearance_pct": 22
       },
       {
         "month": 12,
@@ -12960,12 +12960,6 @@ export const fishDetails: Record<number, {
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/01",
-        "count": 0,
-        "water_temp": 20,
-        "avg_size": null
-      },
       {
         "date": "2026/11/02",
         "count": 0,
@@ -13127,6 +13121,12 @@ export const fishDetails: Record<number, {
         "count": 0,
         "water_temp": 16,
         "avg_size": null
+      },
+      {
+        "date": "2026/11/30",
+        "count": 0,
+        "water_temp": 16,
+        "avg_size": null
       }
     ],
     "tactics": []
@@ -13208,7 +13208,7 @@ export const fishDetails: Record<number, {
         "avg_catch": 7.9,
         "avg_per_person": 0.02,
         "avg_max_size": 50.5,
-        "appearance_pct": 81
+        "appearance_pct": 79
       },
       {
         "month": 12,
@@ -13219,12 +13219,6 @@ export const fishDetails: Record<number, {
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/01",
-        "count": 13,
-        "water_temp": 20,
-        "avg_size": 40
-      },
       {
         "date": "2026/11/02",
         "count": 26,
@@ -13386,6 +13380,12 @@ export const fishDetails: Record<number, {
         "count": 0,
         "water_temp": 16,
         "avg_size": null
+      },
+      {
+        "date": "2026/11/30",
+        "count": 0,
+        "water_temp": 16,
+        "avg_size": null
       }
     ],
     "tactics": [
@@ -13486,12 +13486,6 @@ export const fishDetails: Record<number, {
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/01",
-        "count": 0,
-        "water_temp": 20,
-        "avg_size": null
-      },
       {
         "date": "2026/11/02",
         "count": 0,
@@ -13653,6 +13647,12 @@ export const fishDetails: Record<number, {
         "count": 0,
         "water_temp": 16,
         "avg_size": null
+      },
+      {
+        "date": "2026/11/30",
+        "count": 0,
+        "water_temp": 16,
+        "avg_size": null
       }
     ],
     "tactics": []
@@ -13745,12 +13745,6 @@ export const fishDetails: Record<number, {
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/01",
-        "count": 0,
-        "water_temp": 20,
-        "avg_size": null
-      },
       {
         "date": "2026/11/02",
         "count": 0,
@@ -13912,6 +13906,12 @@ export const fishDetails: Record<number, {
         "count": 0,
         "water_temp": 16,
         "avg_size": null
+      },
+      {
+        "date": "2026/11/30",
+        "count": 0,
+        "water_temp": 16,
+        "avg_size": null
       }
     ],
     "tactics": []
@@ -13993,7 +13993,7 @@ export const fishDetails: Record<number, {
         "avg_catch": 40,
         "avg_per_person": 0.08,
         "avg_max_size": 20.9,
-        "appearance_pct": 61
+        "appearance_pct": 60
       },
       {
         "month": 12,
@@ -14004,12 +14004,6 @@ export const fishDetails: Record<number, {
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/01",
-        "count": 1,
-        "water_temp": 20,
-        "avg_size": 20
-      },
       {
         "date": "2026/11/02",
         "count": 1,
@@ -14171,6 +14165,12 @@ export const fishDetails: Record<number, {
         "count": 0,
         "water_temp": 16,
         "avg_size": null
+      },
+      {
+        "date": "2026/11/30",
+        "count": 0,
+        "water_temp": 16,
+        "avg_size": null
       }
     ],
     "tactics": []
@@ -14252,7 +14252,7 @@ export const fishDetails: Record<number, {
         "avg_catch": 1,
         "avg_per_person": 0,
         "avg_max_size": 15.5,
-        "appearance_pct": 4
+        "appearance_pct": 3
       },
       {
         "month": 12,
@@ -14263,12 +14263,6 @@ export const fishDetails: Record<number, {
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/01",
-        "count": 0,
-        "water_temp": 20,
-        "avg_size": null
-      },
       {
         "date": "2026/11/02",
         "count": 0,
@@ -14430,6 +14424,12 @@ export const fishDetails: Record<number, {
         "count": 0,
         "water_temp": 16,
         "avg_size": null
+      },
+      {
+        "date": "2026/11/30",
+        "count": 0,
+        "water_temp": 16,
+        "avg_size": null
       }
     ],
     "tactics": []
@@ -14522,12 +14522,6 @@ export const fishDetails: Record<number, {
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/01",
-        "count": 2,
-        "water_temp": 20,
-        "avg_size": 27.5
-      },
       {
         "date": "2026/11/02",
         "count": 1,
@@ -14689,6 +14683,12 @@ export const fishDetails: Record<number, {
         "count": 0,
         "water_temp": 16,
         "avg_size": null
+      },
+      {
+        "date": "2026/11/30",
+        "count": 0,
+        "water_temp": 16,
+        "avg_size": null
       }
     ],
     "tactics": [
@@ -14782,10 +14782,10 @@ export const fishDetails: Record<number, {
       },
       {
         "month": 11,
-        "avg_catch": 2.1,
+        "avg_catch": 2,
         "avg_per_person": 0,
         "avg_max_size": 19.8,
-        "appearance_pct": 54
+        "appearance_pct": 55
       },
       {
         "month": 12,
@@ -14796,12 +14796,6 @@ export const fishDetails: Record<number, {
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/01",
-        "count": 1,
-        "water_temp": 20,
-        "avg_size": 15
-      },
       {
         "date": "2026/11/02",
         "count": 0,
@@ -14963,6 +14957,12 @@ export const fishDetails: Record<number, {
         "count": 0,
         "water_temp": 16,
         "avg_size": null
+      },
+      {
+        "date": "2026/11/30",
+        "count": 1,
+        "water_temp": 16,
+        "avg_size": 20
       }
     ],
     "tactics": [
@@ -15098,12 +15098,6 @@ export const fishDetails: Record<number, {
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/01",
-        "count": 0,
-        "water_temp": 20,
-        "avg_size": null
-      },
       {
         "date": "2026/11/02",
         "count": 0,
@@ -15265,6 +15259,12 @@ export const fishDetails: Record<number, {
         "count": 0,
         "water_temp": 16,
         "avg_size": null
+      },
+      {
+        "date": "2026/11/30",
+        "count": 0,
+        "water_temp": 16,
+        "avg_size": null
       }
     ],
     "tactics": []
@@ -15357,12 +15357,6 @@ export const fishDetails: Record<number, {
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/01",
-        "count": 0,
-        "water_temp": 20,
-        "avg_size": null
-      },
       {
         "date": "2026/11/02",
         "count": 0,
@@ -15521,6 +15515,12 @@ export const fishDetails: Record<number, {
       },
       {
         "date": "2026/11/29",
+        "count": 0,
+        "water_temp": 16,
+        "avg_size": null
+      },
+      {
+        "date": "2026/11/30",
         "count": 0,
         "water_temp": 16,
         "avg_size": null

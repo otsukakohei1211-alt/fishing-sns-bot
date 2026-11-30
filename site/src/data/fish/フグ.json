@@ -72,10 +72,10 @@
     },
     {
       "month": 11,
-      "avg_catch": 10.5,
+      "avg_catch": 10.4,
       "avg_per_person": 0.02,
       "avg_max_size": 25.8,
-      "appearance_pct": 96
+      "appearance_pct": 97
     },
     {
       "month": 12,
@@ -86,12 +86,6 @@
     }
   ],
   "recent": [
-    {
-      "date": "2026/11/01",
-      "count": 9,
-      "water_temp": 20,
-      "avg_size": 17.5
-    },
     {
       "date": "2026/11/02",
       "count": 6,
@@ -253,6 +247,12 @@
       "count": 4,
       "water_temp": 16,
       "avg_size": 22.5
+    },
+    {
+      "date": "2026/11/30",
+      "count": 4,
+      "water_temp": 16,
+      "avg_size": 20.5
     }
   ],
   "tactics": [

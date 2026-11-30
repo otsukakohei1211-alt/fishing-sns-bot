@@ -22,10 +22,10 @@
     "typical_size_max": 40,
     "size_unit": "cm",
     "bakuchou_index": 100,
-    "this_month_avg": 768.4,
+    "this_month_avg": 756.3,
     "appearance_pct": 100,
-    "recent_avg": 368.3,
-    "prev_avg": 324.6
+    "recent_avg": 338.2,
+    "prev_avg": 350.7
   },
   {
     "id": 15,
@@ -48,11 +48,11 @@
     "typical_size_min": 15,
     "typical_size_max": 25,
     "size_unit": "cm",
-    "bakuchou_index": 13,
-    "this_month_avg": 653.8,
+    "bakuchou_index": 14,
+    "this_month_avg": 705.4,
     "appearance_pct": 100,
-    "recent_avg": 1489.2,
-    "prev_avg": 387.6
+    "recent_avg": 1654.3,
+    "prev_avg": 376
   },
   {
     "id": 46,
@@ -78,8 +78,8 @@
     "bakuchou_index": 4,
     "this_month_avg": 44.1,
     "appearance_pct": 100,
-    "recent_avg": 7.6,
-    "prev_avg": 4.3
+    "recent_avg": 5.5,
+    "prev_avg": 7.1
   },
   {
     "id": 96,
@@ -157,10 +157,10 @@
     "typical_size_max": 40,
     "size_unit": "cm",
     "bakuchou_index": 88,
-    "this_month_avg": 28.7,
+    "this_month_avg": 28.5,
     "appearance_pct": 100,
-    "recent_avg": 27.7,
-    "prev_avg": 19.4
+    "recent_avg": 28.2,
+    "prev_avg": 19.2
   },
   {
     "id": 27,
@@ -184,10 +184,10 @@
     "typical_size_max": 35,
     "size_unit": "cm",
     "bakuchou_index": 52,
-    "this_month_avg": 27.9,
+    "this_month_avg": 27.5,
     "appearance_pct": 100,
-    "recent_avg": 13.9,
-    "prev_avg": 25.6
+    "recent_avg": 13.3,
+    "prev_avg": 25.2
   },
   {
     "id": 60,
@@ -210,10 +210,10 @@
     "typical_size_max": 30,
     "size_unit": "cm",
     "bakuchou_index": 11,
-    "this_month_avg": 21,
+    "this_month_avg": 20.8,
     "appearance_pct": 100,
-    "recent_avg": 10.3,
-    "prev_avg": 6.5
+    "recent_avg": 10.2,
+    "prev_avg": 7
   },
   {
     "id": 42,
@@ -241,8 +241,8 @@
     "bakuchou_index": 67,
     "this_month_avg": 13.1,
     "appearance_pct": 100,
-    "recent_avg": 11.1,
-    "prev_avg": 13.8
+    "recent_avg": 11.4,
+    "prev_avg": 13.3
   },
   {
     "id": 52,
@@ -293,10 +293,10 @@
     "typical_size_max": 60,
     "size_unit": "cm",
     "bakuchou_index": 65,
-    "this_month_avg": 10.5,
+    "this_month_avg": 10.4,
     "appearance_pct": 100,
-    "recent_avg": 8.4,
-    "prev_avg": 6.2
+    "recent_avg": 8.5,
+    "prev_avg": 5.8
   },
   {
     "id": 18,
@@ -323,7 +323,7 @@
     "this_month_avg": 10.2,
     "appearance_pct": 100,
     "recent_avg": 5.8,
-    "prev_avg": 2.9
+    "prev_avg": 3
   },
   {
     "id": 33,
@@ -376,8 +376,8 @@
     "bakuchou_index": 100,
     "this_month_avg": 7.9,
     "appearance_pct": 100,
-    "recent_avg": 11,
-    "prev_avg": 10.5
+    "recent_avg": 11.9,
+    "prev_avg": 9.5
   },
   {
     "id": 6,
@@ -399,11 +399,11 @@
     "typical_size_min": 40,
     "typical_size_max": 80,
     "size_unit": "cm",
-    "bakuchou_index": 100,
+    "bakuchou_index": 99,
     "this_month_avg": 7.7,
     "appearance_pct": 100,
-    "recent_avg": 8.9,
-    "prev_avg": 13.5
+    "recent_avg": 9.4,
+    "prev_avg": 12.3
   },
   {
     "id": 67,
@@ -429,8 +429,8 @@
     "bakuchou_index": 52,
     "this_month_avg": 7,
     "appearance_pct": 100,
-    "recent_avg": 2,
-    "prev_avg": 3.5
+    "recent_avg": 2.2,
+    "prev_avg": 3.2
   },
   {
     "id": 51,
@@ -455,10 +455,10 @@
     "typical_size_max": 20,
     "size_unit": "cm",
     "bakuchou_index": 1,
-    "this_month_avg": 5.3,
+    "this_month_avg": 6.6,
     "appearance_pct": 100,
-    "recent_avg": 6.1,
-    "prev_avg": 4.2
+    "recent_avg": 8.1,
+    "prev_avg": 4.8
   },
   {
     "id": 77,
@@ -512,7 +512,7 @@
     "this_month_avg": 4.4,
     "appearance_pct": 100,
     "recent_avg": 5.9,
-    "prev_avg": 4.9
+    "prev_avg": 5.1
   },
   {
     "id": 32,
@@ -539,8 +539,8 @@
     "bakuchou_index": 67,
     "this_month_avg": 3.8,
     "appearance_pct": 100,
-    "recent_avg": 4.4,
-    "prev_avg": 3.8
+    "recent_avg": 4.7,
+    "prev_avg": 3.6
   },
   {
     "id": 64,
@@ -567,8 +567,8 @@
     "bakuchou_index": 77,
     "this_month_avg": 3.3,
     "appearance_pct": 100,
-    "recent_avg": 3.4,
-    "prev_avg": 2.4
+    "recent_avg": 3.3,
+    "prev_avg": 2.5
   },
   {
     "id": 87,
@@ -594,8 +594,8 @@
     "bakuchou_index": 56,
     "this_month_avg": 3.2,
     "appearance_pct": 100,
-    "recent_avg": 2.2,
-    "prev_avg": 1.6
+    "recent_avg": 2.3,
+    "prev_avg": 1.7
   },
   {
     "id": 99,
@@ -618,11 +618,11 @@
     "typical_size_min": 15,
     "typical_size_max": 30,
     "size_unit": "cm",
-    "bakuchou_index": 35,
-    "this_month_avg": 2.1,
+    "bakuchou_index": 34,
+    "this_month_avg": 2,
     "appearance_pct": 100,
-    "recent_avg": 2,
-    "prev_avg": 2.6
+    "recent_avg": 1.9,
+    "prev_avg": 2.9
   },
   {
     "id": 30,
@@ -702,8 +702,8 @@
     "bakuchou_index": 103,
     "this_month_avg": 1.8,
     "appearance_pct": 100,
-    "recent_avg": 2.2,
-    "prev_avg": 1
+    "recent_avg": 1.5,
+    "prev_avg": 2
   },
   {
     "id": 61,
@@ -729,8 +729,8 @@
     "bakuchou_index": 76,
     "this_month_avg": 1.7,
     "appearance_pct": 100,
-    "recent_avg": 2,
-    "prev_avg": 1
+    "recent_avg": 1.6,
+    "prev_avg": 2.3
   },
   {
     "id": 85,
@@ -755,8 +755,8 @@
     "bakuchou_index": 100,
     "this_month_avg": 1.7,
     "appearance_pct": 100,
-    "recent_avg": 1.9,
-    "prev_avg": 1.4
+    "recent_avg": 1.8,
+    "prev_avg": 1.8
   },
   {
     "id": 8,
@@ -812,8 +812,8 @@
     "bakuchou_index": 77,
     "this_month_avg": 1.5,
     "appearance_pct": 100,
-    "recent_avg": 1.8,
-    "prev_avg": 1.2
+    "recent_avg": 1.7,
+    "prev_avg": 1.3
   },
   {
     "id": 20,
@@ -840,7 +840,7 @@
     "this_month_avg": 1.4,
     "appearance_pct": 100,
     "recent_avg": 1.3,
-    "prev_avg": 1.8
+    "prev_avg": 1.6
   },
   {
     "id": 98,
@@ -867,7 +867,7 @@
     "this_month_avg": 1.3,
     "appearance_pct": 100,
     "recent_avg": 1,
-    "prev_avg": 1.4
+    "prev_avg": 1.3
   },
   {
     "id": 17,
@@ -1218,8 +1218,8 @@
     "bakuchou_index": 40,
     "this_month_avg": 1,
     "appearance_pct": 100,
-    "recent_avg": 1,
-    "prev_avg": null
+    "recent_avg": null,
+    "prev_avg": 1
   },
   {
     "id": 69,
@@ -1328,7 +1328,7 @@
     "this_month_avg": 1,
     "appearance_pct": 100,
     "recent_avg": 1,
-    "prev_avg": null
+    "prev_avg": 1
   },
   {
     "id": 92,
