@@ -22,11 +22,11 @@ export const fishIndex = [
     "typical_size_min": 15,
     "typical_size_max": 40,
     "size_unit": "cm",
-    "bakuchou_index": 100,
-    "this_month_avg": 756.3,
+    "bakuchou_index": 44,
+    "this_month_avg": 331.4,
     "appearance_pct": 100,
-    "recent_avg": 338.2,
-    "prev_avg": 350.7
+    "recent_avg": 325.9,
+    "prev_avg": 361.6
   },
   {
     "id": 15,
@@ -49,11 +49,11 @@ export const fishIndex = [
     "typical_size_min": 15,
     "typical_size_max": 25,
     "size_unit": "cm",
-    "bakuchou_index": 14,
-    "this_month_avg": 705.4,
+    "bakuchou_index": 6,
+    "this_month_avg": 292.1,
     "appearance_pct": 100,
-    "recent_avg": 1654.3,
-    "prev_avg": 376
+    "recent_avg": 1911.7,
+    "prev_avg": 379.3
   },
   {
     "id": 46,
@@ -76,65 +76,38 @@ export const fishIndex = [
     "typical_size_min": 15,
     "typical_size_max": 30,
     "size_unit": "cm",
-    "bakuchou_index": 4,
-    "this_month_avg": 44.1,
+    "bakuchou_index": 12,
+    "this_month_avg": 135.6,
     "appearance_pct": 100,
-    "recent_avg": 5.5,
-    "prev_avg": 7.1
+    "recent_avg": 2.5,
+    "prev_avg": 10.6
   },
   {
-    "id": 96,
-    "name": "ムツ",
-    "name_kana": "ムツ",
+    "id": 18,
+    "name": "ウミタナゴ",
+    "name_kana": "ウミタナゴ",
     "category": "魚",
     "danger_level": 0,
-    "price_range": 3,
-    "difficulty": 3,
+    "price_range": 1,
+    "difficulty": 1,
     "taste_profile": {
       "texture": "白身",
-      "fat_content": "脂のり",
-      "flavor": "旨味が強い"
+      "fat_content": "淡白",
+      "flavor": "淡白"
     },
     "best_season": [
-      "autumn",
-      "winter"
+      "winter",
+      "spring"
     ],
-    "size_reference": 15.2,
-    "typical_size_min": 30,
-    "typical_size_max": 90,
+    "size_reference": 18.5,
+    "typical_size_min": 15,
+    "typical_size_max": 25,
     "size_unit": "cm",
-    "bakuchou_index": 99,
-    "this_month_avg": 40,
+    "bakuchou_index": 100,
+    "this_month_avg": 33.5,
     "appearance_pct": 100,
-    "recent_avg": 1,
-    "prev_avg": 1.3
-  },
-  {
-    "id": 1,
-    "name": "アイゴ",
-    "name_kana": "アイゴ",
-    "category": "魚",
-    "danger_level": 2,
-    "price_range": 2,
-    "difficulty": 3,
-    "taste_profile": {
-      "texture": "白身",
-      "fat_content": "脂のり",
-      "flavor": "旨味が強い"
-    },
-    "best_season": [
-      "summer",
-      "autumn"
-    ],
-    "size_reference": 17.2,
-    "typical_size_min": 20,
-    "typical_size_max": 40,
-    "size_unit": "cm",
-    "bakuchou_index": 39,
-    "this_month_avg": 39.5,
-    "appearance_pct": 100,
-    "recent_avg": null,
-    "prev_avg": null
+    "recent_avg": 6,
+    "prev_avg": 3.4
   },
   {
     "id": 11,
@@ -157,11 +130,64 @@ export const fishIndex = [
     "typical_size_min": 20,
     "typical_size_max": 40,
     "size_unit": "cm",
-    "bakuchou_index": 88,
-    "this_month_avg": 28.5,
+    "bakuchou_index": 100,
+    "this_month_avg": 32.5,
     "appearance_pct": 100,
-    "recent_avg": 28.2,
-    "prev_avg": 19.2
+    "recent_avg": 29.4,
+    "prev_avg": 19.6
+  },
+  {
+    "id": 60,
+    "name": "シロギス",
+    "name_kana": "シロギス",
+    "category": "魚",
+    "danger_level": 0,
+    "price_range": 2,
+    "difficulty": 1,
+    "taste_profile": {
+      "texture": "白身",
+      "fat_content": "淡白",
+      "flavor": "淡白"
+    },
+    "best_season": [
+      "summer"
+    ],
+    "size_reference": 16,
+    "typical_size_min": 15,
+    "typical_size_max": 30,
+    "size_unit": "cm",
+    "bakuchou_index": 17,
+    "this_month_avg": 32.5,
+    "appearance_pct": 100,
+    "recent_avg": 10.2,
+    "prev_avg": 6.6
+  },
+  {
+    "id": 96,
+    "name": "ムツ",
+    "name_kana": "ムツ",
+    "category": "魚",
+    "danger_level": 0,
+    "price_range": 3,
+    "difficulty": 3,
+    "taste_profile": {
+      "texture": "白身",
+      "fat_content": "脂のり",
+      "flavor": "旨味が強い"
+    },
+    "best_season": [
+      "autumn",
+      "winter"
+    ],
+    "size_reference": 15.2,
+    "typical_size_min": 30,
+    "typical_size_max": 90,
+    "size_unit": "cm",
+    "bakuchou_index": 46,
+    "this_month_avg": 18.7,
+    "appearance_pct": 100,
+    "recent_avg": 1,
+    "prev_avg": 1.5
   },
   {
     "id": 27,
@@ -184,37 +210,11 @@ export const fishIndex = [
     "typical_size_min": 15,
     "typical_size_max": 35,
     "size_unit": "cm",
-    "bakuchou_index": 52,
-    "this_month_avg": 27.5,
+    "bakuchou_index": 32,
+    "this_month_avg": 17,
     "appearance_pct": 100,
-    "recent_avg": 13.3,
-    "prev_avg": 25.2
-  },
-  {
-    "id": 60,
-    "name": "シロギス",
-    "name_kana": "シロギス",
-    "category": "魚",
-    "danger_level": 0,
-    "price_range": 2,
-    "difficulty": 1,
-    "taste_profile": {
-      "texture": "白身",
-      "fat_content": "淡白",
-      "flavor": "淡白"
-    },
-    "best_season": [
-      "summer"
-    ],
-    "size_reference": 16,
-    "typical_size_min": 15,
-    "typical_size_max": 30,
-    "size_unit": "cm",
-    "bakuchou_index": 11,
-    "this_month_avg": 20.8,
-    "appearance_pct": 100,
-    "recent_avg": 10.2,
-    "prev_avg": 7
+    "recent_avg": 12.4,
+    "prev_avg": 25.5
   },
   {
     "id": 42,
@@ -239,38 +239,11 @@ export const fishIndex = [
     "typical_size_min": 25,
     "typical_size_max": 60,
     "size_unit": "cm",
-    "bakuchou_index": 67,
-    "this_month_avg": 13.1,
+    "bakuchou_index": 46,
+    "this_month_avg": 8.9,
     "appearance_pct": 100,
-    "recent_avg": 11.4,
-    "prev_avg": 13.3
-  },
-  {
-    "id": 52,
-    "name": "サバ",
-    "name_kana": "サバ",
-    "category": "魚",
-    "danger_level": 0,
-    "price_range": 1,
-    "difficulty": 1,
-    "taste_profile": {
-      "texture": "青魚",
-      "fat_content": "脂のり",
-      "flavor": "旨味が強い"
-    },
-    "best_season": [
-      "autumn",
-      "winter"
-    ],
-    "size_reference": 26.4,
-    "typical_size_min": 20,
-    "typical_size_max": 50,
-    "size_unit": "cm",
-    "bakuchou_index": 37,
-    "this_month_avg": 11.2,
-    "appearance_pct": 100,
-    "recent_avg": 1.4,
-    "prev_avg": 1
+    "recent_avg": 11.3,
+    "prev_avg": 12.8
   },
   {
     "id": 83,
@@ -293,118 +266,11 @@ export const fishIndex = [
     "typical_size_min": 20,
     "typical_size_max": 60,
     "size_unit": "cm",
-    "bakuchou_index": 65,
-    "this_month_avg": 10.4,
+    "bakuchou_index": 52,
+    "this_month_avg": 8.4,
     "appearance_pct": 100,
     "recent_avg": 8.5,
     "prev_avg": 5.8
-  },
-  {
-    "id": 18,
-    "name": "ウミタナゴ",
-    "name_kana": "ウミタナゴ",
-    "category": "魚",
-    "danger_level": 0,
-    "price_range": 1,
-    "difficulty": 1,
-    "taste_profile": {
-      "texture": "白身",
-      "fat_content": "淡白",
-      "flavor": "淡白"
-    },
-    "best_season": [
-      "winter",
-      "spring"
-    ],
-    "size_reference": 18.5,
-    "typical_size_min": 15,
-    "typical_size_max": 25,
-    "size_unit": "cm",
-    "bakuchou_index": 30,
-    "this_month_avg": 10.2,
-    "appearance_pct": 100,
-    "recent_avg": 5.8,
-    "prev_avg": 3
-  },
-  {
-    "id": 33,
-    "name": "カワハギ",
-    "name_kana": "カワハギ",
-    "category": "魚",
-    "danger_level": 1,
-    "price_range": 3,
-    "difficulty": 3,
-    "taste_profile": {
-      "texture": "白身",
-      "fat_content": "淡白",
-      "flavor": "旨味が強い"
-    },
-    "best_season": [
-      "autumn",
-      "winter"
-    ],
-    "size_reference": 17.8,
-    "typical_size_min": 20,
-    "typical_size_max": 35,
-    "size_unit": "cm",
-    "bakuchou_index": 63,
-    "this_month_avg": 10.1,
-    "appearance_pct": 100,
-    "recent_avg": 1,
-    "prev_avg": 1.6
-  },
-  {
-    "id": 90,
-    "name": "ボラ",
-    "name_kana": "ボラ",
-    "category": "魚",
-    "danger_level": 0,
-    "price_range": 1,
-    "difficulty": 3,
-    "taste_profile": {
-      "texture": "白身",
-      "fat_content": "普通",
-      "flavor": "磯の風味"
-    },
-    "best_season": [
-      "autumn",
-      "winter"
-    ],
-    "size_reference": 35.3,
-    "typical_size_min": 30,
-    "typical_size_max": 60,
-    "size_unit": "cm",
-    "bakuchou_index": 100,
-    "this_month_avg": 7.9,
-    "appearance_pct": 100,
-    "recent_avg": 11.9,
-    "prev_avg": 9.5
-  },
-  {
-    "id": 6,
-    "name": "アナゴ",
-    "name_kana": "アナゴ",
-    "category": "魚",
-    "danger_level": 1,
-    "price_range": 3,
-    "difficulty": 2,
-    "taste_profile": {
-      "texture": "白身",
-      "fat_content": "脂のり",
-      "flavor": "旨味が強い"
-    },
-    "best_season": [
-      "summer"
-    ],
-    "size_reference": 43.6,
-    "typical_size_min": 40,
-    "typical_size_max": 80,
-    "size_unit": "cm",
-    "bakuchou_index": 99,
-    "this_month_avg": 7.7,
-    "appearance_pct": 100,
-    "recent_avg": 9.4,
-    "prev_avg": 12.3
   },
   {
     "id": 67,
@@ -427,11 +293,147 @@ export const fishIndex = [
     "typical_size_min": 30,
     "typical_size_max": 60,
     "size_unit": "cm",
-    "bakuchou_index": 52,
-    "this_month_avg": 7,
+    "bakuchou_index": 38,
+    "this_month_avg": 5.1,
     "appearance_pct": 100,
-    "recent_avg": 2.2,
+    "recent_avg": 2.4,
     "prev_avg": 3.2
+  },
+  {
+    "id": 6,
+    "name": "アナゴ",
+    "name_kana": "アナゴ",
+    "category": "魚",
+    "danger_level": 1,
+    "price_range": 3,
+    "difficulty": 2,
+    "taste_profile": {
+      "texture": "白身",
+      "fat_content": "脂のり",
+      "flavor": "旨味が強い"
+    },
+    "best_season": [
+      "summer"
+    ],
+    "size_reference": 43.6,
+    "typical_size_min": 40,
+    "typical_size_max": 80,
+    "size_unit": "cm",
+    "bakuchou_index": 59,
+    "this_month_avg": 4.6,
+    "appearance_pct": 100,
+    "recent_avg": 9.5,
+    "prev_avg": 12.9
+  },
+  {
+    "id": 90,
+    "name": "ボラ",
+    "name_kana": "ボラ",
+    "category": "魚",
+    "danger_level": 0,
+    "price_range": 1,
+    "difficulty": 3,
+    "taste_profile": {
+      "texture": "白身",
+      "fat_content": "普通",
+      "flavor": "磯の風味"
+    },
+    "best_season": [
+      "autumn",
+      "winter"
+    ],
+    "size_reference": 35.3,
+    "typical_size_min": 30,
+    "typical_size_max": 60,
+    "size_unit": "cm",
+    "bakuchou_index": 56,
+    "this_month_avg": 4.4,
+    "appearance_pct": 100,
+    "recent_avg": 11,
+    "prev_avg": 7.9
+  },
+  {
+    "id": 32,
+    "name": "カレイ",
+    "name_kana": "カレイ",
+    "category": "魚",
+    "danger_level": 0,
+    "price_range": 2,
+    "difficulty": 2,
+    "taste_profile": {
+      "texture": "白身",
+      "fat_content": "淡白",
+      "flavor": "旨味が強い"
+    },
+    "best_season": [
+      "autumn",
+      "winter",
+      "spring"
+    ],
+    "size_reference": 24.5,
+    "typical_size_min": 20,
+    "typical_size_max": 45,
+    "size_unit": "cm",
+    "bakuchou_index": 71,
+    "this_month_avg": 4,
+    "appearance_pct": 100,
+    "recent_avg": 4.7,
+    "prev_avg": 3.6
+  },
+  {
+    "id": 52,
+    "name": "サバ",
+    "name_kana": "サバ",
+    "category": "魚",
+    "danger_level": 0,
+    "price_range": 1,
+    "difficulty": 1,
+    "taste_profile": {
+      "texture": "青魚",
+      "fat_content": "脂のり",
+      "flavor": "旨味が強い"
+    },
+    "best_season": [
+      "autumn",
+      "winter"
+    ],
+    "size_reference": 26.4,
+    "typical_size_min": 20,
+    "typical_size_max": 50,
+    "size_unit": "cm",
+    "bakuchou_index": 13,
+    "this_month_avg": 4,
+    "appearance_pct": 100,
+    "recent_avg": 1.3,
+    "prev_avg": 1.2
+  },
+  {
+    "id": 64,
+    "name": "セイゴ",
+    "name_kana": "セイゴ",
+    "category": "魚",
+    "danger_level": 1,
+    "price_range": 1,
+    "difficulty": 2,
+    "taste_profile": {
+      "texture": "白身",
+      "fat_content": "淡白",
+      "flavor": "淡白"
+    },
+    "best_season": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "size_reference": 22.3,
+    "typical_size_min": 20,
+    "typical_size_max": 40,
+    "size_unit": "cm",
+    "bakuchou_index": 91,
+    "this_month_avg": 3.9,
+    "appearance_pct": 100,
+    "recent_avg": 3.5,
+    "prev_avg": 2.5
   },
   {
     "id": 51,
@@ -456,10 +458,10 @@ export const fishIndex = [
     "typical_size_max": 20,
     "size_unit": "cm",
     "bakuchou_index": 1,
-    "this_month_avg": 6.6,
+    "this_month_avg": 3.5,
     "appearance_pct": 100,
-    "recent_avg": 8.1,
-    "prev_avg": 4.8
+    "recent_avg": 7.9,
+    "prev_avg": 5.4
   },
   {
     "id": 77,
@@ -482,11 +484,38 @@ export const fishIndex = [
     "typical_size_min": 10,
     "typical_size_max": 25,
     "size_unit": "cm",
-    "bakuchou_index": 23,
-    "this_month_avg": 4.8,
+    "bakuchou_index": 16,
+    "this_month_avg": 3.3,
     "appearance_pct": 100,
     "recent_avg": 1.3,
     "prev_avg": null
+  },
+  {
+    "id": 33,
+    "name": "カワハギ",
+    "name_kana": "カワハギ",
+    "category": "魚",
+    "danger_level": 1,
+    "price_range": 3,
+    "difficulty": 3,
+    "taste_profile": {
+      "texture": "白身",
+      "fat_content": "淡白",
+      "flavor": "旨味が強い"
+    },
+    "best_season": [
+      "autumn",
+      "winter"
+    ],
+    "size_reference": 17.8,
+    "typical_size_min": 20,
+    "typical_size_max": 35,
+    "size_unit": "cm",
+    "bakuchou_index": 16,
+    "this_month_avg": 2.5,
+    "appearance_pct": 100,
+    "recent_avg": 1,
+    "prev_avg": 1.6
   },
   {
     "id": 68,
@@ -509,94 +538,11 @@ export const fishIndex = [
     "typical_size_min": 60,
     "typical_size_max": 150,
     "size_unit": "cm",
-    "bakuchou_index": 16,
-    "this_month_avg": 4.4,
+    "bakuchou_index": 9,
+    "this_month_avg": 2.5,
     "appearance_pct": 100,
-    "recent_avg": 5.9,
-    "prev_avg": 5.1
-  },
-  {
-    "id": 32,
-    "name": "カレイ",
-    "name_kana": "カレイ",
-    "category": "魚",
-    "danger_level": 0,
-    "price_range": 2,
-    "difficulty": 2,
-    "taste_profile": {
-      "texture": "白身",
-      "fat_content": "淡白",
-      "flavor": "旨味が強い"
-    },
-    "best_season": [
-      "autumn",
-      "winter",
-      "spring"
-    ],
-    "size_reference": 24.5,
-    "typical_size_min": 20,
-    "typical_size_max": 45,
-    "size_unit": "cm",
-    "bakuchou_index": 67,
-    "this_month_avg": 3.8,
-    "appearance_pct": 100,
-    "recent_avg": 4.7,
-    "prev_avg": 3.6
-  },
-  {
-    "id": 64,
-    "name": "セイゴ",
-    "name_kana": "セイゴ",
-    "category": "魚",
-    "danger_level": 1,
-    "price_range": 1,
-    "difficulty": 2,
-    "taste_profile": {
-      "texture": "白身",
-      "fat_content": "淡白",
-      "flavor": "淡白"
-    },
-    "best_season": [
-      "spring",
-      "summer",
-      "autumn"
-    ],
-    "size_reference": 22.3,
-    "typical_size_min": 20,
-    "typical_size_max": 40,
-    "size_unit": "cm",
-    "bakuchou_index": 77,
-    "this_month_avg": 3.3,
-    "appearance_pct": 100,
-    "recent_avg": 3.3,
-    "prev_avg": 2.5
-  },
-  {
-    "id": 87,
-    "name": "ベラ",
-    "name_kana": "ベラ",
-    "category": "魚",
-    "danger_level": 0,
-    "price_range": 1,
-    "difficulty": 1,
-    "taste_profile": {
-      "texture": "白身",
-      "fat_content": "淡白",
-      "flavor": "淡白"
-    },
-    "best_season": [
-      "summer",
-      "autumn"
-    ],
-    "size_reference": 17.9,
-    "typical_size_min": 10,
-    "typical_size_max": 30,
-    "size_unit": "cm",
-    "bakuchou_index": 56,
-    "this_month_avg": 3.2,
-    "appearance_pct": 100,
-    "recent_avg": 2.3,
-    "prev_avg": 1.7
+    "recent_avg": 5.7,
+    "prev_avg": 5.4
   },
   {
     "id": 99,
@@ -619,19 +565,72 @@ export const fishIndex = [
     "typical_size_min": 15,
     "typical_size_max": 30,
     "size_unit": "cm",
-    "bakuchou_index": 34,
-    "this_month_avg": 2,
+    "bakuchou_index": 39,
+    "this_month_avg": 2.3,
     "appearance_pct": 100,
-    "recent_avg": 1.9,
-    "prev_avg": 2.9
+    "recent_avg": 1.6,
+    "prev_avg": 3.1
   },
   {
-    "id": 30,
-    "name": "カマス",
-    "name_kana": "カマス",
+    "id": 97,
+    "name": "メゴチ",
+    "name_kana": "メゴチ",
+    "category": "魚",
+    "danger_level": 1,
+    "price_range": 1,
+    "difficulty": 2,
+    "taste_profile": {
+      "texture": "白身",
+      "fat_content": "淡白",
+      "flavor": "淡白"
+    },
+    "best_season": [
+      "summer"
+    ],
+    "size_reference": 12.1,
+    "typical_size_min": 10,
+    "typical_size_max": 20,
+    "size_unit": "cm",
+    "bakuchou_index": 7,
+    "this_month_avg": 1.7,
+    "appearance_pct": 100,
+    "recent_avg": null,
+    "prev_avg": null
+  },
+  {
+    "id": 87,
+    "name": "ベラ",
+    "name_kana": "ベラ",
     "category": "魚",
     "danger_level": 0,
-    "price_range": 2,
+    "price_range": 1,
+    "difficulty": 1,
+    "taste_profile": {
+      "texture": "白身",
+      "fat_content": "淡白",
+      "flavor": "淡白"
+    },
+    "best_season": [
+      "summer",
+      "autumn"
+    ],
+    "size_reference": 17.9,
+    "typical_size_min": 10,
+    "typical_size_max": 30,
+    "size_unit": "cm",
+    "bakuchou_index": 26,
+    "this_month_avg": 1.5,
+    "appearance_pct": 100,
+    "recent_avg": 2.3,
+    "prev_avg": 1.7
+  },
+  {
+    "id": 2,
+    "name": "アイナメ",
+    "name_kana": "アイナメ",
+    "category": "魚",
+    "danger_level": 0,
+    "price_range": 3,
     "difficulty": 2,
     "taste_profile": {
       "texture": "白身",
@@ -639,17 +638,17 @@ export const fishIndex = [
       "flavor": "旨味が強い"
     },
     "best_season": [
-      "autumn",
-      "winter"
+      "winter",
+      "spring"
     ],
-    "size_reference": 22.9,
+    "size_reference": 25.5,
     "typical_size_min": 20,
-    "typical_size_max": 45,
+    "typical_size_max": 60,
     "size_unit": "cm",
-    "bakuchou_index": 9,
-    "this_month_avg": 1.8,
+    "bakuchou_index": 76,
+    "this_month_avg": 1.2,
     "appearance_pct": 100,
-    "recent_avg": 2,
+    "recent_avg": 1,
     "prev_avg": 1
   },
   {
@@ -673,38 +672,11 @@ export const fishIndex = [
     "typical_size_min": 25,
     "typical_size_max": 50,
     "size_unit": "cm",
-    "bakuchou_index": 102,
-    "this_month_avg": 1.8,
+    "bakuchou_index": 68,
+    "this_month_avg": 1.2,
     "appearance_pct": 100,
     "recent_avg": null,
     "prev_avg": null
-  },
-  {
-    "id": 103,
-    "name": "ワラサ",
-    "name_kana": "ワラサ",
-    "category": "魚",
-    "danger_level": 0,
-    "price_range": 3,
-    "difficulty": 3,
-    "taste_profile": {
-      "texture": "赤身",
-      "fat_content": "脂のり",
-      "flavor": "旨味が強く脂がのりブリに近い風味"
-    },
-    "best_season": [
-      "autumn",
-      "winter"
-    ],
-    "size_reference": 71.5,
-    "typical_size_min": 60,
-    "typical_size_max": 80,
-    "size_unit": "cm",
-    "bakuchou_index": 103,
-    "this_month_avg": 1.8,
-    "appearance_pct": 100,
-    "recent_avg": 1.5,
-    "prev_avg": 2
   },
   {
     "id": 61,
@@ -727,37 +699,11 @@ export const fishIndex = [
     "typical_size_min": 60,
     "typical_size_max": 100,
     "size_unit": "cm",
-    "bakuchou_index": 76,
-    "this_month_avg": 1.7,
+    "bakuchou_index": 50,
+    "this_month_avg": 1.1,
     "appearance_pct": 100,
-    "recent_avg": 1.6,
+    "recent_avg": 1.5,
     "prev_avg": 2.3
-  },
-  {
-    "id": 85,
-    "name": "ブリ",
-    "name_kana": "ブリ",
-    "category": "魚",
-    "danger_level": 0,
-    "price_range": 2,
-    "difficulty": 3,
-    "taste_profile": {
-      "texture": "白身",
-      "fat_content": "脂のり",
-      "flavor": "旨味が強い"
-    },
-    "best_season": [
-      "winter"
-    ],
-    "size_reference": 87.3,
-    "typical_size_min": 60,
-    "typical_size_max": 120,
-    "size_unit": "cm",
-    "bakuchou_index": 100,
-    "this_month_avg": 1.7,
-    "appearance_pct": 100,
-    "recent_avg": 1.8,
-    "prev_avg": 1.8
   },
   {
     "id": 8,
@@ -782,39 +728,40 @@ export const fishIndex = [
     "typical_size_min": 20,
     "typical_size_max": 45,
     "size_unit": "cm",
-    "bakuchou_index": 8,
-    "this_month_avg": 1.5,
+    "bakuchou_index": 5,
+    "this_month_avg": 1,
     "appearance_pct": 100,
     "recent_avg": null,
     "prev_avg": null
   },
   {
-    "id": 84,
-    "name": "フッコ",
-    "name_kana": "フッコ",
+    "id": 16,
+    "name": "ウツボ",
+    "name_kana": "ウツボ",
     "category": "魚",
-    "danger_level": 0,
+    "danger_level": 1,
     "price_range": 2,
-    "difficulty": 2,
+    "difficulty": 3,
     "taste_profile": {
       "texture": "白身",
       "fat_content": "普通",
-      "flavor": "淡白"
+      "flavor": "旨味が強い"
     },
     "best_season": [
       "spring",
       "summer",
-      "autumn"
+      "autumn",
+      "winter"
     ],
-    "size_reference": 49.3,
-    "typical_size_min": 30,
-    "typical_size_max": 60,
+    "size_reference": 50,
+    "typical_size_min": 50,
+    "typical_size_max": 120,
     "size_unit": "cm",
-    "bakuchou_index": 77,
-    "this_month_avg": 1.5,
+    "bakuchou_index": 100,
+    "this_month_avg": 1,
     "appearance_pct": 100,
-    "recent_avg": 1.7,
-    "prev_avg": 1.3
+    "recent_avg": null,
+    "prev_avg": null
   },
   {
     "id": 20,
@@ -837,127 +784,19 @@ export const fishIndex = [
     "typical_size_min": 20,
     "typical_size_max": 40,
     "size_unit": "cm",
-    "bakuchou_index": 65,
-    "this_month_avg": 1.4,
+    "bakuchou_index": 46,
+    "this_month_avg": 1,
     "appearance_pct": 100,
     "recent_avg": 1.3,
     "prev_avg": 1.6
   },
   {
-    "id": 98,
-    "name": "メジナ",
-    "name_kana": "メジナ",
+    "id": 30,
+    "name": "カマス",
+    "name_kana": "カマス",
     "category": "魚",
     "danger_level": 0,
     "price_range": 2,
-    "difficulty": 3,
-    "taste_profile": {
-      "texture": "白身",
-      "fat_content": "普通",
-      "flavor": "磯の風味"
-    },
-    "best_season": [
-      "winter",
-      "spring"
-    ],
-    "size_reference": 25.9,
-    "typical_size_min": 20,
-    "typical_size_max": 50,
-    "size_unit": "cm",
-    "bakuchou_index": 29,
-    "this_month_avg": 1.3,
-    "appearance_pct": 100,
-    "recent_avg": 1,
-    "prev_avg": 1.3
-  },
-  {
-    "id": 17,
-    "name": "ウマヅラハギ",
-    "name_kana": "ウマヅラハギ",
-    "category": "魚",
-    "danger_level": 1,
-    "price_range": 2,
-    "difficulty": 2,
-    "taste_profile": {
-      "texture": "白身",
-      "fat_content": "淡白",
-      "flavor": "旨味が強い"
-    },
-    "best_season": [
-      "autumn",
-      "winter"
-    ],
-    "size_reference": 20.7,
-    "typical_size_min": 20,
-    "typical_size_max": 40,
-    "size_unit": "cm",
-    "bakuchou_index": 100,
-    "this_month_avg": 1.2,
-    "appearance_pct": 100,
-    "recent_avg": null,
-    "prev_avg": null
-  },
-  {
-    "id": 93,
-    "name": "マダイ",
-    "name_kana": "マダイ",
-    "category": "魚",
-    "danger_level": 0,
-    "price_range": 3,
-    "difficulty": 3,
-    "taste_profile": {
-      "texture": "白身",
-      "fat_content": "普通",
-      "flavor": "旨味が強い"
-    },
-    "best_season": [
-      "spring",
-      "autumn"
-    ],
-    "size_reference": 73.6,
-    "typical_size_min": 30,
-    "typical_size_max": 80,
-    "size_unit": "cm",
-    "bakuchou_index": 80,
-    "this_month_avg": 1.2,
-    "appearance_pct": 100,
-    "recent_avg": 1,
-    "prev_avg": null
-  },
-  {
-    "id": 45,
-    "name": "コショウダイ",
-    "name_kana": "コショウダイ",
-    "category": "魚",
-    "danger_level": 1,
-    "price_range": 2,
-    "difficulty": 3,
-    "taste_profile": {
-      "texture": "白身",
-      "fat_content": "普通",
-      "flavor": "旨味が強い"
-    },
-    "best_season": [
-      "summer",
-      "autumn"
-    ],
-    "size_reference": 30,
-    "typical_size_min": 30,
-    "typical_size_max": 60,
-    "size_unit": "cm",
-    "bakuchou_index": 35,
-    "this_month_avg": 1.1,
-    "appearance_pct": 100,
-    "recent_avg": null,
-    "prev_avg": 1.2
-  },
-  {
-    "id": 2,
-    "name": "アイナメ",
-    "name_kana": "アイナメ",
-    "category": "魚",
-    "danger_level": 0,
-    "price_range": 3,
     "difficulty": 2,
     "taste_profile": {
       "texture": "白身",
@@ -965,340 +804,41 @@ export const fishIndex = [
       "flavor": "旨味が強い"
     },
     "best_season": [
-      "winter",
-      "spring"
-    ],
-    "size_reference": 25.5,
-    "typical_size_min": 20,
-    "typical_size_max": 60,
-    "size_unit": "cm",
-    "bakuchou_index": 64,
-    "this_month_avg": 1,
-    "appearance_pct": 100,
-    "recent_avg": 1,
-    "prev_avg": 1
-  },
-  {
-    "id": 14,
-    "name": "イナダ",
-    "name_kana": "イナダ",
-    "category": "魚",
-    "danger_level": 0,
-    "price_range": 2,
-    "difficulty": 2,
-    "taste_profile": {
-      "texture": "青魚",
-      "fat_content": "普通",
-      "flavor": "旨味が強い"
-    },
-    "best_season": [
       "autumn",
       "winter"
     ],
-    "size_reference": 45.3,
-    "typical_size_min": 40,
-    "typical_size_max": 60,
+    "size_reference": 22.9,
+    "typical_size_min": 20,
+    "typical_size_max": 45,
     "size_unit": "cm",
-    "bakuchou_index": 75,
+    "bakuchou_index": 5,
     "this_month_avg": 1,
     "appearance_pct": 100,
-    "recent_avg": null,
-    "prev_avg": null
+    "recent_avg": 1.9,
+    "prev_avg": 1
   },
   {
-    "id": 22,
-    "name": "オオモンハタ",
-    "name_kana": "オオモンハタ",
+    "id": 56,
+    "name": "シマイサキ",
+    "name_kana": "シマイサキ",
     "category": "魚",
-    "danger_level": 0,
-    "price_range": 3,
-    "difficulty": 3,
+    "danger_level": 1,
+    "price_range": 1,
+    "difficulty": 2,
     "taste_profile": {
       "texture": "白身",
       "fat_content": "淡白",
-      "flavor": "旨味が強い"
+      "flavor": "淡白"
     },
     "best_season": [
       "summer",
       "autumn"
     ],
-    "size_reference": 20,
-    "typical_size_min": 20,
-    "typical_size_max": 50,
-    "size_unit": "cm",
-    "bakuchou_index": 100,
-    "this_month_avg": 1,
-    "appearance_pct": 100,
-    "recent_avg": 1,
-    "prev_avg": null
-  },
-  {
-    "id": 29,
-    "name": "カタボシイワシ",
-    "name_kana": "カタボシイワシ",
-    "category": "魚",
-    "danger_level": 0,
-    "price_range": 1,
-    "difficulty": 2,
-    "taste_profile": {
-      "texture": "青魚",
-      "fat_content": "普通",
-      "flavor": "磯の風味"
-    },
-    "best_season": [
-      "spring",
-      "summer"
-    ],
-    "size_reference": 24.3,
+    "size_reference": 22.5,
     "typical_size_min": 15,
-    "typical_size_max": 25,
-    "size_unit": "cm",
-    "bakuchou_index": 16,
-    "this_month_avg": 1,
-    "appearance_pct": 100,
-    "recent_avg": 1,
-    "prev_avg": null
-  },
-  {
-    "id": 34,
-    "name": "キジハタ",
-    "name_kana": "キジハタ",
-    "category": "魚",
-    "danger_level": 1,
-    "price_range": 4,
-    "difficulty": 3,
-    "taste_profile": {
-      "texture": "白身",
-      "fat_content": "淡白",
-      "flavor": "旨味が強い"
-    },
-    "best_season": [
-      "summer",
-      "autumn"
-    ],
-    "size_reference": 31,
-    "typical_size_min": 25,
-    "typical_size_max": 50,
-    "size_unit": "cm",
-    "bakuchou_index": 49,
-    "this_month_avg": 1,
-    "appearance_pct": 100,
-    "recent_avg": null,
-    "prev_avg": 1
-  },
-  {
-    "id": 37,
-    "name": "ギマ",
-    "name_kana": "ギマ",
-    "category": "魚",
-    "danger_level": 1,
-    "price_range": 1,
-    "difficulty": 2,
-    "taste_profile": {
-      "texture": "白身",
-      "fat_content": "淡白",
-      "flavor": "淡白"
-    },
-    "best_season": [
-      "summer",
-      "autumn"
-    ],
-    "size_reference": 18,
-    "typical_size_min": 10,
-    "typical_size_max": 20,
-    "size_unit": "cm",
-    "bakuchou_index": 29,
-    "this_month_avg": 1,
-    "appearance_pct": 100,
-    "recent_avg": 1,
-    "prev_avg": null
-  },
-  {
-    "id": 50,
-    "name": "サゴシ",
-    "name_kana": "サゴシ",
-    "category": "魚",
-    "danger_level": 0,
-    "price_range": 2,
-    "difficulty": 3,
-    "taste_profile": {
-      "texture": "青魚",
-      "fat_content": "普通",
-      "flavor": "旨味が強い"
-    },
-    "best_season": [
-      "autumn",
-      "winter"
-    ],
-    "size_reference": 53.3,
-    "typical_size_min": 40,
-    "typical_size_max": 60,
-    "size_unit": "cm",
-    "bakuchou_index": 67,
-    "this_month_avg": 1,
-    "appearance_pct": 100,
-    "recent_avg": 1,
-    "prev_avg": null
-  },
-  {
-    "id": 54,
-    "name": "サワラ",
-    "name_kana": "サワラ",
-    "category": "魚",
-    "danger_level": 1,
-    "price_range": 3,
-    "difficulty": 3,
-    "taste_profile": {
-      "texture": "白身",
-      "fat_content": "脂のり",
-      "flavor": "旨味が強い"
-    },
-    "best_season": [
-      "spring",
-      "autumn",
-      "winter"
-    ],
-    "size_reference": 68,
-    "typical_size_min": 50,
-    "typical_size_max": 100,
-    "size_unit": "cm",
-    "bakuchou_index": 75,
-    "this_month_avg": 1,
-    "appearance_pct": 100,
-    "recent_avg": 1,
-    "prev_avg": 1
-  },
-  {
-    "id": 57,
-    "name": "シマダイ",
-    "name_kana": "シマダイ",
-    "category": "魚",
-    "danger_level": 1,
-    "price_range": 3,
-    "difficulty": 3,
-    "taste_profile": {
-      "texture": "白身",
-      "fat_content": "普通",
-      "flavor": "旨味が強い"
-    },
-    "best_season": [
-      "summer",
-      "autumn"
-    ],
-    "size_reference": 22.7,
-    "typical_size_min": 10,
-    "typical_size_max": 30,
-    "size_unit": "cm",
-    "bakuchou_index": 24,
-    "this_month_avg": 1,
-    "appearance_pct": 100,
-    "recent_avg": null,
-    "prev_avg": 1
-  },
-  {
-    "id": 58,
-    "name": "ショゴ",
-    "name_kana": "ショゴ",
-    "category": "魚",
-    "danger_level": 0,
-    "price_range": 2,
-    "difficulty": 2,
-    "taste_profile": {
-      "texture": "白身",
-      "fat_content": "普通",
-      "flavor": "旨味が強い"
-    },
-    "best_season": [
-      "summer",
-      "autumn"
-    ],
-    "size_reference": 30.8,
-    "typical_size_min": 20,
     "typical_size_max": 40,
     "size_unit": "cm",
-    "bakuchou_index": 40,
-    "this_month_avg": 1,
-    "appearance_pct": 100,
-    "recent_avg": null,
-    "prev_avg": 1
-  },
-  {
-    "id": 69,
-    "name": "ダツ",
-    "name_kana": "ダツ",
-    "category": "魚",
-    "danger_level": 2,
-    "price_range": 1,
-    "difficulty": 2,
-    "taste_profile": {
-      "texture": "白身",
-      "fat_content": "淡白",
-      "flavor": "淡白"
-    },
-    "best_season": [
-      "summer",
-      "autumn"
-    ],
-    "size_reference": 67.8,
-    "typical_size_min": 50,
-    "typical_size_max": 100,
-    "size_unit": "cm",
-    "bakuchou_index": 75,
-    "this_month_avg": 1,
-    "appearance_pct": 100,
-    "recent_avg": 1,
-    "prev_avg": null
-  },
-  {
-    "id": 75,
-    "name": "ニベ",
-    "name_kana": "ニベ",
-    "category": "魚",
-    "danger_level": 0,
-    "price_range": 2,
-    "difficulty": 3,
-    "taste_profile": {
-      "texture": "白身",
-      "fat_content": "普通",
-      "flavor": "旨味が強い"
-    },
-    "best_season": [
-      "spring",
-      "summer",
-      "autumn"
-    ],
-    "size_reference": 38.8,
-    "typical_size_min": 30,
-    "typical_size_max": 80,
-    "size_unit": "cm",
-    "bakuchou_index": 88,
-    "this_month_avg": 1,
-    "appearance_pct": 100,
-    "recent_avg": null,
-    "prev_avg": null
-  },
-  {
-    "id": 80,
-    "name": "ヒイラギ",
-    "name_kana": "ヒイラギ",
-    "category": "魚",
-    "danger_level": 1,
-    "price_range": 1,
-    "difficulty": 1,
-    "taste_profile": {
-      "texture": "白身",
-      "fat_content": "淡白",
-      "flavor": "淡白"
-    },
-    "best_season": [
-      "summer",
-      "autumn"
-    ],
-    "size_reference": 13.1,
-    "typical_size_min": 8,
-    "typical_size_max": 15,
-    "size_unit": "cm",
-    "bakuchou_index": 24,
+    "bakuchou_index": 78,
     "this_month_avg": 1,
     "appearance_pct": 100,
     "recent_avg": null,
@@ -1332,6 +872,60 @@ export const fishIndex = [
     "prev_avg": 1
   },
   {
+    "id": 84,
+    "name": "フッコ",
+    "name_kana": "フッコ",
+    "category": "魚",
+    "danger_level": 0,
+    "price_range": 2,
+    "difficulty": 2,
+    "taste_profile": {
+      "texture": "白身",
+      "fat_content": "普通",
+      "flavor": "淡白"
+    },
+    "best_season": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "size_reference": 49.3,
+    "typical_size_min": 30,
+    "typical_size_max": 60,
+    "size_unit": "cm",
+    "bakuchou_index": 51,
+    "this_month_avg": 1,
+    "appearance_pct": 100,
+    "recent_avg": 1.7,
+    "prev_avg": 1.3
+  },
+  {
+    "id": 85,
+    "name": "ブリ",
+    "name_kana": "ブリ",
+    "category": "魚",
+    "danger_level": 0,
+    "price_range": 2,
+    "difficulty": 3,
+    "taste_profile": {
+      "texture": "白身",
+      "fat_content": "脂のり",
+      "flavor": "旨味が強い"
+    },
+    "best_season": [
+      "winter"
+    ],
+    "size_reference": 87.3,
+    "typical_size_min": 60,
+    "typical_size_max": 120,
+    "size_unit": "cm",
+    "bakuchou_index": 59,
+    "this_month_avg": 1,
+    "appearance_pct": 100,
+    "recent_avg": 1.7,
+    "prev_avg": 1.8
+  },
+  {
     "id": 92,
     "name": "マゴチ",
     "name_kana": "マゴチ",
@@ -1356,59 +950,6 @@ export const fishIndex = [
     "appearance_pct": 100,
     "recent_avg": null,
     "prev_avg": 1
-  },
-  {
-    "id": 97,
-    "name": "メゴチ",
-    "name_kana": "メゴチ",
-    "category": "魚",
-    "danger_level": 1,
-    "price_range": 1,
-    "difficulty": 2,
-    "taste_profile": {
-      "texture": "白身",
-      "fat_content": "淡白",
-      "flavor": "淡白"
-    },
-    "best_season": [
-      "summer"
-    ],
-    "size_reference": 12.1,
-    "typical_size_min": 10,
-    "typical_size_max": 20,
-    "size_unit": "cm",
-    "bakuchou_index": 4,
-    "this_month_avg": 1,
-    "appearance_pct": 100,
-    "recent_avg": null,
-    "prev_avg": null
-  },
-  {
-    "id": 101,
-    "name": "ワカシ",
-    "name_kana": "ワカシ",
-    "category": "魚",
-    "danger_level": 0,
-    "price_range": 2,
-    "difficulty": 2,
-    "taste_profile": {
-      "texture": "白身",
-      "fat_content": "淡白",
-      "flavor": "淡白でクセがなく食べやすい"
-    },
-    "best_season": [
-      "summer",
-      "autumn"
-    ],
-    "size_reference": 30.8,
-    "typical_size_min": 20,
-    "typical_size_max": 35,
-    "size_unit": "cm",
-    "bakuchou_index": 100,
-    "this_month_avg": 1,
-    "appearance_pct": 100,
-    "recent_avg": null,
-    "prev_avg": 1
   }
 ] as const;
 
@@ -1417,265 +958,6 @@ export const fishDetails: Record<number, {
   recent: Array<{ date: string; count: number; water_temp: number | null; avg_size: number | null }>;
   tactics: Array<{ tactic_type: string; tactic_value: string; mention_count: number; co_catch_count: number; hit_rate_pct: number }>;
 }> = {
-  "1": {
-    "monthly": [
-      {
-        "month": 1,
-        "avg_catch": 2,
-        "avg_per_person": 0.01,
-        "avg_max_size": 22,
-        "appearance_pct": 3
-      },
-      {
-        "month": 2,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 3,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 4,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 5,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 6,
-        "avg_catch": 1,
-        "avg_per_person": 0,
-        "avg_max_size": 28,
-        "appearance_pct": 2
-      },
-      {
-        "month": 7,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 8,
-        "avg_catch": 1,
-        "avg_per_person": 0,
-        "avg_max_size": 25,
-        "appearance_pct": 2
-      },
-      {
-        "month": 9,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 10,
-        "avg_catch": 100.7,
-        "avg_per_person": 0.2,
-        "avg_max_size": 20,
-        "appearance_pct": 10
-      },
-      {
-        "month": 11,
-        "avg_catch": 39.5,
-        "avg_per_person": 0.08,
-        "avg_max_size": 18.6,
-        "appearance_pct": 19
-      },
-      {
-        "month": 12,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      }
-    ],
-    "recent": [
-      {
-        "date": "2026/11/02",
-        "count": 0,
-        "water_temp": 20,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/03",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/04",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/05",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/06",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/07",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/08",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/09",
-        "count": 0,
-        "water_temp": 18.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/11",
-        "count": 0,
-        "water_temp": 18,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/12",
-        "count": 0,
-        "water_temp": 17.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/13",
-        "count": 0,
-        "water_temp": 18,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/14",
-        "count": 0,
-        "water_temp": 18,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/15",
-        "count": 0,
-        "water_temp": 18,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/16",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/17",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/18",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/19",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/20",
-        "count": 0,
-        "water_temp": 16,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/21",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/22",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/23",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/24",
-        "count": 0,
-        "water_temp": 165,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/25",
-        "count": 0,
-        "water_temp": 16.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/26",
-        "count": 0,
-        "water_temp": 16.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/27",
-        "count": 0,
-        "water_temp": 16.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/28",
-        "count": 0,
-        "water_temp": 16,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/29",
-        "count": 0,
-        "water_temp": 16,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/30",
-        "count": 0,
-        "water_temp": 16,
-        "avg_size": null
-      }
-    ],
-    "tactics": []
-  },
   "2": {
     "monthly": [
       {
@@ -1760,16 +1042,10 @@ export const fishDetails: Record<number, {
         "avg_catch": 1.2,
         "avg_per_person": 0,
         "avg_max_size": 23.5,
-        "appearance_pct": 37
+        "appearance_pct": 35
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/02",
-        "count": 0,
-        "water_temp": 20,
-        "avg_size": null
-      },
       {
         "date": "2026/11/03",
         "count": 0,
@@ -1931,6 +1207,12 @@ export const fishDetails: Record<number, {
         "count": 0,
         "water_temp": 16,
         "avg_size": null
+      },
+      {
+        "date": "2026/12/01",
+        "count": 0,
+        "water_temp": 16,
+        "avg_size": null
       }
     ],
     "tactics": [
@@ -2024,19 +1306,13 @@ export const fishDetails: Record<number, {
       },
       {
         "month": 12,
-        "avg_catch": 337.2,
-        "avg_per_person": 1.2,
-        "avg_max_size": 25.7,
+        "avg_catch": 331.4,
+        "avg_per_person": 1.18,
+        "avg_max_size": 25.6,
         "appearance_pct": 100
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/02",
-        "count": 201,
-        "water_temp": 20,
-        "avg_size": 19.5
-      },
       {
         "date": "2026/11/03",
         "count": 239,
@@ -2198,6 +1474,12 @@ export const fishDetails: Record<number, {
         "count": 65,
         "water_temp": 16,
         "avg_size": 21
+      },
+      {
+        "date": "2026/12/01",
+        "count": 159,
+        "water_temp": 16,
+        "avg_size": 15
       }
     ],
     "tactics": [
@@ -2354,19 +1636,13 @@ export const fishDetails: Record<number, {
       },
       {
         "month": 12,
-        "avg_catch": 4.1,
-        "avg_per_person": 0.01,
-        "avg_max_size": 61.6,
+        "avg_catch": 4.6,
+        "avg_per_person": 0.02,
+        "avg_max_size": 63.2,
         "appearance_pct": 77
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/02",
-        "count": 7,
-        "water_temp": 20,
-        "avg_size": 45
-      },
       {
         "date": "2026/11/03",
         "count": 16,
@@ -2528,6 +1804,12 @@ export const fishDetails: Record<number, {
         "count": 12,
         "water_temp": 16,
         "avg_size": 50
+      },
+      {
+        "date": "2026/12/01",
+        "count": 17,
+        "water_temp": 16,
+        "avg_size": 65
       }
     ],
     "tactics": [
@@ -2624,16 +1906,10 @@ export const fishDetails: Record<number, {
         "avg_catch": 1,
         "avg_per_person": 0,
         "avg_max_size": 0.5,
-        "appearance_pct": 7
+        "appearance_pct": 6
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/02",
-        "count": 0,
-        "water_temp": 20,
-        "avg_size": null
-      },
       {
         "date": "2026/11/03",
         "count": 0,
@@ -2795,6 +2071,12 @@ export const fishDetails: Record<number, {
         "count": 0,
         "water_temp": 16,
         "avg_size": null
+      },
+      {
+        "date": "2026/12/01",
+        "count": 0,
+        "water_temp": 16,
+        "avg_size": null
       }
     ],
     "tactics": []
@@ -2887,12 +2169,6 @@ export const fishDetails: Record<number, {
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/02",
-        "count": 9,
-        "water_temp": 20,
-        "avg_size": 22.5
-      },
       {
         "date": "2026/11/03",
         "count": 24,
@@ -3054,6 +2330,12 @@ export const fishDetails: Record<number, {
         "count": 19,
         "water_temp": 16,
         "avg_size": 28
+      },
+      {
+        "date": "2026/12/01",
+        "count": 33,
+        "water_temp": 16,
+        "avg_size": 28.5
       }
     ],
     "tactics": [
@@ -3065,265 +2347,6 @@ export const fishDetails: Record<number, {
         "hit_rate_pct": 100
       }
     ]
-  },
-  "14": {
-    "monthly": [
-      {
-        "month": 1,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 2,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 3,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 4,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 5,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 6,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 7,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 8,
-        "avg_catch": 1.3,
-        "avg_per_person": 0,
-        "avg_max_size": 41.5,
-        "appearance_pct": 5
-      },
-      {
-        "month": 9,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 10,
-        "avg_catch": 1.1,
-        "avg_per_person": 0,
-        "avg_max_size": 44.7,
-        "appearance_pct": 21
-      },
-      {
-        "month": 11,
-        "avg_catch": 1,
-        "avg_per_person": 0,
-        "avg_max_size": 47,
-        "appearance_pct": 3
-      },
-      {
-        "month": 12,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      }
-    ],
-    "recent": [
-      {
-        "date": "2026/11/02",
-        "count": 0,
-        "water_temp": 20,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/03",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/04",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/05",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/06",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/07",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/08",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/09",
-        "count": 0,
-        "water_temp": 18.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/11",
-        "count": 0,
-        "water_temp": 18,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/12",
-        "count": 0,
-        "water_temp": 17.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/13",
-        "count": 0,
-        "water_temp": 18,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/14",
-        "count": 0,
-        "water_temp": 18,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/15",
-        "count": 0,
-        "water_temp": 18,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/16",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/17",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/18",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/19",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/20",
-        "count": 0,
-        "water_temp": 16,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/21",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/22",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/23",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/24",
-        "count": 0,
-        "water_temp": 165,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/25",
-        "count": 0,
-        "water_temp": 16.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/26",
-        "count": 0,
-        "water_temp": 16.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/27",
-        "count": 0,
-        "water_temp": 16.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/28",
-        "count": 0,
-        "water_temp": 16,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/29",
-        "count": 0,
-        "water_temp": 16,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/30",
-        "count": 0,
-        "water_temp": 16,
-        "avg_size": null
-      }
-    ],
-    "tactics": []
   },
   "15": {
     "monthly": [
@@ -3406,19 +2429,13 @@ export const fishDetails: Record<number, {
       },
       {
         "month": 12,
-        "avg_catch": 62.9,
-        "avg_per_person": 0.22,
-        "avg_max_size": 11.4,
-        "appearance_pct": 53
+        "avg_catch": 292.1,
+        "avg_per_person": 1.04,
+        "avg_max_size": 11.2,
+        "appearance_pct": 55
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/02",
-        "count": 59,
-        "water_temp": 20,
-        "avg_size": 9
-      },
       {
         "date": "2026/11/03",
         "count": 1085,
@@ -3580,6 +2597,12 @@ export const fishDetails: Record<number, {
         "count": 2926,
         "water_temp": 16,
         "avg_size": 7.5
+      },
+      {
+        "date": "2026/12/01",
+        "count": 3959,
+        "water_temp": 16,
+        "avg_size": 7
       }
     ],
     "tactics": [
@@ -3599,7 +2622,7 @@ export const fishDetails: Record<number, {
       }
     ]
   },
-  "17": {
+  "16": {
     "monthly": [
       {
         "month": 1,
@@ -3659,40 +2682,34 @@ export const fishDetails: Record<number, {
       },
       {
         "month": 9,
-        "avg_catch": 1,
-        "avg_per_person": 0,
-        "avg_max_size": 20,
-        "appearance_pct": 2
+        "avg_catch": null,
+        "avg_per_person": null,
+        "avg_max_size": null,
+        "appearance_pct": 0
       },
       {
         "month": 10,
         "avg_catch": 1,
         "avg_per_person": 0,
-        "avg_max_size": 19.5,
-        "appearance_pct": 3
+        "avg_max_size": 50,
+        "appearance_pct": 2
       },
       {
         "month": 11,
-        "avg_catch": 1.2,
-        "avg_per_person": 0,
-        "avg_max_size": 21.4,
-        "appearance_pct": 9
-      },
-      {
-        "month": 12,
         "avg_catch": null,
         "avg_per_person": null,
         "avg_max_size": null,
         "appearance_pct": 0
+      },
+      {
+        "month": 12,
+        "avg_catch": 1,
+        "avg_per_person": 0,
+        "avg_max_size": 50,
+        "appearance_pct": 3
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/02",
-        "count": 0,
-        "water_temp": 20,
-        "avg_size": null
-      },
       {
         "date": "2026/11/03",
         "count": 0,
@@ -3854,6 +2871,12 @@ export const fishDetails: Record<number, {
         "count": 0,
         "water_temp": 16,
         "avg_size": null
+      },
+      {
+        "date": "2026/12/01",
+        "count": 0,
+        "water_temp": 16,
+        "avg_size": null
       }
     ],
     "tactics": []
@@ -3939,19 +2962,13 @@ export const fishDetails: Record<number, {
       },
       {
         "month": 12,
-        "avg_catch": 34.3,
+        "avg_catch": 33.5,
         "avg_per_person": 0.12,
-        "avg_max_size": 20.4,
+        "avg_max_size": 20.2,
         "appearance_pct": 100
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/02",
-        "count": 4,
-        "water_temp": 20,
-        "avg_size": 17.5
-      },
       {
         "date": "2026/11/03",
         "count": 4,
@@ -4113,6 +3130,12 @@ export const fishDetails: Record<number, {
         "count": 6,
         "water_temp": 16,
         "avg_size": 19
+      },
+      {
+        "date": "2026/12/01",
+        "count": 10,
+        "water_temp": 16,
+        "avg_size": 13.5
       }
     ],
     "tactics": [
@@ -4269,12 +3292,6 @@ export const fishDetails: Record<number, {
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/02",
-        "count": 0,
-        "water_temp": 20,
-        "avg_size": null
-      },
       {
         "date": "2026/11/03",
         "count": 2,
@@ -4436,262 +3453,9 @@ export const fishDetails: Record<number, {
         "count": 0,
         "water_temp": 16,
         "avg_size": null
-      }
-    ],
-    "tactics": []
-  },
-  "22": {
-    "monthly": [
-      {
-        "month": 1,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
       },
       {
-        "month": 2,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 3,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 4,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 5,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 6,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 7,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 8,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 9,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 10,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 11,
-        "avg_catch": 1,
-        "avg_per_person": 0,
-        "avg_max_size": 18,
-        "appearance_pct": 2
-      },
-      {
-        "month": 12,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      }
-    ],
-    "recent": [
-      {
-        "date": "2026/11/02",
-        "count": 0,
-        "water_temp": 20,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/03",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/04",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/05",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/06",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/07",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/08",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/09",
-        "count": 0,
-        "water_temp": 18.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/11",
-        "count": 0,
-        "water_temp": 18,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/12",
-        "count": 0,
-        "water_temp": 17.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/13",
-        "count": 0,
-        "water_temp": 18,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/14",
-        "count": 0,
-        "water_temp": 18,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/15",
-        "count": 0,
-        "water_temp": 18,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/16",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/17",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/18",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/19",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/20",
-        "count": 0,
-        "water_temp": 16,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/21",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/22",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/23",
-        "count": 1,
-        "water_temp": 17,
-        "avg_size": 18
-      },
-      {
-        "date": "2026/11/24",
-        "count": 0,
-        "water_temp": 165,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/25",
-        "count": 0,
-        "water_temp": 16.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/26",
-        "count": 0,
-        "water_temp": 16.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/27",
-        "count": 0,
-        "water_temp": 16.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/28",
-        "count": 0,
-        "water_temp": 16,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/29",
-        "count": 0,
-        "water_temp": 16,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/30",
+        "date": "2026/12/01",
         "count": 0,
         "water_temp": 16,
         "avg_size": null
@@ -4780,19 +3544,13 @@ export const fishDetails: Record<number, {
       },
       {
         "month": 12,
-        "avg_catch": 17.1,
+        "avg_catch": 17,
         "avg_per_person": 0.06,
-        "avg_max_size": 21.2,
+        "avg_max_size": 21.1,
         "appearance_pct": 100
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/02",
-        "count": 0,
-        "water_temp": 20,
-        "avg_size": null
-      },
       {
         "date": "2026/11/03",
         "count": 42,
@@ -4954,6 +3712,12 @@ export const fishDetails: Record<number, {
         "count": 6,
         "water_temp": 16,
         "avg_size": 18
+      },
+      {
+        "date": "2026/12/01",
+        "count": 16,
+        "water_temp": 16,
+        "avg_size": 17.5
       }
     ],
     "tactics": [
@@ -5021,265 +3785,6 @@ export const fishDetails: Record<number, {
         "hit_rate_pct": 100
       }
     ]
-  },
-  "29": {
-    "monthly": [
-      {
-        "month": 1,
-        "avg_catch": 1,
-        "avg_per_person": 0,
-        "avg_max_size": 22,
-        "appearance_pct": 3
-      },
-      {
-        "month": 2,
-        "avg_catch": 2.6,
-        "avg_per_person": 0.01,
-        "avg_max_size": 24.6,
-        "appearance_pct": 25
-      },
-      {
-        "month": 3,
-        "avg_catch": 6.2,
-        "avg_per_person": 0.02,
-        "avg_max_size": 25.3,
-        "appearance_pct": 65
-      },
-      {
-        "month": 4,
-        "avg_catch": 5,
-        "avg_per_person": 0.01,
-        "avg_max_size": 25.8,
-        "appearance_pct": 7
-      },
-      {
-        "month": 5,
-        "avg_catch": 5.5,
-        "avg_per_person": 0.01,
-        "avg_max_size": 25,
-        "appearance_pct": 3
-      },
-      {
-        "month": 6,
-        "avg_catch": 1,
-        "avg_per_person": 0,
-        "avg_max_size": 16,
-        "appearance_pct": 2
-      },
-      {
-        "month": 7,
-        "avg_catch": 2,
-        "avg_per_person": 0,
-        "avg_max_size": 23,
-        "appearance_pct": 2
-      },
-      {
-        "month": 8,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 9,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 10,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 11,
-        "avg_catch": 1,
-        "avg_per_person": 0,
-        "avg_max_size": 20,
-        "appearance_pct": 2
-      },
-      {
-        "month": 12,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      }
-    ],
-    "recent": [
-      {
-        "date": "2026/11/02",
-        "count": 0,
-        "water_temp": 20,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/03",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/04",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/05",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/06",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/07",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/08",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/09",
-        "count": 0,
-        "water_temp": 18.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/11",
-        "count": 0,
-        "water_temp": 18,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/12",
-        "count": 0,
-        "water_temp": 17.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/13",
-        "count": 0,
-        "water_temp": 18,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/14",
-        "count": 0,
-        "water_temp": 18,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/15",
-        "count": 0,
-        "water_temp": 18,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/16",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/17",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/18",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/19",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/20",
-        "count": 0,
-        "water_temp": 16,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/21",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/22",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/23",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/24",
-        "count": 0,
-        "water_temp": 165,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/25",
-        "count": 0,
-        "water_temp": 16.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/26",
-        "count": 0,
-        "water_temp": 16.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/27",
-        "count": 1,
-        "water_temp": 16.5,
-        "avg_size": 20
-      },
-      {
-        "date": "2026/11/28",
-        "count": 0,
-        "water_temp": 16,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/29",
-        "count": 0,
-        "water_temp": 16,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/30",
-        "count": 0,
-        "water_temp": 16,
-        "avg_size": null
-      }
-    ],
-    "tactics": []
   },
   "30": {
     "monthly": [
@@ -5364,17 +3869,11 @@ export const fishDetails: Record<number, {
         "month": 12,
         "avg_catch": 1,
         "avg_per_person": 0,
-        "avg_max_size": 30.8,
-        "appearance_pct": 13
+        "avg_max_size": 32.6,
+        "appearance_pct": 16
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/02",
-        "count": 0,
-        "water_temp": 20,
-        "avg_size": null
-      },
       {
         "date": "2026/11/03",
         "count": 0,
@@ -5536,6 +4035,12 @@ export const fishDetails: Record<number, {
         "count": 1,
         "water_temp": 16,
         "avg_size": 36
+      },
+      {
+        "date": "2026/12/01",
+        "count": 1,
+        "water_temp": 16,
+        "avg_size": 40
       }
     ],
     "tactics": []
@@ -5621,19 +4126,13 @@ export const fishDetails: Record<number, {
       },
       {
         "month": 12,
-        "avg_catch": 4.1,
+        "avg_catch": 4,
         "avg_per_person": 0.01,
-        "avg_max_size": 28.9,
-        "appearance_pct": 63
+        "avg_max_size": 28.7,
+        "appearance_pct": 65
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/02",
-        "count": 1,
-        "water_temp": 20,
-        "avg_size": 25
-      },
       {
         "date": "2026/11/03",
         "count": 3,
@@ -5795,6 +4294,12 @@ export const fishDetails: Record<number, {
         "count": 5,
         "water_temp": 16,
         "avg_size": 24
+      },
+      {
+        "date": "2026/12/01",
+        "count": 1,
+        "water_temp": 16,
+        "avg_size": 24
       }
     ],
     "tactics": [
@@ -5912,16 +4417,10 @@ export const fishDetails: Record<number, {
         "avg_catch": 2.5,
         "avg_per_person": 0.01,
         "avg_max_size": 17.6,
-        "appearance_pct": 43
+        "appearance_pct": 42
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/02",
-        "count": 0,
-        "water_temp": 20,
-        "avg_size": null
-      },
       {
         "date": "2026/11/03",
         "count": 1,
@@ -6083,536 +4582,9 @@ export const fishDetails: Record<number, {
         "count": 0,
         "water_temp": 16,
         "avg_size": null
-      }
-    ],
-    "tactics": []
-  },
-  "34": {
-    "monthly": [
-      {
-        "month": 1,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 2,
-        "avg_catch": 1,
-        "avg_per_person": 0,
-        "avg_max_size": 32,
-        "appearance_pct": 2
-      },
-      {
-        "month": 3,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 4,
-        "avg_catch": 1,
-        "avg_per_person": 0,
-        "avg_max_size": 41,
-        "appearance_pct": 2
-      },
-      {
-        "month": 5,
-        "avg_catch": 1,
-        "avg_per_person": 0,
-        "avg_max_size": 32.4,
-        "appearance_pct": 8
-      },
-      {
-        "month": 6,
-        "avg_catch": 1.6,
-        "avg_per_person": 0,
-        "avg_max_size": 33.2,
-        "appearance_pct": 8
-      },
-      {
-        "month": 7,
-        "avg_catch": 2,
-        "avg_per_person": 0.01,
-        "avg_max_size": 32.8,
-        "appearance_pct": 33
-      },
-      {
-        "month": 8,
-        "avg_catch": 1.2,
-        "avg_per_person": 0,
-        "avg_max_size": 33.3,
-        "appearance_pct": 16
-      },
-      {
-        "month": 9,
-        "avg_catch": 1.3,
-        "avg_per_person": 0,
-        "avg_max_size": 30.8,
-        "appearance_pct": 26
-      },
-      {
-        "month": 10,
-        "avg_catch": 1.5,
-        "avg_per_person": 0,
-        "avg_max_size": 32.7,
-        "appearance_pct": 18
-      },
-      {
-        "month": 11,
-        "avg_catch": 1,
-        "avg_per_person": 0,
-        "avg_max_size": 35,
-        "appearance_pct": 3
-      },
-      {
-        "month": 12,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      }
-    ],
-    "recent": [
-      {
-        "date": "2026/11/02",
-        "count": 0,
-        "water_temp": 20,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/03",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/04",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/05",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/06",
-        "count": 1,
-        "water_temp": 19,
-        "avg_size": 44
-      },
-      {
-        "date": "2026/11/07",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/08",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/09",
-        "count": 0,
-        "water_temp": 18.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/11",
-        "count": 0,
-        "water_temp": 18,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/12",
-        "count": 0,
-        "water_temp": 17.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/13",
-        "count": 0,
-        "water_temp": 18,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/14",
-        "count": 0,
-        "water_temp": 18,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/15",
-        "count": 0,
-        "water_temp": 18,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/16",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/17",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/18",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/19",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/20",
-        "count": 0,
-        "water_temp": 16,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/21",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/22",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/23",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/24",
-        "count": 0,
-        "water_temp": 165,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/25",
-        "count": 0,
-        "water_temp": 16.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/26",
-        "count": 0,
-        "water_temp": 16.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/27",
-        "count": 0,
-        "water_temp": 16.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/28",
-        "count": 0,
-        "water_temp": 16,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/29",
-        "count": 0,
-        "water_temp": 16,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/30",
-        "count": 0,
-        "water_temp": 16,
-        "avg_size": null
-      }
-    ],
-    "tactics": [
-      {
-        "tactic_type": "spot",
-        "tactic_value": "渡桟橋",
-        "mention_count": 1,
-        "co_catch_count": 1,
-        "hit_rate_pct": 100
-      },
-      {
-        "tactic_type": "time",
-        "tactic_value": "夕",
-        "mention_count": 1,
-        "co_catch_count": 1,
-        "hit_rate_pct": 100
-      }
-    ]
-  },
-  "37": {
-    "monthly": [
-      {
-        "month": 1,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 2,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 3,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 4,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 5,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 6,
-        "avg_catch": 1,
-        "avg_per_person": 0,
-        "avg_max_size": 18,
-        "appearance_pct": 2
-      },
-      {
-        "month": 7,
-        "avg_catch": 1,
-        "avg_per_person": 0,
-        "avg_max_size": 20,
-        "appearance_pct": 3
-      },
-      {
-        "month": 8,
-        "avg_catch": 1.2,
-        "avg_per_person": 0,
-        "avg_max_size": 25.6,
-        "appearance_pct": 8
-      },
-      {
-        "month": 9,
-        "avg_catch": 3.5,
-        "avg_per_person": 0.01,
-        "avg_max_size": 17.1,
-        "appearance_pct": 23
-      },
-      {
-        "month": 10,
-        "avg_catch": 2.2,
-        "avg_per_person": 0,
-        "avg_max_size": 18.7,
-        "appearance_pct": 10
-      },
-      {
-        "month": 11,
-        "avg_catch": 1,
-        "avg_per_person": 0,
-        "avg_max_size": 28,
-        "appearance_pct": 2
-      },
-      {
-        "month": 12,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      }
-    ],
-    "recent": [
-      {
-        "date": "2026/11/02",
-        "count": 0,
-        "water_temp": 20,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/03",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/04",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/05",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/06",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/07",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/08",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/09",
-        "count": 0,
-        "water_temp": 18.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/11",
-        "count": 0,
-        "water_temp": 18,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/12",
-        "count": 0,
-        "water_temp": 17.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/13",
-        "count": 0,
-        "water_temp": 18,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/14",
-        "count": 0,
-        "water_temp": 18,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/15",
-        "count": 0,
-        "water_temp": 18,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/16",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/17",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/18",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/19",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/20",
-        "count": 0,
-        "water_temp": 16,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/21",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/22",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/23",
-        "count": 1,
-        "water_temp": 17,
-        "avg_size": 28
-      },
-      {
-        "date": "2026/11/24",
-        "count": 0,
-        "water_temp": 165,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/25",
-        "count": 0,
-        "water_temp": 16.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/26",
-        "count": 0,
-        "water_temp": 16.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/27",
-        "count": 0,
-        "water_temp": 16.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/28",
-        "count": 0,
-        "water_temp": 16,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/29",
-        "count": 0,
-        "water_temp": 16,
-        "avg_size": null
       },
       {
-        "date": "2026/11/30",
+        "date": "2026/12/01",
         "count": 0,
         "water_temp": 16,
         "avg_size": null
@@ -6701,19 +4673,13 @@ export const fishDetails: Record<number, {
       },
       {
         "month": 12,
-        "avg_catch": 8.7,
+        "avg_catch": 8.9,
         "avg_per_person": 0.03,
         "avg_max_size": 46.2,
         "appearance_pct": 100
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/02",
-        "count": 23,
-        "water_temp": 20,
-        "avg_size": 42.5
-      },
       {
         "date": "2026/11/03",
         "count": 4,
@@ -6875,6 +4841,12 @@ export const fishDetails: Record<number, {
         "count": 9,
         "water_temp": 16,
         "avg_size": 42.5
+      },
+      {
+        "date": "2026/12/01",
+        "count": 15,
+        "water_temp": 16,
+        "avg_size": 41
       }
     ],
     "tactics": [
@@ -6949,265 +4921,6 @@ export const fishDetails: Record<number, {
         "hit_rate_pct": 100
       }
     ]
-  },
-  "45": {
-    "monthly": [
-      {
-        "month": 1,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 2,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 3,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 4,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 5,
-        "avg_catch": 1,
-        "avg_per_person": 0,
-        "avg_max_size": 31.8,
-        "appearance_pct": 13
-      },
-      {
-        "month": 6,
-        "avg_catch": 1.9,
-        "avg_per_person": 0,
-        "avg_max_size": 26.3,
-        "appearance_pct": 20
-      },
-      {
-        "month": 7,
-        "avg_catch": 1.8,
-        "avg_per_person": 0,
-        "avg_max_size": 32.7,
-        "appearance_pct": 43
-      },
-      {
-        "month": 8,
-        "avg_catch": 2.5,
-        "avg_per_person": 0.01,
-        "avg_max_size": 35.9,
-        "appearance_pct": 81
-      },
-      {
-        "month": 9,
-        "avg_catch": 3.1,
-        "avg_per_person": 0.01,
-        "avg_max_size": 40.6,
-        "appearance_pct": 82
-      },
-      {
-        "month": 10,
-        "avg_catch": 1.9,
-        "avg_per_person": 0,
-        "avg_max_size": 36.7,
-        "appearance_pct": 66
-      },
-      {
-        "month": 11,
-        "avg_catch": 1.1,
-        "avg_per_person": 0,
-        "avg_max_size": 31.9,
-        "appearance_pct": 16
-      },
-      {
-        "month": 12,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      }
-    ],
-    "recent": [
-      {
-        "date": "2026/11/02",
-        "count": 1,
-        "water_temp": 20,
-        "avg_size": 22
-      },
-      {
-        "date": "2026/11/03",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/04",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/05",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/06",
-        "count": 1,
-        "water_temp": 19,
-        "avg_size": 35
-      },
-      {
-        "date": "2026/11/07",
-        "count": 2,
-        "water_temp": 19,
-        "avg_size": 34.5
-      },
-      {
-        "date": "2026/11/08",
-        "count": 1,
-        "water_temp": 19,
-        "avg_size": 40
-      },
-      {
-        "date": "2026/11/09",
-        "count": 1,
-        "water_temp": 18.5,
-        "avg_size": 30
-      },
-      {
-        "date": "2026/11/11",
-        "count": 0,
-        "water_temp": 18,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/12",
-        "count": 0,
-        "water_temp": 17.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/13",
-        "count": 0,
-        "water_temp": 18,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/14",
-        "count": 0,
-        "water_temp": 18,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/15",
-        "count": 0,
-        "water_temp": 18,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/16",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/17",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/18",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/19",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/20",
-        "count": 0,
-        "water_temp": 16,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/21",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/22",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/23",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/24",
-        "count": 0,
-        "water_temp": 165,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/25",
-        "count": 0,
-        "water_temp": 16.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/26",
-        "count": 0,
-        "water_temp": 16.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/27",
-        "count": 0,
-        "water_temp": 16.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/28",
-        "count": 0,
-        "water_temp": 16,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/29",
-        "count": 0,
-        "water_temp": 16,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/30",
-        "count": 0,
-        "water_temp": 16,
-        "avg_size": null
-      }
-    ],
-    "tactics": []
   },
   "46": {
     "monthly": [
@@ -7290,19 +5003,13 @@ export const fishDetails: Record<number, {
       },
       {
         "month": 12,
-        "avg_catch": 140.1,
-        "avg_per_person": 0.5,
-        "avg_max_size": 28,
+        "avg_catch": 135.6,
+        "avg_per_person": 0.48,
+        "avg_max_size": 27.9,
         "appearance_pct": 100
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/02",
-        "count": 1,
-        "water_temp": 20,
-        "avg_size": 25
-      },
       {
         "date": "2026/11/03",
         "count": 1,
@@ -7464,6 +5171,12 @@ export const fishDetails: Record<number, {
         "count": 0,
         "water_temp": 16,
         "avg_size": null
+      },
+      {
+        "date": "2026/12/01",
+        "count": 1,
+        "water_temp": 16,
+        "avg_size": 25
       }
     ],
     "tactics": [
@@ -7538,265 +5251,6 @@ export const fishDetails: Record<number, {
         "hit_rate_pct": 100
       }
     ]
-  },
-  "50": {
-    "monthly": [
-      {
-        "month": 1,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 2,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 3,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 4,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 5,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 6,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 7,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 8,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 9,
-        "avg_catch": 1.5,
-        "avg_per_person": 0,
-        "avg_max_size": 50.5,
-        "appearance_pct": 4
-      },
-      {
-        "month": 10,
-        "avg_catch": 1.3,
-        "avg_per_person": 0,
-        "avg_max_size": 55.5,
-        "appearance_pct": 6
-      },
-      {
-        "month": 11,
-        "avg_catch": 1,
-        "avg_per_person": 0,
-        "avg_max_size": 62,
-        "appearance_pct": 2
-      },
-      {
-        "month": 12,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      }
-    ],
-    "recent": [
-      {
-        "date": "2026/11/02",
-        "count": 0,
-        "water_temp": 20,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/03",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/04",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/05",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/06",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/07",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/08",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/09",
-        "count": 0,
-        "water_temp": 18.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/11",
-        "count": 0,
-        "water_temp": 18,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/12",
-        "count": 0,
-        "water_temp": 17.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/13",
-        "count": 0,
-        "water_temp": 18,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/14",
-        "count": 0,
-        "water_temp": 18,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/15",
-        "count": 0,
-        "water_temp": 18,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/16",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/17",
-        "count": 1,
-        "water_temp": 17,
-        "avg_size": 62
-      },
-      {
-        "date": "2026/11/18",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/19",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/20",
-        "count": 0,
-        "water_temp": 16,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/21",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/22",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/23",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/24",
-        "count": 0,
-        "water_temp": 165,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/25",
-        "count": 0,
-        "water_temp": 16.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/26",
-        "count": 0,
-        "water_temp": 16.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/27",
-        "count": 0,
-        "water_temp": 16.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/28",
-        "count": 0,
-        "water_temp": 16,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/29",
-        "count": 0,
-        "water_temp": 16,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/30",
-        "count": 0,
-        "water_temp": 16,
-        "avg_size": null
-      }
-    ],
-    "tactics": []
   },
   "51": {
     "monthly": [
@@ -7879,19 +5333,13 @@ export const fishDetails: Record<number, {
       },
       {
         "month": 12,
-        "avg_catch": 1,
-        "avg_per_person": 0,
-        "avg_max_size": 10,
-        "appearance_pct": 3
+        "avg_catch": 3.5,
+        "avg_per_person": 0.01,
+        "avg_max_size": 11.5,
+        "appearance_pct": 6
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/02",
-        "count": 2,
-        "water_temp": 20,
-        "avg_size": 13
-      },
       {
         "date": "2026/11/03",
         "count": 0,
@@ -8053,6 +5501,12 @@ export const fishDetails: Record<number, {
         "count": 22,
         "water_temp": 16,
         "avg_size": 11.5
+      },
+      {
+        "date": "2026/12/01",
+        "count": 6,
+        "water_temp": 16,
+        "avg_size": 12.5
       }
     ],
     "tactics": []
@@ -8141,16 +5595,10 @@ export const fishDetails: Record<number, {
         "avg_catch": 4,
         "avg_per_person": 0.01,
         "avg_max_size": 30.7,
-        "appearance_pct": 33
+        "appearance_pct": 32
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/02",
-        "count": 0,
-        "water_temp": 20,
-        "avg_size": null
-      },
       {
         "date": "2026/11/03",
         "count": 0,
@@ -8312,6 +5760,12 @@ export const fishDetails: Record<number, {
         "count": 0,
         "water_temp": 16,
         "avg_size": null
+      },
+      {
+        "date": "2026/12/01",
+        "count": 0,
+        "water_temp": 16,
+        "avg_size": null
       }
     ],
     "tactics": [
@@ -8324,7 +5778,7 @@ export const fishDetails: Record<number, {
       }
     ]
   },
-  "54": {
+  "56": {
     "monthly": [
       {
         "month": 1,
@@ -8363,325 +5817,60 @@ export const fishDetails: Record<number, {
       },
       {
         "month": 6,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
+        "avg_catch": 1,
+        "avg_per_person": 0,
+        "avg_max_size": 19,
+        "appearance_pct": 2
       },
       {
         "month": 7,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
+        "avg_catch": 1.1,
+        "avg_per_person": 0,
+        "avg_max_size": 23.1,
+        "appearance_pct": 12
       },
       {
         "month": 8,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
+        "avg_catch": 1.3,
+        "avg_per_person": 0,
+        "avg_max_size": 23.5,
+        "appearance_pct": 45
       },
       {
         "month": 9,
-        "avg_catch": 1.3,
+        "avg_catch": 1.1,
         "avg_per_person": 0,
-        "avg_max_size": 77,
-        "appearance_pct": 5
+        "avg_max_size": 21.7,
+        "appearance_pct": 12
       },
       {
         "month": 10,
-        "avg_catch": 1.1,
+        "avg_catch": 1,
         "avg_per_person": 0,
-        "avg_max_size": 70.3,
-        "appearance_pct": 15
+        "avg_max_size": 23,
+        "appearance_pct": 2
       },
       {
         "month": 11,
-        "avg_catch": 1,
-        "avg_per_person": 0,
-        "avg_max_size": 83,
-        "appearance_pct": 9
+        "avg_catch": null,
+        "avg_per_person": null,
+        "avg_max_size": null,
+        "appearance_pct": 0
       },
       {
         "month": 12,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      }
-    ],
-    "recent": [
-      {
-        "date": "2026/11/02",
-        "count": 0,
-        "water_temp": 20,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/03",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/04",
-        "count": 1,
-        "water_temp": 19,
-        "avg_size": 90
-      },
-      {
-        "date": "2026/11/05",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/06",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/07",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/08",
-        "count": 1,
-        "water_temp": 19,
-        "avg_size": 98
-      },
-      {
-        "date": "2026/11/09",
-        "count": 0,
-        "water_temp": 18.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/11",
-        "count": 0,
-        "water_temp": 18,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/12",
-        "count": 1,
-        "water_temp": 17.5,
-        "avg_size": 80
-      },
-      {
-        "date": "2026/11/13",
-        "count": 0,
-        "water_temp": 18,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/14",
-        "count": 0,
-        "water_temp": 18,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/15",
-        "count": 0,
-        "water_temp": 18,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/16",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/17",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/18",
-        "count": 1,
-        "water_temp": 17,
-        "avg_size": 72
-      },
-      {
-        "date": "2026/11/19",
-        "count": 1,
-        "water_temp": 17,
-        "avg_size": 75
-      },
-      {
-        "date": "2026/11/20",
-        "count": 0,
-        "water_temp": 16,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/21",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/22",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/23",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/24",
-        "count": 0,
-        "water_temp": 165,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/25",
-        "count": 0,
-        "water_temp": 16.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/26",
-        "count": 0,
-        "water_temp": 16.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/27",
-        "count": 0,
-        "water_temp": 16.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/28",
-        "count": 0,
-        "water_temp": 16,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/29",
-        "count": 0,
-        "water_temp": 16,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/30",
-        "count": 0,
-        "water_temp": 16,
-        "avg_size": null
-      }
-    ],
-    "tactics": []
-  },
-  "57": {
-    "monthly": [
-      {
-        "month": 1,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 2,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 3,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 4,
-        "avg_catch": 1.5,
+        "avg_catch": 1,
         "avg_per_person": 0,
-        "avg_max_size": 22.5,
+        "avg_max_size": 15,
         "appearance_pct": 3
-      },
-      {
-        "month": 5,
-        "avg_catch": 4.2,
-        "avg_per_person": 0.01,
-        "avg_max_size": 23.2,
-        "appearance_pct": 30
-      },
-      {
-        "month": 6,
-        "avg_catch": 2.4,
-        "avg_per_person": 0.01,
-        "avg_max_size": 23.9,
-        "appearance_pct": 47
-      },
-      {
-        "month": 7,
-        "avg_catch": 2.6,
-        "avg_per_person": 0.01,
-        "avg_max_size": 26.3,
-        "appearance_pct": 28
-      },
-      {
-        "month": 8,
-        "avg_catch": 1.3,
-        "avg_per_person": 0,
-        "avg_max_size": 26.2,
-        "appearance_pct": 26
-      },
-      {
-        "month": 9,
-        "avg_catch": 1.7,
-        "avg_per_person": 0,
-        "avg_max_size": 26.6,
-        "appearance_pct": 49
-      },
-      {
-        "month": 10,
-        "avg_catch": 1.3,
-        "avg_per_person": 0,
-        "avg_max_size": 26.1,
-        "appearance_pct": 13
-      },
-      {
-        "month": 11,
-        "avg_catch": 1,
-        "avg_per_person": 0,
-        "avg_max_size": 20.7,
-        "appearance_pct": 10
-      },
-      {
-        "month": 12,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
       }
     ],
     "recent": [
       {
-        "date": "2026/11/02",
-        "count": 0,
-        "water_temp": 20,
-        "avg_size": null
-      },
-      {
         "date": "2026/11/03",
-        "count": 1,
+        "count": 0,
         "water_temp": 19,
-        "avg_size": 30
+        "avg_size": null
       },
       {
         "date": "2026/11/04",
@@ -8715,9 +5904,9 @@ export const fishDetails: Record<number, {
       },
       {
         "date": "2026/11/09",
-        "count": 1,
+        "count": 0,
         "water_temp": 18.5,
-        "avg_size": 18
+        "avg_size": null
       },
       {
         "date": "2026/11/11",
@@ -8838,262 +6027,9 @@ export const fishDetails: Record<number, {
         "count": 0,
         "water_temp": 16,
         "avg_size": null
-      }
-    ],
-    "tactics": []
-  },
-  "58": {
-    "monthly": [
-      {
-        "month": 1,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
       },
       {
-        "month": 2,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 3,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 4,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 5,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 6,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 7,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 8,
-        "avg_catch": 1,
-        "avg_per_person": 0,
-        "avg_max_size": 30,
-        "appearance_pct": 2
-      },
-      {
-        "month": 9,
-        "avg_catch": 2.5,
-        "avg_per_person": 0.01,
-        "avg_max_size": 32.5,
-        "appearance_pct": 4
-      },
-      {
-        "month": 10,
-        "avg_catch": 1.1,
-        "avg_per_person": 0,
-        "avg_max_size": 32.9,
-        "appearance_pct": 11
-      },
-      {
-        "month": 11,
-        "avg_catch": 1,
-        "avg_per_person": 0,
-        "avg_max_size": 24,
-        "appearance_pct": 2
-      },
-      {
-        "month": 12,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      }
-    ],
-    "recent": [
-      {
-        "date": "2026/11/02",
-        "count": 0,
-        "water_temp": 20,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/03",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/04",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/05",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/06",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/07",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/08",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/09",
-        "count": 0,
-        "water_temp": 18.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/11",
-        "count": 0,
-        "water_temp": 18,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/12",
-        "count": 0,
-        "water_temp": 17.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/13",
-        "count": 0,
-        "water_temp": 18,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/14",
-        "count": 0,
-        "water_temp": 18,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/15",
-        "count": 1,
-        "water_temp": 18,
-        "avg_size": 24
-      },
-      {
-        "date": "2026/11/16",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/17",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/18",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/19",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/20",
-        "count": 0,
-        "water_temp": 16,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/21",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/22",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/23",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/24",
-        "count": 0,
-        "water_temp": 165,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/25",
-        "count": 0,
-        "water_temp": 16.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/26",
-        "count": 0,
-        "water_temp": 16.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/27",
-        "count": 0,
-        "water_temp": 16.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/28",
-        "count": 0,
-        "water_temp": 16,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/29",
-        "count": 0,
-        "water_temp": 16,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/30",
+        "date": "2026/12/01",
         "count": 0,
         "water_temp": 16,
         "avg_size": null
@@ -9182,19 +6118,13 @@ export const fishDetails: Record<number, {
       },
       {
         "month": 12,
-        "avg_catch": 33.4,
+        "avg_catch": 32.5,
         "avg_per_person": 0.12,
-        "avg_max_size": 20.5,
+        "avg_max_size": 20.4,
         "appearance_pct": 97
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/02",
-        "count": 11,
-        "water_temp": 20,
-        "avg_size": 16
-      },
       {
         "date": "2026/11/03",
         "count": 4,
@@ -9356,6 +6286,12 @@ export const fishDetails: Record<number, {
         "count": 10,
         "water_temp": 16,
         "avg_size": 18
+      },
+      {
+        "date": "2026/12/01",
+        "count": 6,
+        "water_temp": 16,
+        "avg_size": 17.5
       }
     ],
     "tactics": [
@@ -9463,19 +6399,13 @@ export const fishDetails: Record<number, {
       },
       {
         "month": 12,
-        "avg_catch": 1.2,
+        "avg_catch": 1.1,
         "avg_per_person": 0,
-        "avg_max_size": 75.9,
-        "appearance_pct": 20
+        "avg_max_size": 75.8,
+        "appearance_pct": 23
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/02",
-        "count": 0,
-        "water_temp": 20,
-        "avg_size": null
-      },
       {
         "date": "2026/11/03",
         "count": 0,
@@ -9637,6 +6567,12 @@ export const fishDetails: Record<number, {
         "count": 1,
         "water_temp": 16,
         "avg_size": 61
+      },
+      {
+        "date": "2026/12/01",
+        "count": 1,
+        "water_temp": 16,
+        "avg_size": 75
       }
     ],
     "tactics": [
@@ -9796,16 +6732,10 @@ export const fishDetails: Record<number, {
         "avg_catch": 3.9,
         "avg_per_person": 0.01,
         "avg_max_size": 22.9,
-        "appearance_pct": 90
+        "appearance_pct": 87
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/02",
-        "count": 2,
-        "water_temp": 20,
-        "avg_size": 35
-      },
       {
         "date": "2026/11/03",
         "count": 3,
@@ -9967,6 +6897,12 @@ export const fishDetails: Record<number, {
         "count": 3,
         "water_temp": 16,
         "avg_size": 33
+      },
+      {
+        "date": "2026/12/01",
+        "count": 0,
+        "water_temp": 16,
+        "avg_size": null
       }
     ],
     "tactics": []
@@ -10055,16 +6991,10 @@ export const fishDetails: Record<number, {
         "avg_catch": 5.1,
         "avg_per_person": 0.02,
         "avg_max_size": 1,
-        "appearance_pct": 100
+        "appearance_pct": 97
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/02",
-        "count": 1,
-        "water_temp": 20,
-        "avg_size": 0.6
-      },
       {
         "date": "2026/11/03",
         "count": 5,
@@ -10226,6 +7156,12 @@ export const fishDetails: Record<number, {
         "count": 0,
         "water_temp": 16,
         "avg_size": null
+      },
+      {
+        "date": "2026/12/01",
+        "count": 0,
+        "water_temp": 16,
+        "avg_size": null
       }
     ],
     "tactics": [
@@ -10343,16 +7279,10 @@ export const fishDetails: Record<number, {
         "avg_catch": 2.5,
         "avg_per_person": 0.01,
         "avg_max_size": 91.9,
-        "appearance_pct": 63
+        "appearance_pct": 61
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/02",
-        "count": 4,
-        "water_temp": 20,
-        "avg_size": 90
-      },
       {
         "date": "2026/11/03",
         "count": 20,
@@ -10514,521 +7444,9 @@ export const fishDetails: Record<number, {
         "count": 0,
         "water_temp": 16,
         "avg_size": null
-      }
-    ],
-    "tactics": []
-  },
-  "69": {
-    "monthly": [
-      {
-        "month": 1,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 2,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 3,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 4,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 5,
-        "avg_catch": 1,
-        "avg_per_person": 0,
-        "avg_max_size": 84,
-        "appearance_pct": 2
-      },
-      {
-        "month": 6,
-        "avg_catch": 1.3,
-        "avg_per_person": 0,
-        "avg_max_size": 71.8,
-        "appearance_pct": 10
-      },
-      {
-        "month": 7,
-        "avg_catch": 1,
-        "avg_per_person": 0,
-        "avg_max_size": 83,
-        "appearance_pct": 2
-      },
-      {
-        "month": 8,
-        "avg_catch": 1,
-        "avg_per_person": 0,
-        "avg_max_size": 60,
-        "appearance_pct": 2
-      },
-      {
-        "month": 9,
-        "avg_catch": 1,
-        "avg_per_person": 0,
-        "avg_max_size": 53.5,
-        "appearance_pct": 4
-      },
-      {
-        "month": 10,
-        "avg_catch": 1,
-        "avg_per_person": 0,
-        "avg_max_size": 70,
-        "appearance_pct": 2
-      },
-      {
-        "month": 11,
-        "avg_catch": 1,
-        "avg_per_person": 0,
-        "avg_max_size": 80,
-        "appearance_pct": 2
-      },
-      {
-        "month": 12,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      }
-    ],
-    "recent": [
-      {
-        "date": "2026/11/02",
-        "count": 0,
-        "water_temp": 20,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/03",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/04",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/05",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/06",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/07",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/08",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/09",
-        "count": 0,
-        "water_temp": 18.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/11",
-        "count": 0,
-        "water_temp": 18,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/12",
-        "count": 0,
-        "water_temp": 17.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/13",
-        "count": 0,
-        "water_temp": 18,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/14",
-        "count": 0,
-        "water_temp": 18,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/15",
-        "count": 0,
-        "water_temp": 18,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/16",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/17",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/18",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/19",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/20",
-        "count": 0,
-        "water_temp": 16,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/21",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/22",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/23",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/24",
-        "count": 1,
-        "water_temp": 165,
-        "avg_size": 80
-      },
-      {
-        "date": "2026/11/25",
-        "count": 0,
-        "water_temp": 16.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/26",
-        "count": 0,
-        "water_temp": 16.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/27",
-        "count": 0,
-        "water_temp": 16.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/28",
-        "count": 0,
-        "water_temp": 16,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/29",
-        "count": 0,
-        "water_temp": 16,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/30",
-        "count": 0,
-        "water_temp": 16,
-        "avg_size": null
-      }
-    ],
-    "tactics": []
-  },
-  "75": {
-    "monthly": [
-      {
-        "month": 1,
-        "avg_catch": 1,
-        "avg_per_person": 0,
-        "avg_max_size": 32,
-        "appearance_pct": 3
-      },
-      {
-        "month": 2,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 3,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 4,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 5,
-        "avg_catch": 1,
-        "avg_per_person": 0,
-        "avg_max_size": 38.2,
-        "appearance_pct": 10
-      },
-      {
-        "month": 6,
-        "avg_catch": 1,
-        "avg_per_person": 0,
-        "avg_max_size": 37,
-        "appearance_pct": 2
-      },
-      {
-        "month": 7,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 8,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 9,
-        "avg_catch": 1.1,
-        "avg_per_person": 0,
-        "avg_max_size": 53,
-        "appearance_pct": 12
-      },
-      {
-        "month": 10,
-        "avg_catch": 1,
-        "avg_per_person": 0,
-        "avg_max_size": 51.5,
-        "appearance_pct": 3
-      },
-      {
-        "month": 11,
-        "avg_catch": 1,
-        "avg_per_person": 0,
-        "avg_max_size": 43,
-        "appearance_pct": 2
-      },
-      {
-        "month": 12,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      }
-    ],
-    "recent": [
-      {
-        "date": "2026/11/02",
-        "count": 0,
-        "water_temp": 20,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/03",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/04",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/05",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/06",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/07",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/08",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/09",
-        "count": 0,
-        "water_temp": 18.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/11",
-        "count": 0,
-        "water_temp": 18,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/12",
-        "count": 0,
-        "water_temp": 17.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/13",
-        "count": 0,
-        "water_temp": 18,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/14",
-        "count": 0,
-        "water_temp": 18,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/15",
-        "count": 0,
-        "water_temp": 18,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/16",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/17",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/18",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/19",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/20",
-        "count": 0,
-        "water_temp": 16,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/21",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/22",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/23",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/24",
-        "count": 0,
-        "water_temp": 165,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/25",
-        "count": 0,
-        "water_temp": 16.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/26",
-        "count": 0,
-        "water_temp": 16.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/27",
-        "count": 0,
-        "water_temp": 16.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/28",
-        "count": 0,
-        "water_temp": 16,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/29",
-        "count": 0,
-        "water_temp": 16,
-        "avg_size": null
       },
       {
-        "date": "2026/11/30",
+        "date": "2026/12/01",
         "count": 0,
         "water_temp": 16,
         "avg_size": null
@@ -11120,16 +7538,10 @@ export const fishDetails: Record<number, {
         "avg_catch": 3.3,
         "avg_per_person": 0.01,
         "avg_max_size": 13,
-        "appearance_pct": 70
+        "appearance_pct": 68
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/02",
-        "count": 0,
-        "water_temp": 20,
-        "avg_size": null
-      },
       {
         "date": "2026/11/03",
         "count": 0,
@@ -11291,262 +7703,9 @@ export const fishDetails: Record<number, {
         "count": 0,
         "water_temp": 16,
         "avg_size": null
-      }
-    ],
-    "tactics": []
-  },
-  "80": {
-    "monthly": [
-      {
-        "month": 1,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
       },
       {
-        "month": 2,
-        "avg_catch": 1,
-        "avg_per_person": 0,
-        "avg_max_size": 15,
-        "appearance_pct": 2
-      },
-      {
-        "month": 3,
-        "avg_catch": 1.4,
-        "avg_per_person": 0,
-        "avg_max_size": 13.5,
-        "appearance_pct": 13
-      },
-      {
-        "month": 4,
-        "avg_catch": 2.8,
-        "avg_per_person": 0.01,
-        "avg_max_size": 13.2,
-        "appearance_pct": 37
-      },
-      {
-        "month": 5,
-        "avg_catch": 4.2,
-        "avg_per_person": 0.01,
-        "avg_max_size": 13.8,
-        "appearance_pct": 8
-      },
-      {
-        "month": 6,
-        "avg_catch": 2.9,
-        "avg_per_person": 0.01,
-        "avg_max_size": 13.1,
-        "appearance_pct": 22
-      },
-      {
-        "month": 7,
-        "avg_catch": 2.7,
-        "avg_per_person": 0.01,
-        "avg_max_size": 14.2,
-        "appearance_pct": 33
-      },
-      {
-        "month": 8,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 9,
-        "avg_catch": 1,
-        "avg_per_person": 0,
-        "avg_max_size": 14.3,
-        "appearance_pct": 5
-      },
-      {
-        "month": 10,
-        "avg_catch": 1.2,
-        "avg_per_person": 0,
-        "avg_max_size": 14.8,
-        "appearance_pct": 10
-      },
-      {
-        "month": 11,
-        "avg_catch": 1,
-        "avg_per_person": 0,
-        "avg_max_size": 12,
-        "appearance_pct": 2
-      },
-      {
-        "month": 12,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      }
-    ],
-    "recent": [
-      {
-        "date": "2026/11/02",
-        "count": 0,
-        "water_temp": 20,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/03",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/04",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/05",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/06",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/07",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/08",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/09",
-        "count": 0,
-        "water_temp": 18.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/11",
-        "count": 0,
-        "water_temp": 18,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/12",
-        "count": 0,
-        "water_temp": 17.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/13",
-        "count": 0,
-        "water_temp": 18,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/14",
-        "count": 0,
-        "water_temp": 18,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/15",
-        "count": 0,
-        "water_temp": 18,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/16",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/17",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/18",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/19",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/20",
-        "count": 0,
-        "water_temp": 16,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/21",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/22",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/23",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/24",
-        "count": 0,
-        "water_temp": 165,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/25",
-        "count": 0,
-        "water_temp": 16.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/26",
-        "count": 0,
-        "water_temp": 16.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/27",
-        "count": 0,
-        "water_temp": 16.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/28",
-        "count": 0,
-        "water_temp": 16,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/29",
-        "count": 0,
-        "water_temp": 16,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/30",
+        "date": "2026/12/01",
         "count": 0,
         "water_temp": 16,
         "avg_size": null
@@ -11642,12 +7801,6 @@ export const fishDetails: Record<number, {
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/02",
-        "count": 0,
-        "water_temp": 20,
-        "avg_size": null
-      },
       {
         "date": "2026/11/03",
         "count": 0,
@@ -11809,6 +7962,12 @@ export const fishDetails: Record<number, {
         "count": 0,
         "water_temp": 16,
         "avg_size": null
+      },
+      {
+        "date": "2026/12/01",
+        "count": 0,
+        "water_temp": 16,
+        "avg_size": null
       }
     ],
     "tactics": []
@@ -11894,19 +8053,13 @@ export const fishDetails: Record<number, {
       },
       {
         "month": 12,
-        "avg_catch": 8.5,
+        "avg_catch": 8.4,
         "avg_per_person": 0.03,
-        "avg_max_size": 26.2,
+        "avg_max_size": 26.5,
         "appearance_pct": 87
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/02",
-        "count": 6,
-        "water_temp": 20,
-        "avg_size": 22.5
-      },
       {
         "date": "2026/11/03",
         "count": 6,
@@ -12068,6 +8221,12 @@ export const fishDetails: Record<number, {
         "count": 4,
         "water_temp": 16,
         "avg_size": 20.5
+      },
+      {
+        "date": "2026/12/01",
+        "count": 6,
+        "water_temp": 16,
+        "avg_size": 30
       }
     ],
     "tactics": [
@@ -12168,12 +8327,6 @@ export const fishDetails: Record<number, {
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/02",
-        "count": 0,
-        "water_temp": 20,
-        "avg_size": null
-      },
       {
         "date": "2026/11/03",
         "count": 0,
@@ -12335,6 +8488,12 @@ export const fishDetails: Record<number, {
         "count": 1,
         "water_temp": 16,
         "avg_size": 59
+      },
+      {
+        "date": "2026/12/01",
+        "count": 0,
+        "water_temp": 16,
+        "avg_size": null
       }
     ],
     "tactics": [
@@ -12435,19 +8594,13 @@ export const fishDetails: Record<number, {
       },
       {
         "month": 12,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
+        "avg_catch": 1,
+        "avg_per_person": 0,
+        "avg_max_size": 91,
+        "appearance_pct": 3
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/02",
-        "count": 0,
-        "water_temp": 20,
-        "avg_size": null
-      },
       {
         "date": "2026/11/03",
         "count": 0,
@@ -12609,6 +8762,12 @@ export const fishDetails: Record<number, {
         "count": 0,
         "water_temp": 16,
         "avg_size": null
+      },
+      {
+        "date": "2026/12/01",
+        "count": 1,
+        "water_temp": 16,
+        "avg_size": 91
       }
     ],
     "tactics": []
@@ -12701,12 +8860,6 @@ export const fishDetails: Record<number, {
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/02",
-        "count": 2,
-        "water_temp": 20,
-        "avg_size": 20
-      },
       {
         "date": "2026/11/03",
         "count": 1,
@@ -12868,6 +9021,12 @@ export const fishDetails: Record<number, {
         "count": 0,
         "water_temp": 16,
         "avg_size": null
+      },
+      {
+        "date": "2026/12/01",
+        "count": 0,
+        "water_temp": 16,
+        "avg_size": null
       }
     ],
     "tactics": []
@@ -12956,16 +9115,10 @@ export const fishDetails: Record<number, {
         "avg_catch": 1.2,
         "avg_per_person": 0,
         "avg_max_size": 26.2,
-        "appearance_pct": 20
+        "appearance_pct": 19
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/02",
-        "count": 0,
-        "water_temp": 20,
-        "avg_size": null
-      },
       {
         "date": "2026/11/03",
         "count": 0,
@@ -13127,6 +9280,12 @@ export const fishDetails: Record<number, {
         "count": 0,
         "water_temp": 16,
         "avg_size": null
+      },
+      {
+        "date": "2026/12/01",
+        "count": 0,
+        "water_temp": 16,
+        "avg_size": null
       }
     ],
     "tactics": []
@@ -13212,19 +9371,13 @@ export const fishDetails: Record<number, {
       },
       {
         "month": 12,
-        "avg_catch": 4.5,
+        "avg_catch": 4.4,
         "avg_per_person": 0.02,
-        "avg_max_size": 45.9,
-        "appearance_pct": 53
+        "avg_max_size": 46.1,
+        "appearance_pct": 55
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/02",
-        "count": 26,
-        "water_temp": 20,
-        "avg_size": 45
-      },
       {
         "date": "2026/11/03",
         "count": 12,
@@ -13386,6 +9539,12 @@ export const fishDetails: Record<number, {
         "count": 0,
         "water_temp": 16,
         "avg_size": null
+      },
+      {
+        "date": "2026/12/01",
+        "count": 2,
+        "water_temp": 16,
+        "avg_size": 47.5
       }
     ],
     "tactics": [
@@ -13486,12 +9645,6 @@ export const fishDetails: Record<number, {
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/02",
-        "count": 0,
-        "water_temp": 20,
-        "avg_size": null
-      },
       {
         "date": "2026/11/03",
         "count": 0,
@@ -13653,262 +9806,9 @@ export const fishDetails: Record<number, {
         "count": 0,
         "water_temp": 16,
         "avg_size": null
-      }
-    ],
-    "tactics": []
-  },
-  "93": {
-    "monthly": [
-      {
-        "month": 1,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
       },
       {
-        "month": 2,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 3,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 4,
-        "avg_catch": 1,
-        "avg_per_person": 0,
-        "avg_max_size": 29.8,
-        "appearance_pct": 8
-      },
-      {
-        "month": 5,
-        "avg_catch": 1.5,
-        "avg_per_person": 0,
-        "avg_max_size": 31.9,
-        "appearance_pct": 20
-      },
-      {
-        "month": 6,
-        "avg_catch": 1.1,
-        "avg_per_person": 0,
-        "avg_max_size": 37.8,
-        "appearance_pct": 15
-      },
-      {
-        "month": 7,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 8,
-        "avg_catch": 1,
-        "avg_per_person": 0,
-        "avg_max_size": 60,
-        "appearance_pct": 2
-      },
-      {
-        "month": 9,
-        "avg_catch": 1,
-        "avg_per_person": 0,
-        "avg_max_size": 41.3,
-        "appearance_pct": 7
-      },
-      {
-        "month": 10,
-        "avg_catch": 1,
-        "avg_per_person": 0,
-        "avg_max_size": 55.5,
-        "appearance_pct": 10
-      },
-      {
-        "month": 11,
-        "avg_catch": 1.2,
-        "avg_per_person": 0,
-        "avg_max_size": 41,
-        "appearance_pct": 9
-      },
-      {
-        "month": 12,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      }
-    ],
-    "recent": [
-      {
-        "date": "2026/11/02",
-        "count": 0,
-        "water_temp": 20,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/03",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/04",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/05",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/06",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/07",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/08",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/09",
-        "count": 0,
-        "water_temp": 18.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/11",
-        "count": 0,
-        "water_temp": 18,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/12",
-        "count": 0,
-        "water_temp": 17.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/13",
-        "count": 0,
-        "water_temp": 18,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/14",
-        "count": 0,
-        "water_temp": 18,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/15",
-        "count": 0,
-        "water_temp": 18,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/16",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/17",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/18",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/19",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/20",
-        "count": 1,
-        "water_temp": 16,
-        "avg_size": 40
-      },
-      {
-        "date": "2026/11/21",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/22",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/23",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/24",
-        "count": 0,
-        "water_temp": 165,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/25",
-        "count": 0,
-        "water_temp": 16.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/26",
-        "count": 0,
-        "water_temp": 16.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/27",
-        "count": 0,
-        "water_temp": 16.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/28",
-        "count": 0,
-        "water_temp": 16,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/29",
-        "count": 0,
-        "water_temp": 16,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/30",
+        "date": "2026/12/01",
         "count": 0,
         "water_temp": 16,
         "avg_size": null
@@ -14000,16 +9900,10 @@ export const fishDetails: Record<number, {
         "avg_catch": 18.7,
         "avg_per_person": 0.07,
         "avg_max_size": 21.3,
-        "appearance_pct": 100
+        "appearance_pct": 97
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/02",
-        "count": 1,
-        "water_temp": 20,
-        "avg_size": 20
-      },
       {
         "date": "2026/11/03",
         "count": 0,
@@ -14171,6 +10065,12 @@ export const fishDetails: Record<number, {
         "count": 0,
         "water_temp": 16,
         "avg_size": null
+      },
+      {
+        "date": "2026/12/01",
+        "count": 0,
+        "water_temp": 16,
+        "avg_size": null
       }
     ],
     "tactics": []
@@ -14264,12 +10164,6 @@ export const fishDetails: Record<number, {
     ],
     "recent": [
       {
-        "date": "2026/11/02",
-        "count": 0,
-        "water_temp": 20,
-        "avg_size": null
-      },
-      {
         "date": "2026/11/03",
         "count": 0,
         "water_temp": 19,
@@ -14427,286 +10321,18 @@ export const fishDetails: Record<number, {
       },
       {
         "date": "2026/11/30",
+        "count": 0,
+        "water_temp": 16,
+        "avg_size": null
+      },
+      {
+        "date": "2026/12/01",
         "count": 0,
         "water_temp": 16,
         "avg_size": null
       }
     ],
     "tactics": []
-  },
-  "98": {
-    "monthly": [
-      {
-        "month": 1,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 2,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 3,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 4,
-        "avg_catch": 1.4,
-        "avg_per_person": 0,
-        "avg_max_size": 33,
-        "appearance_pct": 12
-      },
-      {
-        "month": 5,
-        "avg_catch": 2.8,
-        "avg_per_person": 0.01,
-        "avg_max_size": 27.8,
-        "appearance_pct": 40
-      },
-      {
-        "month": 6,
-        "avg_catch": 4.4,
-        "avg_per_person": 0.01,
-        "avg_max_size": 27.8,
-        "appearance_pct": 73
-      },
-      {
-        "month": 7,
-        "avg_catch": 3.7,
-        "avg_per_person": 0.01,
-        "avg_max_size": 28.6,
-        "appearance_pct": 58
-      },
-      {
-        "month": 8,
-        "avg_catch": 1.5,
-        "avg_per_person": 0,
-        "avg_max_size": 26.7,
-        "appearance_pct": 40
-      },
-      {
-        "month": 9,
-        "avg_catch": 2.7,
-        "avg_per_person": 0.01,
-        "avg_max_size": 28.2,
-        "appearance_pct": 68
-      },
-      {
-        "month": 10,
-        "avg_catch": 1.9,
-        "avg_per_person": 0,
-        "avg_max_size": 28,
-        "appearance_pct": 37
-      },
-      {
-        "month": 11,
-        "avg_catch": 1.3,
-        "avg_per_person": 0,
-        "avg_max_size": 25.9,
-        "appearance_pct": 16
-      },
-      {
-        "month": 12,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      }
-    ],
-    "recent": [
-      {
-        "date": "2026/11/02",
-        "count": 1,
-        "water_temp": 20,
-        "avg_size": 27
-      },
-      {
-        "date": "2026/11/03",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/04",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/05",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/06",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/07",
-        "count": 1,
-        "water_temp": 19,
-        "avg_size": 28
-      },
-      {
-        "date": "2026/11/08",
-        "count": 2,
-        "water_temp": 19,
-        "avg_size": 29.25
-      },
-      {
-        "date": "2026/11/09",
-        "count": 0,
-        "water_temp": 18.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/11",
-        "count": 1,
-        "water_temp": 18,
-        "avg_size": 26
-      },
-      {
-        "date": "2026/11/12",
-        "count": 0,
-        "water_temp": 17.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/13",
-        "count": 0,
-        "water_temp": 18,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/14",
-        "count": 0,
-        "water_temp": 18,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/15",
-        "count": 0,
-        "water_temp": 18,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/16",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/17",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/18",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/19",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/20",
-        "count": 0,
-        "water_temp": 16,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/21",
-        "count": 1,
-        "water_temp": 17,
-        "avg_size": 21
-      },
-      {
-        "date": "2026/11/22",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/23",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/24",
-        "count": 0,
-        "water_temp": 165,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/25",
-        "count": 0,
-        "water_temp": 16.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/26",
-        "count": 0,
-        "water_temp": 16.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/27",
-        "count": 0,
-        "water_temp": 16.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/28",
-        "count": 0,
-        "water_temp": 16,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/29",
-        "count": 0,
-        "water_temp": 16,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/30",
-        "count": 0,
-        "water_temp": 16,
-        "avg_size": null
-      }
-    ],
-    "tactics": [
-      {
-        "tactic_type": "tackle",
-        "tactic_value": "ウキフカセ",
-        "mention_count": 2,
-        "co_catch_count": 2,
-        "hit_rate_pct": 100
-      },
-      {
-        "tactic_type": "tackle",
-        "tactic_value": "落とし込み",
-        "mention_count": 1,
-        "co_catch_count": 1,
-        "hit_rate_pct": 100
-      }
-    ]
   },
   "99": {
     "monthly": [
@@ -14792,16 +10418,10 @@ export const fishDetails: Record<number, {
         "avg_catch": 2.3,
         "avg_per_person": 0.01,
         "avg_max_size": 19.5,
-        "appearance_pct": 70
+        "appearance_pct": 68
       }
     ],
     "recent": [
-      {
-        "date": "2026/11/02",
-        "count": 0,
-        "water_temp": 20,
-        "avg_size": null
-      },
       {
         "date": "2026/11/03",
         "count": 6,
@@ -14963,6 +10583,12 @@ export const fishDetails: Record<number, {
         "count": 1,
         "water_temp": 16,
         "avg_size": 20
+      },
+      {
+        "date": "2026/12/01",
+        "count": 0,
+        "water_temp": 16,
+        "avg_size": null
       }
     ],
     "tactics": [
@@ -15009,523 +10635,5 @@ export const fishDetails: Record<number, {
         "hit_rate_pct": 100
       }
     ]
-  },
-  "101": {
-    "monthly": [
-      {
-        "month": 1,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 2,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 3,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 4,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 5,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 6,
-        "avg_catch": 1,
-        "avg_per_person": 0,
-        "avg_max_size": 25,
-        "appearance_pct": 2
-      },
-      {
-        "month": 7,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 8,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 9,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 10,
-        "avg_catch": 1,
-        "avg_per_person": 0,
-        "avg_max_size": 32.5,
-        "appearance_pct": 3
-      },
-      {
-        "month": 11,
-        "avg_catch": 1,
-        "avg_per_person": 0,
-        "avg_max_size": 28,
-        "appearance_pct": 2
-      },
-      {
-        "month": 12,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      }
-    ],
-    "recent": [
-      {
-        "date": "2026/11/02",
-        "count": 0,
-        "water_temp": 20,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/03",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/04",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/05",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/06",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/07",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/08",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/09",
-        "count": 0,
-        "water_temp": 18.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/11",
-        "count": 0,
-        "water_temp": 18,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/12",
-        "count": 0,
-        "water_temp": 17.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/13",
-        "count": 1,
-        "water_temp": 18,
-        "avg_size": 28
-      },
-      {
-        "date": "2026/11/14",
-        "count": 0,
-        "water_temp": 18,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/15",
-        "count": 0,
-        "water_temp": 18,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/16",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/17",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/18",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/19",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/20",
-        "count": 0,
-        "water_temp": 16,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/21",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/22",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/23",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/24",
-        "count": 0,
-        "water_temp": 165,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/25",
-        "count": 0,
-        "water_temp": 16.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/26",
-        "count": 0,
-        "water_temp": 16.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/27",
-        "count": 0,
-        "water_temp": 16.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/28",
-        "count": 0,
-        "water_temp": 16,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/29",
-        "count": 0,
-        "water_temp": 16,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/30",
-        "count": 0,
-        "water_temp": 16,
-        "avg_size": null
-      }
-    ],
-    "tactics": []
-  },
-  "103": {
-    "monthly": [
-      {
-        "month": 1,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 2,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 3,
-        "avg_catch": 1,
-        "avg_per_person": 0,
-        "avg_max_size": 78,
-        "appearance_pct": 2
-      },
-      {
-        "month": 4,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 5,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 6,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 7,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 8,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      },
-      {
-        "month": 9,
-        "avg_catch": 1,
-        "avg_per_person": 0,
-        "avg_max_size": 64,
-        "appearance_pct": 2
-      },
-      {
-        "month": 10,
-        "avg_catch": 1.2,
-        "avg_per_person": 0,
-        "avg_max_size": 70.3,
-        "appearance_pct": 16
-      },
-      {
-        "month": 11,
-        "avg_catch": 1.8,
-        "avg_per_person": 0,
-        "avg_max_size": 73.8,
-        "appearance_pct": 14
-      },
-      {
-        "month": 12,
-        "avg_catch": null,
-        "avg_per_person": null,
-        "avg_max_size": null,
-        "appearance_pct": 0
-      }
-    ],
-    "recent": [
-      {
-        "date": "2026/11/02",
-        "count": 0,
-        "water_temp": 20,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/03",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/04",
-        "count": 1,
-        "water_temp": 19,
-        "avg_size": 68
-      },
-      {
-        "date": "2026/11/05",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/06",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/07",
-        "count": 0,
-        "water_temp": 19,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/08",
-        "count": 1,
-        "water_temp": 19,
-        "avg_size": 78
-      },
-      {
-        "date": "2026/11/09",
-        "count": 0,
-        "water_temp": 18.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/11",
-        "count": 0,
-        "water_temp": 18,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/12",
-        "count": 0,
-        "water_temp": 17.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/13",
-        "count": 1,
-        "water_temp": 18,
-        "avg_size": 76
-      },
-      {
-        "date": "2026/11/14",
-        "count": 0,
-        "water_temp": 18,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/15",
-        "count": 5,
-        "water_temp": 18,
-        "avg_size": 75.5
-      },
-      {
-        "date": "2026/11/16",
-        "count": 1,
-        "water_temp": 17,
-        "avg_size": 71
-      },
-      {
-        "date": "2026/11/17",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/18",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/19",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/20",
-        "count": 0,
-        "water_temp": 16,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/21",
-        "count": 0,
-        "water_temp": 17,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/22",
-        "count": 1,
-        "water_temp": 17,
-        "avg_size": 68
-      },
-      {
-        "date": "2026/11/23",
-        "count": 1,
-        "water_temp": 17,
-        "avg_size": 79
-      },
-      {
-        "date": "2026/11/24",
-        "count": 0,
-        "water_temp": 165,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/25",
-        "count": 3,
-        "water_temp": 16.5,
-        "avg_size": 70.25
-      },
-      {
-        "date": "2026/11/26",
-        "count": 0,
-        "water_temp": 16.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/27",
-        "count": 0,
-        "water_temp": 16.5,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/28",
-        "count": 0,
-        "water_temp": 16,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/29",
-        "count": 0,
-        "water_temp": 16,
-        "avg_size": null
-      },
-      {
-        "date": "2026/11/30",
-        "count": 0,
-        "water_temp": 16,
-        "avg_size": null
-      }
-    ],
-    "tactics": []
   }
 };
