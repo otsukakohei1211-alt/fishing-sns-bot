@@ -21,10 +21,10 @@
     "typical_size_max": 25,
     "size_unit": "cm",
     "bakuchou_index": 7,
-    "this_month_avg": 383.5,
+    "this_month_avg": 373.6,
     "appearance_pct": 100,
-    "recent_avg": 2055.9,
-    "prev_avg": 242.2
+    "recent_avg": 2067.5,
+    "prev_avg": 243
   },
   {
     "id": 5,
@@ -49,10 +49,10 @@
     "typical_size_max": 40,
     "size_unit": "cm",
     "bakuchou_index": 43,
-    "this_month_avg": 325.5,
+    "this_month_avg": 323.8,
     "appearance_pct": 100,
-    "recent_avg": 309.1,
-    "prev_avg": 376.2
+    "recent_avg": 312.5,
+    "prev_avg": 373.1
   },
   {
     "id": 46,
@@ -75,11 +75,11 @@
     "typical_size_min": 15,
     "typical_size_max": 30,
     "size_unit": "cm",
-    "bakuchou_index": 12,
-    "this_month_avg": 135.6,
+    "bakuchou_index": 11,
+    "this_month_avg": 131.4,
     "appearance_pct": 100,
-    "recent_avg": 2.5,
-    "prev_avg": 12.2
+    "recent_avg": 2.4,
+    "prev_avg": 10.7
   },
   {
     "id": 18,
@@ -102,11 +102,11 @@
     "typical_size_min": 15,
     "typical_size_max": 25,
     "size_unit": "cm",
-    "bakuchou_index": 99,
-    "this_month_avg": 32.4,
+    "bakuchou_index": 97,
+    "this_month_avg": 31.9,
     "appearance_pct": 100,
-    "recent_avg": 7.3,
-    "prev_avg": 3.3
+    "recent_avg": 8.1,
+    "prev_avg": 2.6
   },
   {
     "id": 11,
@@ -130,10 +130,10 @@
     "typical_size_max": 40,
     "size_unit": "cm",
     "bakuchou_index": 100,
-    "this_month_avg": 32.3,
+    "this_month_avg": 31.7,
     "appearance_pct": 100,
-    "recent_avg": 31.1,
-    "prev_avg": 19.9
+    "recent_avg": 29.7,
+    "prev_avg": 21.9
   },
   {
     "id": 60,
@@ -156,10 +156,10 @@
     "typical_size_max": 30,
     "size_unit": "cm",
     "bakuchou_index": 16,
-    "this_month_avg": 31.2,
+    "this_month_avg": 30.7,
     "appearance_pct": 100,
-    "recent_avg": 10.5,
-    "prev_avg": 7.4
+    "recent_avg": 10.6,
+    "prev_avg": 8.3
   },
   {
     "id": 96,
@@ -186,7 +186,7 @@
     "this_month_avg": 18.7,
     "appearance_pct": 100,
     "recent_avg": 1,
-    "prev_avg": 1.5
+    "prev_avg": 1.3
   },
   {
     "id": 27,
@@ -210,10 +210,10 @@
     "typical_size_max": 35,
     "size_unit": "cm",
     "bakuchou_index": 31,
-    "this_month_avg": 16.7,
+    "this_month_avg": 16.5,
     "appearance_pct": 100,
-    "recent_avg": 13.1,
-    "prev_avg": 22.1
+    "recent_avg": 12.6,
+    "prev_avg": 22.9
   },
   {
     "id": 51,
@@ -240,8 +240,8 @@
     "bakuchou_index": 2,
     "this_month_avg": 12.5,
     "appearance_pct": 100,
-    "recent_avg": 10.6,
-    "prev_avg": 5.4
+    "recent_avg": 11.1,
+    "prev_avg": 5.5
   },
   {
     "id": 42,
@@ -269,8 +269,8 @@
     "bakuchou_index": 45,
     "this_month_avg": 8.8,
     "appearance_pct": 100,
-    "recent_avg": 10.6,
-    "prev_avg": 13.3
+    "recent_avg": 9.8,
+    "prev_avg": 13.6
   },
   {
     "id": 83,
@@ -293,11 +293,11 @@
     "typical_size_min": 20,
     "typical_size_max": 60,
     "size_unit": "cm",
-    "bakuchou_index": 50,
-    "this_month_avg": 8.1,
+    "bakuchou_index": 52,
+    "this_month_avg": 8.3,
     "appearance_pct": 100,
-    "recent_avg": 7.9,
-    "prev_avg": 6.3
+    "recent_avg": 8.1,
+    "prev_avg": 6.8
   },
   {
     "id": 67,
@@ -323,8 +323,8 @@
     "bakuchou_index": 37,
     "this_month_avg": 5,
     "appearance_pct": 100,
-    "recent_avg": 3,
-    "prev_avg": 2.3
+    "recent_avg": 2.8,
+    "prev_avg": 2.5
   },
   {
     "id": 6,
@@ -346,38 +346,11 @@
     "typical_size_min": 40,
     "typical_size_max": 80,
     "size_unit": "cm",
-    "bakuchou_index": 59,
-    "this_month_avg": 4.6,
+    "bakuchou_index": 58,
+    "this_month_avg": 4.5,
     "appearance_pct": 100,
-    "recent_avg": 8.8,
-    "prev_avg": 12.5
-  },
-  {
-    "id": 90,
-    "name": "ボラ",
-    "name_kana": "ボラ",
-    "category": "魚",
-    "danger_level": 0,
-    "price_range": 1,
-    "difficulty": 3,
-    "taste_profile": {
-      "texture": "白身",
-      "fat_content": "普通",
-      "flavor": "磯の風味"
-    },
-    "best_season": [
-      "autumn",
-      "winter"
-    ],
-    "size_reference": 35.3,
-    "typical_size_min": 30,
-    "typical_size_max": 60,
-    "size_unit": "cm",
-    "bakuchou_index": 53,
-    "this_month_avg": 4.2,
-    "appearance_pct": 100,
-    "recent_avg": 10.2,
-    "prev_avg": 7.1
+    "recent_avg": 7.9,
+    "prev_avg": 13.4
   },
   {
     "id": 32,
@@ -401,11 +374,38 @@
     "typical_size_min": 20,
     "typical_size_max": 45,
     "size_unit": "cm",
-    "bakuchou_index": 73,
-    "this_month_avg": 4.1,
+    "bakuchou_index": 71,
+    "this_month_avg": 4,
     "appearance_pct": 100,
-    "recent_avg": 5.3,
+    "recent_avg": 5.1,
     "prev_avg": 3.5
+  },
+  {
+    "id": 90,
+    "name": "ボラ",
+    "name_kana": "ボラ",
+    "category": "魚",
+    "danger_level": 0,
+    "price_range": 1,
+    "difficulty": 3,
+    "taste_profile": {
+      "texture": "白身",
+      "fat_content": "普通",
+      "flavor": "磯の風味"
+    },
+    "best_season": [
+      "autumn",
+      "winter"
+    ],
+    "size_reference": 35.3,
+    "typical_size_min": 30,
+    "typical_size_max": 60,
+    "size_unit": "cm",
+    "bakuchou_index": 51,
+    "this_month_avg": 4,
+    "appearance_pct": 100,
+    "recent_avg": 10,
+    "prev_avg": 6.5
   },
   {
     "id": 64,
@@ -433,7 +433,7 @@
     "this_month_avg": 3.8,
     "appearance_pct": 100,
     "recent_avg": 2,
-    "prev_avg": 3.4
+    "prev_avg": 3.6
   },
   {
     "id": 52,
@@ -540,8 +540,8 @@
     "bakuchou_index": 9,
     "this_month_avg": 2.5,
     "appearance_pct": 100,
-    "recent_avg": 5.5,
-    "prev_avg": 4.6
+    "recent_avg": 4.1,
+    "prev_avg": 5.8
   },
   {
     "id": 99,
@@ -567,8 +567,8 @@
     "bakuchou_index": 39,
     "this_month_avg": 2.3,
     "appearance_pct": 100,
-    "recent_avg": 1.8,
-    "prev_avg": 2.3
+    "recent_avg": 1.9,
+    "prev_avg": 2
   },
   {
     "id": 97,
@@ -620,8 +620,8 @@
     "bakuchou_index": 26,
     "this_month_avg": 1.5,
     "appearance_pct": 100,
-    "recent_avg": 2.3,
-    "prev_avg": 1.9
+    "recent_avg": 2.7,
+    "prev_avg": 1.8
   },
   {
     "id": 2,
@@ -651,33 +651,6 @@
     "prev_avg": null
   },
   {
-    "id": 30,
-    "name": "カマス",
-    "name_kana": "カマス",
-    "category": "魚",
-    "danger_level": 0,
-    "price_range": 2,
-    "difficulty": 2,
-    "taste_profile": {
-      "texture": "白身",
-      "fat_content": "脂のり",
-      "flavor": "旨味が強い"
-    },
-    "best_season": [
-      "autumn",
-      "winter"
-    ],
-    "size_reference": 22.9,
-    "typical_size_min": 20,
-    "typical_size_max": 45,
-    "size_unit": "cm",
-    "bakuchou_index": 6,
-    "this_month_avg": 1.2,
-    "appearance_pct": 100,
-    "recent_avg": 2.1,
-    "prev_avg": 1
-  },
-  {
     "id": 84,
     "name": "フッコ",
     "name_kana": "フッコ",
@@ -702,7 +675,7 @@
     "bakuchou_index": 61,
     "this_month_avg": 1.2,
     "appearance_pct": 100,
-    "recent_avg": 1.8,
+    "recent_avg": 1.9,
     "prev_avg": 1.3
   },
   {
@@ -731,6 +704,33 @@
     "appearance_pct": 100,
     "recent_avg": null,
     "prev_avg": null
+  },
+  {
+    "id": 30,
+    "name": "カマス",
+    "name_kana": "カマス",
+    "category": "魚",
+    "danger_level": 0,
+    "price_range": 2,
+    "difficulty": 2,
+    "taste_profile": {
+      "texture": "白身",
+      "fat_content": "脂のり",
+      "flavor": "旨味が強い"
+    },
+    "best_season": [
+      "autumn",
+      "winter"
+    ],
+    "size_reference": 22.9,
+    "typical_size_min": 20,
+    "typical_size_max": 45,
+    "size_unit": "cm",
+    "bakuchou_index": 5,
+    "this_month_avg": 1.1,
+    "appearance_pct": 100,
+    "recent_avg": 2,
+    "prev_avg": 1
   },
   {
     "id": 61,
@@ -921,8 +921,8 @@
     "bakuchou_index": 59,
     "this_month_avg": 1,
     "appearance_pct": 100,
-    "recent_avg": 1.7,
-    "prev_avg": 1.7
+    "recent_avg": 1.8,
+    "prev_avg": 1.6
   },
   {
     "id": 92,
@@ -947,7 +947,7 @@
     "bakuchou_index": 41,
     "this_month_avg": 1,
     "appearance_pct": 100,
-    "recent_avg": null,
+    "recent_avg": 1,
     "prev_avg": 1
   }
 ]
