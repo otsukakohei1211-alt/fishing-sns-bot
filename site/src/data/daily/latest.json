@@ -1,41 +1,52 @@
 {
-  "date": "2026/12/05",
+  "date": "2026/12/06",
   "facility": "honmoku",
-  "weather": "晴れ",
-  "water_temp": 15,
+  "weather": "曇り",
+  "water_temp": 15.5,
   "tide": "中潮",
-  "visitors": 693,
-  "comment": "本日は、本牧海づり施設にご来場いただきありがとうございます。\n終日天気に恵まれ風も弱く釣りがしやすい一日でした。\n釣果ですが、アジの泳がせ釣りでブリ(86㎝)とタチウオ(129㎝)の大物が釣れました、海水温もだいぶ下がって来て青物も終盤戦と言ったところでしょうか。サビキ釣りのアジは朝一と夕方だけ釣れていました。今日は投げ釣りをされているお客様が多くイシモチ、カレイ、シロギスの釣果が出ています。\n\n明日は、朝から大気が不安定で雨が降る予報となっています。風も南風が強く吹くそうなのでしっかりとした雨具や防寒対策をした方が良さそうです。皆様のご来場お待ちしております。\n\n※2025年4月1日から横浜市港湾施設条例施行規則の改定により、釣り場と駐車場が禁煙となりました。タバコは加熱式も含め、新護岸スロープ下の喫煙所でお願い致します。",
+  "visitors": 530,
+  "comment": "本日は本牧海づり施設にご来場いただきありがとうございます。\n\n早朝に雨がぱらついたものの、開場からは雲が広がり強い風が夕方まで吹いて釣りずらい一日でした。\n朝のアジは余り釣れず夕方に少し時合があったようです。\n又タチウオも沖桟橋と新護岸で少し釣れていました。\n\n明日は朝から雨で夕方に少し上がる時間があるようです。\n気温もあまり上がらないので雨具と防寒ができる服装でお越しください。\n\n開場すぐと日没以降も釣りをされます方は、周囲が暗いので必ずヘッドライト等の照明器具をお持ち下さい。\n\n※『釣果情報』につきましては、お客様のお帰り時の聞き取り調査の集計です。\n尚、小さな個体は釣果数にカウントしない場合がございます。\n小さな魚はなるべく元気な内にリリースして頂けます様、ご協力をお願い致します。",
   "catches": [
     {
       "id": 5,
       "name": "アジ",
-      "count": 322,
+      "count": 461,
       "min_size": 17,
-      "max_size": 25,
-      "unit": "cm",
-      "places": [
-        "沖桟橋",
-        "渡桟橋"
-      ]
-    },
-    {
-      "id": 60,
-      "name": "シロギス",
-      "count": 42,
-      "min_size": 12,
       "max_size": 22,
       "unit": "cm",
       "places": [
         "沖桟橋",
-        "旧護岸"
+        "渡桟橋",
+        "新護岸"
+      ]
+    },
+    {
+      "id": 11,
+      "name": "イシモチ",
+      "count": 36,
+      "min_size": 23,
+      "max_size": 32,
+      "unit": "cm",
+      "places": [
+        "沖桟橋"
+      ]
+    },
+    {
+      "id": 18,
+      "name": "ウミタナゴ",
+      "count": 32,
+      "min_size": 15,
+      "max_size": 20,
+      "unit": "cm",
+      "places": [
+        "全釣り場"
       ]
     },
     {
       "id": 15,
       "name": "イワシ",
-      "count": 39,
-      "min_size": 5,
+      "count": 22,
+      "min_size": 8,
       "max_size": 10,
       "unit": "cm",
       "places": [
@@ -43,70 +54,35 @@
       ]
     },
     {
-      "id": 11,
-      "name": "イシモチ",
-      "count": 36,
-      "min_size": 20,
-      "max_size": 30,
-      "unit": "cm",
-      "places": [
-        "沖桟橋"
-      ]
-    },
-    {
-      "id": 6,
-      "name": "アナゴ",
-      "count": 17,
-      "min_size": 40,
-      "max_size": 55,
-      "unit": "cm",
-      "places": [
-        "沖桟橋",
-        "新護岸"
-      ]
-    },
-    {
       "id": 27,
       "name": "カサゴ",
-      "count": 17,
-      "min_size": 15,
-      "max_size": 25,
-      "unit": "cm",
-      "places": [
-        "渡桟橋",
-        "旧護岸"
-      ]
-    },
-    {
-      "id": 18,
-      "name": "ウミタナゴ",
-      "count": 13,
+      "count": 20,
       "min_size": 15,
       "max_size": 20,
       "unit": "cm",
       "places": [
         "沖桟橋",
-        "渡桟橋"
+        "旧護岸"
       ]
     },
     {
-      "id": 32,
-      "name": "カレイ",
-      "count": 9,
-      "min_size": 22,
-      "max_size": 36,
+      "id": 60,
+      "name": "シロギス",
+      "count": 19,
+      "min_size": 15,
+      "max_size": 18,
       "unit": "cm",
       "places": [
-        "沖桟橋",
-        "新護岸"
+        "新護岸",
+        "旧護岸"
       ]
     },
     {
-      "id": 42,
-      "name": "クロダイ",
-      "count": 8,
-      "min_size": 25,
-      "max_size": 45,
+      "id": 6,
+      "name": "アナゴ",
+      "count": 12,
+      "min_size": 35,
+      "max_size": 61,
       "unit": "cm",
       "places": [
         "沖桟橋",
@@ -116,9 +92,9 @@
     {
       "id": 68,
       "name": "タチウオ",
-      "count": 6,
-      "min_size": 90,
-      "max_size": 129,
+      "count": 11,
+      "min_size": 85,
+      "max_size": 90,
       "unit": "cm",
       "places": [
         "沖桟橋",
@@ -126,89 +102,101 @@
       ]
     },
     {
-      "id": 90,
-      "name": "ボラ",
-      "count": 6,
-      "min_size": 40,
-      "max_size": 50,
+      "id": 83,
+      "name": "フグ",
+      "count": 9,
+      "min_size": 15,
+      "max_size": 20,
       "unit": "cm",
       "places": [
         "沖桟橋",
-        "渡桟橋"
+        "旧護岸"
       ]
     },
     {
-      "id": 83,
-      "name": "フグ",
+      "id": 32,
+      "name": "カレイ",
       "count": 5,
-      "min_size": 28,
-      "max_size": 30,
+      "min_size": 20,
+      "max_size": 25,
       "unit": "cm",
       "places": [
+        "沖桟橋"
+      ]
+    },
+    {
+      "id": 42,
+      "name": "クロダイ",
+      "count": 3,
+      "min_size": 43,
+      "max_size": 47,
+      "unit": "cm",
+      "places": [
+        "沖桟橋",
         "新護岸"
       ]
     },
     {
       "id": 67,
       "name": "タコ",
-      "count": 3,
+      "count": 2,
       "min_size": 0.3,
-      "max_size": 0.5,
+      "max_size": 0.95,
       "unit": "kg",
       "places": [
         "新護岸"
       ]
     },
     {
-      "id": 30,
-      "name": "カマス",
+      "id": 87,
+      "name": "ベラ",
       "count": 2,
-      "min_size": 37,
-      "max_size": 38,
+      "min_size": 18,
+      "max_size": 18,
       "unit": "cm",
       "places": [
-        "沖桟橋"
+        "新護岸"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "アイナメ",
+      "count": 1,
+      "min_size": 42,
+      "max_size": 42,
+      "unit": "cm",
+      "places": [
+        "旧護岸"
       ]
     },
     {
       "id": 20,
       "name": "エソ",
       "count": 1,
-      "min_size": 45,
-      "max_size": 45,
+      "min_size": 48,
+      "max_size": 48,
+      "unit": "cm",
+      "places": [
+        "新護岸"
+      ]
+    },
+    {
+      "id": 46,
+      "name": "コノシロ",
+      "count": 1,
+      "min_size": 25,
+      "max_size": 25,
       "unit": "cm",
       "places": [
         "沖桟橋"
       ]
     },
     {
-      "id": 64,
-      "name": "セイゴ",
+      "id": 90,
+      "name": "ボラ",
       "count": 1,
-      "min_size": 38,
-      "max_size": 38,
-      "unit": "cm",
-      "places": [
-        "沖桟橋"
-      ]
-    },
-    {
-      "id": 84,
-      "name": "フッコ",
-      "count": 1,
-      "min_size": 43,
-      "max_size": 43,
-      "unit": "cm",
-      "places": [
-        "沖桟橋"
-      ]
-    },
-    {
-      "id": 85,
-      "name": "ブリ",
-      "count": 1,
-      "min_size": 86,
-      "max_size": 86,
+      "min_size": 40,
+      "max_size": 40,
       "unit": "cm",
       "places": [
         "新護岸"

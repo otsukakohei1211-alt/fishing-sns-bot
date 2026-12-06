@@ -82,16 +82,10 @@
       "avg_catch": 1,
       "avg_per_person": 0,
       "avg_max_size": 88.2,
-      "appearance_pct": 9
+      "appearance_pct": 8
     }
   ],
   "recent": [
-    {
-      "date": "2026/11/07",
-      "count": 0,
-      "water_temp": 19,
-      "avg_size": null
-    },
     {
       "date": "2026/11/08",
       "count": 0,
@@ -253,6 +247,12 @@
       "count": 1,
       "water_temp": 15,
       "avg_size": 86
+    },
+    {
+      "date": "2026/12/06",
+      "count": 0,
+      "water_temp": 15.5,
+      "avg_size": null
     }
   ],
   "tactics": []
