@@ -6,70 +6,90 @@
       "name": "イワシ",
       "price_range": 1,
       "avg_catch": 751,
-      "avg_per_person": 2.76,
+      "avg_per_person": 2.842,
       "avg_size": 9.1,
       "active_days": 10,
-      "total_days": 10
+      "total_days": 11
     },
     {
       "id": 5,
       "name": "アジ",
       "price_range": 1,
-      "avg_catch": 294.9,
-      "avg_per_person": 1.084,
+      "avg_catch": 284.6,
+      "avg_per_person": 1.077,
       "avg_size": 23.8,
-      "active_days": 10,
-      "total_days": 10
+      "active_days": 11,
+      "total_days": 11
     },
     {
       "id": 11,
       "name": "イシモチ",
       "price_range": 2,
-      "avg_catch": 25,
-      "avg_per_person": 0.092,
+      "avg_catch": 25.9,
+      "avg_per_person": 0.098,
       "avg_size": 29.6,
-      "active_days": 10,
-      "total_days": 10
-    },
-    {
-      "id": 51,
-      "name": "サッパ",
-      "price_range": 1,
-      "avg_catch": 16.3,
-      "avg_per_person": 0.06,
-      "avg_size": 12.7,
-      "active_days": 3,
-      "total_days": 10
+      "active_days": 11,
+      "total_days": 11
     },
     {
       "id": 18,
       "name": "ウミタナゴ",
       "price_range": 1,
-      "avg_catch": 15.6,
-      "avg_per_person": 0.057,
-      "avg_size": 20,
-      "active_days": 10,
-      "total_days": 10
+      "avg_catch": 15.5,
+      "avg_per_person": 0.058,
+      "avg_size": 20.3,
+      "active_days": 11,
+      "total_days": 11
     },
     {
       "id": 60,
       "name": "シロギス",
       "price_range": 2,
-      "avg_catch": 13,
-      "avg_per_person": 0.048,
-      "avg_size": 19.1,
-      "active_days": 10,
-      "total_days": 10
+      "avg_catch": 14,
+      "avg_per_person": 0.053,
+      "avg_size": 19.3,
+      "active_days": 11,
+      "total_days": 11
+    },
+    {
+      "id": 51,
+      "name": "サッパ",
+      "price_range": 1,
+      "avg_catch": 12.5,
+      "avg_per_person": 0.047,
+      "avg_size": 12,
+      "active_days": 4,
+      "total_days": 11
     },
     {
       "id": 27,
       "name": "カサゴ",
       "price_range": 2,
-      "avg_catch": 10.7,
-      "avg_per_person": 0.039,
-      "avg_size": 19.4,
-      "active_days": 9,
-      "total_days": 10
+      "avg_catch": 10.6,
+      "avg_per_person": 0.04,
+      "avg_size": 19.5,
+      "active_days": 10,
+      "total_days": 11
+    },
+    {
+      "id": 42,
+      "name": "クロダイ",
+      "price_range": 2,
+      "avg_catch": 8.3,
+      "avg_per_person": 0.031,
+      "avg_size": 44.9,
+      "active_days": 11,
+      "total_days": 11
+    },
+    {
+      "id": 6,
+      "name": "アナゴ",
+      "price_range": 3,
+      "avg_catch": 6.9,
+      "avg_per_person": 0.026,
+      "avg_size": 58.1,
+      "active_days": 10,
+      "total_days": 11
     },
     {
       "id": 68,
@@ -79,67 +99,47 @@
       "avg_per_person": 0.026,
       "avg_size": 102.3,
       "active_days": 4,
-      "total_days": 10
-    },
-    {
-      "id": 6,
-      "name": "アナゴ",
-      "price_range": 3,
-      "avg_catch": 6.7,
-      "avg_per_person": 0.025,
-      "avg_size": 57.7,
-      "active_days": 9,
-      "total_days": 10
-    },
-    {
-      "id": 42,
-      "name": "クロダイ",
-      "price_range": 2,
-      "avg_catch": 6.9,
-      "avg_per_person": 0.025,
-      "avg_size": 44.5,
-      "active_days": 10,
-      "total_days": 10
+      "total_days": 11
     },
     {
       "id": 83,
       "name": "フグ",
       "price_range": 4,
-      "avg_catch": 5.9,
-      "avg_per_person": 0.022,
-      "avg_size": 24.5,
-      "active_days": 10,
-      "total_days": 10
+      "avg_catch": 6.5,
+      "avg_per_person": 0.025,
+      "avg_size": 24.1,
+      "active_days": 11,
+      "total_days": 11
     },
     {
       "id": 32,
       "name": "カレイ",
       "price_range": 2,
       "avg_catch": 3.9,
-      "avg_per_person": 0.014,
-      "avg_size": 28.4,
-      "active_days": 9,
-      "total_days": 10
+      "avg_per_person": 0.015,
+      "avg_size": 28.6,
+      "active_days": 10,
+      "total_days": 11
     },
     {
       "id": 67,
       "name": "タコ",
       "price_range": 2,
-      "avg_catch": 2.6,
-      "avg_per_person": 0.01,
+      "avg_catch": 2.4,
+      "avg_per_person": 0.009,
       "avg_size": 0.7,
-      "active_days": 8,
-      "total_days": 10
+      "active_days": 9,
+      "total_days": 11
     },
     {
       "id": 87,
       "name": "ベラ",
       "price_range": 1,
       "avg_catch": 2,
-      "avg_per_person": 0.007,
+      "avg_per_person": 0.008,
       "avg_size": 18,
       "active_days": 1,
-      "total_days": 10
+      "total_days": 11
     },
     {
       "id": 90,
@@ -149,7 +149,7 @@
       "avg_per_person": 0.007,
       "avg_size": 47.1,
       "active_days": 7,
-      "total_days": 10
+      "total_days": 11
     },
     {
       "id": 30,
@@ -159,7 +159,7 @@
       "avg_per_person": 0.006,
       "avg_size": 38.4,
       "active_days": 5,
-      "total_days": 10
+      "total_days": 11
     },
     {
       "id": 64,
@@ -169,7 +169,7 @@
       "avg_per_person": 0.006,
       "avg_size": 36,
       "active_days": 4,
-      "total_days": 10
+      "total_days": 11
     },
     {
       "id": 99,
@@ -179,7 +179,7 @@
       "avg_per_person": 0.006,
       "avg_size": 16.5,
       "active_days": 2,
-      "total_days": 10
+      "total_days": 11
     },
     {
       "id": 84,
@@ -189,7 +189,7 @@
       "avg_per_person": 0.005,
       "avg_size": 46,
       "active_days": 3,
-      "total_days": 10
+      "total_days": 11
     },
     {
       "id": 2,
@@ -197,9 +197,9 @@
       "price_range": 3,
       "avg_catch": 1,
       "avg_per_person": 0.004,
-      "avg_size": 42,
-      "active_days": 1,
-      "total_days": 10
+      "avg_size": 33.5,
+      "active_days": 2,
+      "total_days": 11
     }
   ]
 }
