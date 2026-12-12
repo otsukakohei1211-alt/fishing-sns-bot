@@ -87,12 +87,6 @@
   ],
   "recent": [
     {
-      "date": "2026/11/14",
-      "count": 0,
-      "water_temp": 18,
-      "avg_size": null
-    },
-    {
       "date": "2026/11/15",
       "count": 1,
       "water_temp": 18,
@@ -252,6 +246,12 @@
       "date": "2026/12/11",
       "count": 0,
       "water_temp": 14.5,
+      "avg_size": null
+    },
+    {
+      "date": "2026/12/12",
+      "count": 0,
+      "water_temp": 15,
       "avg_size": null
     }
   ],
