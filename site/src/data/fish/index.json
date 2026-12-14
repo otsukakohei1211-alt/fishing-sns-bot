@@ -1,32 +1,5 @@
 [
   {
-    "id": 15,
-    "name": "イワシ",
-    "name_kana": "イワシ",
-    "category": "魚",
-    "danger_level": 0,
-    "price_range": 1,
-    "difficulty": 1,
-    "taste_profile": {
-      "texture": "青魚",
-      "fat_content": "脂のり",
-      "flavor": "旨味が強い"
-    },
-    "best_season": [
-      "spring",
-      "autumn"
-    ],
-    "size_reference": 12.6,
-    "typical_size_min": 15,
-    "typical_size_max": 25,
-    "size_unit": "cm",
-    "bakuchou_index": 6,
-    "this_month_avg": 315.6,
-    "appearance_pct": 100,
-    "recent_avg": 1740,
-    "prev_avg": 725.5
-  },
-  {
     "id": 5,
     "name": "アジ",
     "name_kana": "アジ",
@@ -48,11 +21,38 @@
     "typical_size_min": 15,
     "typical_size_max": 40,
     "size_unit": "cm",
-    "bakuchou_index": 42,
-    "this_month_avg": 315,
+    "bakuchou_index": 41,
+    "this_month_avg": 309.5,
     "appearance_pct": 100,
-    "recent_avg": 242.2,
-    "prev_avg": 384.8
+    "recent_avg": 237.9,
+    "prev_avg": 357.7
+  },
+  {
+    "id": 15,
+    "name": "イワシ",
+    "name_kana": "イワシ",
+    "category": "魚",
+    "danger_level": 0,
+    "price_range": 1,
+    "difficulty": 1,
+    "taste_profile": {
+      "texture": "青魚",
+      "fat_content": "脂のり",
+      "flavor": "旨味が強い"
+    },
+    "best_season": [
+      "spring",
+      "autumn"
+    ],
+    "size_reference": 12.6,
+    "typical_size_min": 15,
+    "typical_size_max": 25,
+    "size_unit": "cm",
+    "bakuchou_index": 6,
+    "this_month_avg": 306.5,
+    "appearance_pct": 100,
+    "recent_avg": 807.8,
+    "prev_avg": 1563.4
   },
   {
     "id": 46,
@@ -79,7 +79,7 @@
     "this_month_avg": 120.3,
     "appearance_pct": 100,
     "recent_avg": 1.2,
-    "prev_avg": 7.6
+    "prev_avg": 5.5
   },
   {
     "id": 11,
@@ -103,10 +103,10 @@
     "typical_size_max": 40,
     "size_unit": "cm",
     "bakuchou_index": 100,
-    "this_month_avg": 31,
+    "this_month_avg": 30.7,
     "appearance_pct": 100,
-    "recent_avg": 28.6,
-    "prev_avg": 26
+    "recent_avg": 26.3,
+    "prev_avg": 28.9
   },
   {
     "id": 18,
@@ -129,11 +129,11 @@
     "typical_size_min": 15,
     "typical_size_max": 25,
     "size_unit": "cm",
-    "bakuchou_index": 87,
-    "this_month_avg": 28.5,
+    "bakuchou_index": 86,
+    "this_month_avg": 28,
     "appearance_pct": 100,
-    "recent_avg": 14.9,
-    "prev_avg": 4.6
+    "recent_avg": 13.9,
+    "prev_avg": 5.8
   },
   {
     "id": 60,
@@ -158,8 +158,8 @@
     "bakuchou_index": 14,
     "this_month_avg": 27.8,
     "appearance_pct": 100,
-    "recent_avg": 14.3,
-    "prev_avg": 10.5
+    "recent_avg": 14.8,
+    "prev_avg": 10.2
   },
   {
     "id": 96,
@@ -212,8 +212,8 @@
     "bakuchou_index": 29,
     "this_month_avg": 15.5,
     "appearance_pct": 100,
-    "recent_avg": 11.9,
-    "prev_avg": 13.5
+    "recent_avg": 11.2,
+    "prev_avg": 13.8
   },
   {
     "id": 51,
@@ -240,8 +240,8 @@
     "bakuchou_index": 2,
     "this_month_avg": 10.2,
     "appearance_pct": 100,
-    "recent_avg": 13,
-    "prev_avg": 6.2
+    "recent_avg": 14.4,
+    "prev_avg": 5.8
   },
   {
     "id": 42,
@@ -267,10 +267,10 @@
     "typical_size_max": 60,
     "size_unit": "cm",
     "bakuchou_index": 43,
-    "this_month_avg": 8.4,
+    "this_month_avg": 8.3,
     "appearance_pct": 100,
-    "recent_avg": 7.6,
-    "prev_avg": 11.5
+    "recent_avg": 7.4,
+    "prev_avg": 11.6
   },
   {
     "id": 83,
@@ -293,10 +293,10 @@
     "typical_size_min": 20,
     "typical_size_max": 60,
     "size_unit": "cm",
-    "bakuchou_index": 52,
-    "this_month_avg": 8.4,
+    "bakuchou_index": 51,
+    "this_month_avg": 8.2,
     "appearance_pct": 100,
-    "recent_avg": 7.6,
+    "recent_avg": 7.4,
     "prev_avg": 8.8
   },
   {
@@ -322,8 +322,8 @@
     "bakuchou_index": 66,
     "this_month_avg": 5.1,
     "appearance_pct": 100,
-    "recent_avg": 7.8,
-    "prev_avg": 8.7
+    "recent_avg": 7.1,
+    "prev_avg": 9.2
   },
   {
     "id": 67,
@@ -350,7 +350,7 @@
     "this_month_avg": 4.4,
     "appearance_pct": 100,
     "recent_avg": 2.3,
-    "prev_avg": 2
+    "prev_avg": 2.2
   },
   {
     "id": 32,
@@ -374,11 +374,11 @@
     "typical_size_min": 20,
     "typical_size_max": 45,
     "size_unit": "cm",
-    "bakuchou_index": 74,
-    "this_month_avg": 4.2,
+    "bakuchou_index": 73,
+    "this_month_avg": 4.1,
     "appearance_pct": 100,
-    "recent_avg": 4.4,
-    "prev_avg": 4.5
+    "recent_avg": 4.2,
+    "prev_avg": 4.7
   },
   {
     "id": 52,
@@ -432,8 +432,8 @@
     "bakuchou_index": 84,
     "this_month_avg": 3.6,
     "appearance_pct": 100,
-    "recent_avg": 1.7,
-    "prev_avg": 3.7
+    "recent_avg": 1.8,
+    "prev_avg": 3.4
   },
   {
     "id": 90,
@@ -456,38 +456,11 @@
     "typical_size_min": 30,
     "typical_size_max": 60,
     "size_unit": "cm",
-    "bakuchou_index": 46,
-    "this_month_avg": 3.6,
+    "bakuchou_index": 44,
+    "this_month_avg": 3.5,
     "appearance_pct": 100,
-    "recent_avg": 1.8,
-    "prev_avg": 11
-  },
-  {
-    "id": 68,
-    "name": "タチウオ",
-    "name_kana": "タチウオ",
-    "category": "魚",
-    "danger_level": 1,
-    "price_range": 2,
-    "difficulty": 2,
-    "taste_profile": {
-      "texture": "白身",
-      "fat_content": "脂のり",
-      "flavor": "旨味が強い"
-    },
-    "best_season": [
-      "summer",
-      "autumn"
-    ],
-    "size_reference": 79.9,
-    "typical_size_min": 60,
-    "typical_size_max": 150,
-    "size_unit": "cm",
-    "bakuchou_index": 12,
-    "this_month_avg": 3.2,
-    "appearance_pct": 100,
-    "recent_avg": 5.2,
-    "prev_avg": 6.3
+    "recent_avg": 1.7,
+    "prev_avg": 11.9
   },
   {
     "id": 77,
@@ -514,7 +487,34 @@
     "this_month_avg": 3.2,
     "appearance_pct": 100,
     "recent_avg": 1,
-    "prev_avg": 1.5
+    "prev_avg": 1.3
+  },
+  {
+    "id": 68,
+    "name": "タチウオ",
+    "name_kana": "タチウオ",
+    "category": "魚",
+    "danger_level": 1,
+    "price_range": 2,
+    "difficulty": 2,
+    "taste_profile": {
+      "texture": "白身",
+      "fat_content": "脂のり",
+      "flavor": "旨味が強い"
+    },
+    "best_season": [
+      "summer",
+      "autumn"
+    ],
+    "size_reference": 79.9,
+    "typical_size_min": 60,
+    "typical_size_max": 150,
+    "size_unit": "cm",
+    "bakuchou_index": 11,
+    "this_month_avg": 3.1,
+    "appearance_pct": 100,
+    "recent_avg": 5,
+    "prev_avg": 5.9
   },
   {
     "id": 33,
@@ -595,7 +595,7 @@
     "this_month_avg": 1.6,
     "appearance_pct": 100,
     "recent_avg": 2,
-    "prev_avg": 2.2
+    "prev_avg": 2.3
   },
   {
     "id": 97,
@@ -647,8 +647,8 @@
     "bakuchou_index": 6,
     "this_month_avg": 1.3,
     "appearance_pct": 100,
-    "recent_avg": 2,
-    "prev_avg": 1.6
+    "recent_avg": 1.5,
+    "prev_avg": 2.1
   },
   {
     "id": 2,
@@ -702,7 +702,7 @@
     "this_month_avg": 1.2,
     "appearance_pct": 100,
     "recent_avg": 1.1,
-    "prev_avg": 2
+    "prev_avg": 1.7
   },
   {
     "id": 88,
@@ -756,7 +756,7 @@
     "bakuchou_index": 56,
     "this_month_avg": 1.1,
     "appearance_pct": 100,
-    "recent_avg": 1.3,
+    "recent_avg": 1.2,
     "prev_avg": 1.8
   },
   {
@@ -922,7 +922,7 @@
     "this_month_avg": 1,
     "appearance_pct": 100,
     "recent_avg": 1,
-    "prev_avg": 2
+    "prev_avg": 1.8
   },
   {
     "id": 92,
@@ -1002,6 +1002,6 @@
     "this_month_avg": 1,
     "appearance_pct": 100,
     "recent_avg": 1,
-    "prev_avg": 2.2
+    "prev_avg": 1.5
   }
 ]
